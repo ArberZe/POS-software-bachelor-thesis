@@ -1,0 +1,691 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#02438E" />
+    <title>Aplikimi - AplicationSEF</title>
+    
+
+    <link rel="stylesheet" href="/sefaplikimi/lib/bootstrap/dist/css/bootstrap.min.css?v=sKIQRfQriISuQ9l_44b1zHfQniGXJhGonVtB2LlSuIs" />
+    <link rel="stylesheet" href="/sefaplikimi/css/site.css?v=jd83X26HaVEOfs5LxK1zALuqL8JAsIJTTgkLA4rfOzU" />
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/css/intlTelInput.css" />
+
+    <!-- DataTables CSS -->
+    <link rel="stylesheet"
+          href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css" />
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    
+</head>
+<body>
+
+    
+    <!-- TOP BAR -->
+    <!-- <div class="top-bar py-2">
+        <div class="container-fluid d-flex justify-content-between align-items-center flex-wrap">
+            <div>
+                <a href="#">Shqip</a>
+                <a href="#">English</a>
+                <a href="#">Srpski</a>
+            </div>
+
+            <div class="user-info">
+            </div>
+        </div>
+    </div> -->
+
+    <!-- HEADER INSTITUCIONAL -->
+    <header b-5t848d0kp8 class="institution-header">
+        <div b-5t848d0kp8 class="container">
+            <div b-5t848d0kp8 class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+                <img src="/sefaplikimi/images/atk-logo.png" alt="ATK Logo" class="institution-logo" id="institutionLogo" data-login-url="/sefaplikimi/Identity/Account/Login" />
+                <!--
+                <div>
+                    <div class="institution-title">Administrata Tatimore e Kosovës</div>
+                    <div class="institution-subtitle">AplicationSEF – Sistemi i Menaxhimit të Aplikimeve</div>
+                </div>
+                -->
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav b-5t848d0kp8 class="navbar navbar-expand-lg main-navbar sticky-top mb-0">
+        <div b-5t848d0kp8 class="container">
+            <!--<a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">
+                AplicationSEF
+            </a> b-5t848d0kp8-->
+
+            <button b-5t848d0kp8 class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarMain" aria-controls="navbarMain"
+                    aria-expanded="false" aria-label="Hap menunë">
+                <span b-5t848d0kp8 class="navbar-toggler-icon"></span>
+            </button>
+
+            <div b-5t848d0kp8 class="collapse navbar-collapse" id="navbarMain">
+
+                <!-- MAJTAS -->
+                <ul b-5t848d0kp8 class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li b-5t848d0kp8 class="nav-item">
+                        <a class="nav-link" href="/sefaplikimi">
+                            <i b-5t848d0kp8 class="fa-solid fa-house me-1"></i>
+                            Ballina
+                        </a>
+                    </li>
+
+
+                        <li b-5t848d0kp8 class="nav-item">
+                            <a class="nav-link" href="/sefaplikimi/Application/Create">
+                                <i b-5t848d0kp8 class="fa-solid fa-pen me-1"></i>
+                                Aplikimi për SEF
+                            </a>
+                        </li>
+                        <li b-5t848d0kp8 class="nav-item">
+                            <a class="nav-link" href="/sefaplikimi/PublicSEF">
+                                <i b-5t848d0kp8 class="fa-solid fa-building-shield me-1"></i>
+                                SEF-et e Certifikuar
+                            </a>
+                        </li>
+
+
+
+
+                    <li b-5t848d0kp8 class="nav-item">
+                        <a class="nav-link" href="/sefaplikimi/Njoftime">
+                            <i b-5t848d0kp8 class="fa-solid fa-bullhorn me-1"></i>
+                            Njoftime
+                        </a>
+                    </li>
+                </ul>
+
+                <!-- DJATHTAS -->
+                <ul b-5t848d0kp8 class="navbar-nav ms-lg-auto align-items-lg-center navbar-user-block">
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN -->
+    <main b-5t848d0kp8 role="main" class="page-wrapper py-3 py-md-4">
+        <div b-5t848d0kp8 class="page-content-inner">
+            
+<style>
+     .compact-form .form-label {
+         margin-bottom: 4px;
+     }
+
+     .compact-form .text-danger.small {
+         display: block;
+         margin-top: 3px;
+     }
+
+     .compact-form .form-control,
+     .compact-form .form-select {
+         padding-top: 0.45rem;
+         padding-bottom: 0.45rem;
+     }
+</style>
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+
+            <div class="card shadow-sm border-0 rounded-2">
+                <div class="card-header text-white text-center rounded-top-2" style="background-color: #02438E;">
+                    <h4 class="mb-0">Forma e Aplikimit</h4>
+                </div>
+
+                <div class="card-body p-4">
+
+                    <div class="alert alert-info border-0 rounded-3 mb-4">
+                        Për aplikim për <strong>SEF</strong>, duhet të keni përfunduar testimet teknike
+                        (onboarding dhe kupon POS) me të njëjtin NUI ose numër personal, duke përfshirë
+                        <strong>Shitje</strong>, <strong>Anulim</strong> dhe <strong>Kthim</strong>.
+                        Pas refuzimit, riaplikimi lejohet pas 1 muaji,
+                        deri në maksimumin e aplikimeve të lejuara.
+                        <a class="alert-link fw-semibold" href="/sefaplikimi/PreApplication/Create">
+                            Testim para aplikimit
+                        </a>
+                    </div>
+
+                    <form method="post" enctype="multipart/form-data" action="/sefaplikimi/Application/Create">
+
+                        
+
+                        <div class="row g-3">
+
+                            <div class="mb-3">
+                                <label class="form-label" for="ApplicationType">Lloji i Aplikimit</label>
+
+                                <div class="dropdown w-100 custom-category-dropdown" id="applicationTypeDropdown">
+                                    <button class="btn dropdown-toggle w-100 d-flex justify-content-between align-items-center"
+                                            type="button"
+                                            id="applicationTypeDropdownToggle"
+                                            data-bs-toggle="dropdown"
+                                            aria-expanded="false">
+                                        <span id="selectedApplicationTypeLabel">-- Zgjedh llojin e aplikimit --</span>
+                                    </button>
+                                    <ul class="dropdown-menu w-100" aria-labelledby="applicationTypeDropdownToggle">
+                                        <li>
+                                            <a class="dropdown-item active" href="#" data-value="">
+                                                -- Zgjedh llojin e aplikimit --
+                                            </a>
+                                        </li>
+                                            <li>
+                                                <a class="dropdown-item" href="#" data-value="1">
+                                                    SEF
+                                                </a>
+                                            </li>
+                                    </ul>
+                                </div>
+
+                                <input type="hidden" id="ApplicationType" data-val="true" data-val-required="Ju lutem zgjidhni tipin e aplikimit." name="ApplicationType" value="" />
+                                <span class="text-danger field-validation-valid" data-valmsg-for="ApplicationType" data-valmsg-replace="true"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label small fw-semibold" for="FirstName">
+                                    Emri <span class="text-danger">*</span>
+                                </label>
+                                <input class="form-control form-control-sm" type="text" data-val="true" data-val-required="Emri &#xEB;sht&#xEB; i detyruesh&#xEB;m." id="FirstName" name="FirstName" value="" />
+                                <span class="text-danger small field-validation-valid" data-valmsg-for="FirstName" data-valmsg-replace="true"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label small fw-semibold" for="LastName">
+                                    Mbiemri <span class="text-danger">*</span>
+                                </label>
+                                <input class="form-control form-control-sm" type="text" data-val="true" data-val-required="Mbiemri &#xEB;sht&#xEB; i detyruesh&#xEB;m." id="LastName" name="LastName" value="" />
+                                <span class="text-danger small field-validation-valid" data-valmsg-for="LastName" data-valmsg-replace="true"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label small fw-semibold" for="PersonalNumber">
+                                    Numri Personal <span class="text-danger">*</span>
+                                </label>
+                                <input class="form-control form-control-sm" type="text" data-val="true" data-val-length="PersonalNumber duhet t&#xEB; ket&#xEB; 10 shifra." data-val-length-max="10" data-val-length-min="10" data-val-regex="PersonalNumber duhet t&#xEB; p&#xEB;rb&#xEB;het vet&#xEB;m numra." data-val-regex-pattern="^\d{10}$" data-val-required="Numri personal &#xEB;sht&#xEB; i detyruesh&#xEB;m." id="PersonalNumber" maxlength="10" name="PersonalNumber" value="" />
+                                <span class="text-danger small field-validation-valid" data-valmsg-for="PersonalNumber" data-valmsg-replace="true"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label small fw-semibold" for="NUI">
+                                    NUI
+                                </label>
+                                <input class="form-control form-control-sm" type="text" data-val="true" data-val-length="NUI duhet t&#xEB; ket&#xEB; 9 shifra." data-val-length-max="9" data-val-length-min="9" data-val-regex="NUI duhet t&#xEB; p&#xEB;rb&#xEB;het vet&#xEB;m numra." data-val-regex-pattern="^\d{9}$" id="NUI" maxlength="9" name="NUI" value="" />
+                                <span class="text-danger small field-validation-valid" data-valmsg-for="NUI" data-valmsg-replace="true"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label small fw-semibold" for="PhoneNumber">
+                                    Numri i Telefonit
+                                </label>
+
+                                <input id="phone" class="form-control form-control-sm w-100" type="text" data-val="true" data-val-required="Numri i telefonit &#xEB;sht&#xEB; i detyruesh&#xEB;m." name="PhoneNumber" value="" />
+
+                                <span class="text-danger small field-validation-valid" data-valmsg-for="PhoneNumber" data-valmsg-replace="true"></span>
+
+                                <!-- për validim JS (opsional) -->
+                                <span id="phoneError" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label small fw-semibold" for="Email">
+                                    Email <span class="text-danger">*</span>
+                                </label>
+                                <input class="form-control form-control-sm" type="email" data-val="true" data-val-email="Email adresa nuk &#xEB;sht&#xEB; valide." data-val-required="Email adresa &#xEB;sht&#xEB; e detyrueshme." id="Email" name="Email" value="" />
+                                <span class="text-danger small field-validation-valid" data-valmsg-for="Email" data-valmsg-replace="true"></span>
+                            </div>
+
+                            <div id="requiredDocumentsSection" class="mb-4 d-none">
+                                <label class="form-label fw-semibold" style="color:#02438E;">
+                                    Dokumentet e kërkuara për aplikim
+                                </label>
+
+                                <div class="required-documents-box">
+                                    <ol id="requiredDocumentsList" class="mb-0 ps-3"></ol>
+                                </div>
+                            </div>
+                            
+
+                            <div class="mb-4">
+                                <label class="form-label fw-semibold" for="Documents">Ngarko dokumentet (PDF, DOCX ose XLSX)</label>
+
+                                <input type="file" id="documentsInput" class="form-control" multiple accept=".pdf,.docx,.xlsx,.mp4" data-val="true" data-val-required="Ngarko s&#xEB; paku nj&#xEB; dokument." name="Documents" />
+
+                                <small class="text-muted d-block mt-2">
+                                    Lejohen PDF, DOCX, XLSX (max 5 MB) dhe MP4 (max 10 MB);
+                                    maksimumi 25 fajlla në total.
+                                </small>
+
+                                <div id="fileListWrapper" class="mt-3 d-none">
+                                    <div class="card border-0 shadow-sm rounded-4">
+                                        <div class="card-body">
+                                            <h6 class="fw-bold mb-3">Fajllat e zgjedhur</h6>
+                                            <ul id="fileList" class="list-group list-group-flush"></ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <span class="text-danger field-validation-valid" data-valmsg-for="Documents" data-valmsg-replace="true"></span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="d-flex justify-content-between flex-wrap gap-2 mt-4 form-actions-row">
+                            <a class="btn btn-secondary rounded-pill px-4" href="/sefaplikimi">
+                                <i class="fa-solid fa-arrow-left me-2"></i>
+                                Kthehu
+                            </a>
+
+                            <button type="submit" class="btn text-white rounded-pill px-4" style="background-color:#02438E;">
+                                <i class="fa-solid fa-paper-plane me-2"></i>
+                                Dërgo Aplikimin
+                            </button>
+                        </div>
+
+                    <input name="__RequestVerificationToken" type="hidden" value="CfDJ8AtSB049hI5EjtZJkexc6FdfegY3X0cTpBaSsiRMuScFeuJYTy616IHarQ7C8K6xcHIZqx8Q26wB6DcCJ33DUcHoLwRWi70pb02l-PdHt4LoDBUx-Vu8o_oT2TCR7hu6zNhw9f48_R33ZM5iaZYCjkk" /></form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer b-5t848d0kp8 class="footer-atk mt-auto">
+        <div b-5t848d0kp8 class="container">
+            <div b-5t848d0kp8 class="row footer-cols">
+                <div b-5t848d0kp8 class="col-6 col-sm-4 col-md-2 footer-col">
+                    <h6 b-5t848d0kp8 class="footer-heading">Ballina</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Ballina</a></li>
+                    </ul>
+                    <h6 b-5t848d0kp8 class="footer-heading mt-3">Për ne</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Webmail</a></li>
+                    </ul>
+                </div>
+                <div b-5t848d0kp8 class="col-6 col-sm-4 col-md-2 footer-col">
+                    <h6 b-5t848d0kp8 class="footer-heading">Legjislacioni</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Ligjet</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Rregulloret</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Udhëzime Administrative</a></li>
+                    </ul>
+                </div>
+                <div b-5t848d0kp8 class="col-6 col-sm-4 col-md-2 footer-col">
+                    <h6 b-5t848d0kp8 class="footer-heading">Marrëveshjet</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Marrëveshjet ndërkombëtare</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">FATCA</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Memorandumet e bashkëpunimit</a></li>
+                    </ul>
+                </div>
+                <div b-5t848d0kp8 class="col-6 col-sm-4 col-md-2 footer-col">
+                    <h6 b-5t848d0kp8 class="footer-heading">Publikimet</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Dokumente</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Raportet e punës</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Punësimi</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Tenderët/Shpallje publike</a></li>
+                    </ul>
+                </div>
+                <div b-5t848d0kp8 class="col-6 col-sm-4 col-md-2 footer-col">
+                    <h6 b-5t848d0kp8 class="footer-heading">Multimedia</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Fletëpalosje dhe broshura</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Manuale &amp; Prezantime</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Video</a></li>
+                    </ul>
+                </div>
+                <div b-5t848d0kp8 class="col-6 col-sm-4 col-md-2 footer-col">
+                    <h6 b-5t848d0kp8 class="footer-heading">Pyetje të shpeshta – FAQ</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Pyetje të shpeshta – FAQ</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Kontakti</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div b-5t848d0kp8 class="footer-bottom">
+            <div b-5t848d0kp8 class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <span b-5t848d0kp8><i b-5t848d0kp8 class="fas fa-map-marker-alt me-1"></i> Këndi i Rrugëve Dëshmorët e Kombit dhe Bill Klinton, 10 000 Prishtinë</span>
+                <span b-5t848d0kp8><i b-5t848d0kp8 class="fas fa-envelope me-1"></i> <a b-5t848d0kp8 href="mailto:info@atk-ks.org">info@atk-ks.org</a></span>
+                <span b-5t848d0kp8>© 2026 Administrata Tatimore e Kosovës (ATK) · AplicationSEF vv1.5</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/sefaplikimi/lib/jquery/dist/jquery.min.js"></script>
+    <script src="/sefaplikimi/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/sefaplikimi/js/site.js?v=tX_vssCbvA4i-aJJ40NP_eOmVstLAjsDx5bDxUrcs8g"></script>
+
+    <!-- DataTables -->
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+    <script src="/sefaplikimi/js/datatables-atk.js?v=brGmrY9BRuVrRuRJPOI5fjHyPXvfd-jVtiRd73CZ2qQ"></script>
+    <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/js/intlTelInput.min.js"></script>
+
+    
+    <script src="/sefaplikimi/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+<script src="/sefaplikimi/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js"></script>
+
+    
+
+    <script>
+
+        //
+                document.addEventListener("DOMContentLoaded", function () {
+            const applicationTypeSelect = document.getElementById("ApplicationType");
+            const section = document.getElementById("requiredDocumentsSection");
+            const list = document.getElementById("requiredDocumentsList");
+
+            // Lidhja e dropdown-it te ri me hidden input ApplicationType
+            const appTypeDropdownItems = document.querySelectorAll("#applicationTypeDropdown .dropdown-item");
+            const appTypeSelectedLabel = document.getElementById("selectedApplicationTypeLabel");
+
+            appTypeDropdownItems.forEach(item => {
+                item.addEventListener("click", function (e) {
+                    e.preventDefault();
+
+                    const value = this.dataset.value;
+                    const label = this.textContent.trim();
+
+                    applicationTypeSelect.value = value;
+                    appTypeSelectedLabel.textContent = label;
+
+                    appTypeDropdownItems.forEach(i => i.classList.remove("active"));
+                    this.classList.add("active");
+
+                    // Trigger change event qe loadRequiredDocuments te ekzekutohet
+                    applicationTypeSelect.dispatchEvent(new Event("change"));
+                });
+            });
+
+            if (!applicationTypeSelect || !section || !list) {
+                return;
+            }
+
+            function loadRequiredDocuments() {
+                const applicationType = applicationTypeSelect.value;
+
+                list.innerHTML = "";
+                section.classList.add("d-none");
+
+                if (!applicationType) {
+                    return;
+                }
+
+                const getByTypeUrl = "/sefaplikimi/ApplicationDocumentRequirements/GetByApplicationType";
+                fetch(`${getByTypeUrl}?applicationType=${encodeURIComponent(applicationType)}`)
+                    .then(response => {
+                        if (!response.ok) {
+                            throw new Error("Nuk u arrit ngarkimi i dokumenteve të kërkuara.");
+                        }
+
+                        return response.json();
+                    })
+                    .then(data => {
+                        list.innerHTML = "";
+
+                        if (!data || data.length === 0) {
+                            section.classList.add("d-none");
+                            return;
+                        }
+
+                        data.forEach(item => {
+                            const li = document.createElement("li");
+                            li.className = "mb-1";
+
+                            const text = item.description || "";
+                            const urlRegex = /(https?:\/\/[^\s]+)/g;
+
+                            let lastIndex = 0;
+                            let match;
+
+                            while ((match = urlRegex.exec(text)) !== null) {
+                                if (match.index > lastIndex) {
+                                    li.appendChild(document.createTextNode(text.substring(lastIndex, match.index)));
+                                }
+
+                                const link = document.createElement("a");
+                                link.href = match[0];
+                                link.textContent = match[0];
+                                link.target = "_blank";
+                                link.rel = "noopener noreferrer";
+
+                                li.appendChild(link);
+
+                                lastIndex = urlRegex.lastIndex;
+                            }
+
+                            if (lastIndex < text.length) {
+                                li.appendChild(document.createTextNode(text.substring(lastIndex)));
+                            }
+
+                            list.appendChild(li);
+                        });
+
+                        section.classList.remove("d-none");
+                    })
+                    .catch(error => {
+                        console.error("Gabim gjatë ngarkimit të dokumenteve të kërkuara:", error);
+                        section.classList.add("d-none");
+                    });
+            }
+
+            applicationTypeSelect.addEventListener("change", loadRequiredDocuments);
+
+            loadRequiredDocuments();
+        });
+
+        //
+
+
+
+        (function () {
+            const input = document.getElementById('documentsInput');
+            const fileList = document.getElementById('fileList');
+            const fileListWrapper = document.getElementById('fileListWrapper');
+
+            let selectedFiles = [];
+
+            function syncInputFiles() {
+                const dataTransfer = new DataTransfer();
+
+                selectedFiles.forEach(file => {
+                    dataTransfer.items.add(file);
+                });
+
+                input.files = dataTransfer.files;
+            }
+
+            function renderFileList() {
+                fileList.innerHTML = '';
+
+                if (selectedFiles.length === 0) {
+                    fileListWrapper.classList.add('d-none');
+                    return;
+                }
+
+                fileListWrapper.classList.remove('d-none');
+
+                selectedFiles.forEach((file, index) => {
+                    const li = document.createElement('li');
+                    li.className = 'list-group-item d-flex justify-content-between align-items-center';
+
+                    const left = document.createElement('div');
+                    left.className = 'd-flex flex-column';
+
+                    const fileName = document.createElement('span');
+                    fileName.className = 'fw-semibold';
+                    fileName.textContent = file.name;
+
+                    const fileInfo = document.createElement('small');
+                    fileInfo.className = 'text-muted';
+                    fileInfo.textContent = `${(file.size / 1024).toFixed(1)} KB`;
+
+                    left.appendChild(fileName);
+                    left.appendChild(fileInfo);
+
+                    const removeBtn = document.createElement('button');
+                    removeBtn.type = 'button';
+                    removeBtn.className = 'btn btn-sm btn-outline-danger rounded-pill';
+                    removeBtn.textContent = 'Hiq';
+
+                    removeBtn.addEventListener('click', function () {
+                        selectedFiles.splice(index, 1);
+                        syncInputFiles();
+                        renderFileList();
+                    });
+
+                    li.appendChild(left);
+                    li.appendChild(removeBtn);
+                    fileList.appendChild(li);
+                });
+            }
+
+            input.addEventListener('change', function (e) {
+                const newFiles = Array.from(e.target.files);
+                const allowedExtensions = [".pdf",".docx",".xlsx",".mp4"];
+                const maxDocuments = Number(25);
+                const maxFileBytes = Number(5242880);
+                const maxMp4Bytes = Number(10485760);
+
+                newFiles.forEach(file => {
+                    const fileName = file.name.toLowerCase();
+
+                    const isAllowed = allowedExtensions.some(ext => fileName.endsWith(ext));
+                    const maxBytes = fileName.endsWith('.mp4') ? maxMp4Bytes : maxFileBytes;
+                    const withinSize = file.size <= maxBytes;
+
+                    const exists = selectedFiles.some(f =>
+                        f.name === file.name &&
+                        f.size === file.size &&
+                        f.lastModified === file.lastModified
+                    );
+
+                    if (isAllowed && withinSize && !exists && selectedFiles.length < maxDocuments) {
+                        selectedFiles.push(file);
+                    }
+                });
+
+                syncInputFiles();
+                renderFileList();
+            });
+        })();
+        
+        //Fusha e NUmrit te Telefonit
+        const phoneInput = document.querySelector("#phone");
+        const phoneError = document.getElementById("phoneError");
+
+        if (phoneInput && window.intlTelInput) {
+            const iti = window.intlTelInput(phoneInput, {
+                initialCountry: "xk",
+                preferredCountries: ["xk", "al", "mk", "de"],
+                separateDialCode: true,
+                utilsScript: "https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/js/utils.js"
+            });
+
+            const form = phoneInput.closest("form");
+
+            function showPhoneError(message) {
+                phoneInput.classList.add("is-invalid");
+                if (phoneError) {
+                    phoneError.textContent = message;
+                }
+            }
+
+            function clearPhoneError() {
+                phoneInput.classList.remove("is-invalid");
+                if (phoneError) {
+                    phoneError.textContent = "";
+                }
+            }
+
+            function normalizePhoneInput() {
+                let value = phoneInput.value.trim();
+
+                // hiq hapësira dhe vizat
+                value = value.replace(/[\s\-]/g, "");
+
+                const dialCode = iti.getSelectedCountryData().dialCode;
+
+                // nëse useri shkruan +383...
+                if (value.startsWith("+" + dialCode)) {
+                    value = value.substring(dialCode.length + 1);
+                }
+                // nëse useri shkruan 383...
+                else if (value.startsWith(dialCode)) {
+                    value = value.substring(dialCode.length);
+                }
+
+                // nëse useri shkruan 044...
+                if (value.startsWith("0")) {
+                    value = value.substring(1);
+                }
+
+                phoneInput.value = value;
+            }
+
+            // kur forma rikthehet me vlerë ekzistuese +383..., shfaqe saktë
+            const existingValue = phoneInput.value.trim();
+            if (existingValue.startsWith("+")) {
+                iti.setNumber(existingValue);
+            }
+
+            phoneInput.addEventListener("input", function () {
+                clearPhoneError();
+            });
+
+            form.addEventListener("submit", function (e) {
+                normalizePhoneInput();
+
+                const rawValue = phoneInput.value.trim();
+
+                if (!rawValue) {
+                    e.preventDefault();
+                    showPhoneError("Numri i telefonit është i detyrueshëm.");
+                    return;
+                }
+
+                if (!iti.isValidNumber()) {
+                    e.preventDefault();
+                    showPhoneError("Numri i telefonit nuk është valid.");
+                    return;
+                }
+
+                clearPhoneError();
+
+                // ruaje në format ndërkombëtar vetëm në backend
+                phoneInput.value = iti.getNumber();
+            });
+        }
+    </script>
+
+    <script>
+        function onTurnstileSuccess(token) {
+            const input = document.getElementById("TurnstileToken");
+
+            if (input) {
+                input.value = token;
+            }
+        }
+    </script>
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+
+
+    
+</body>
+</html>

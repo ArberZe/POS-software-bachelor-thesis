@@ -1,0 +1,58 @@
+
+--- PDF PAGE 1 ---
+UDHËZUES I PËRDORIMIT TË SISTEMIT PËR TESTIM TË SEF DHE APLIKIM PËR 
+CERTIFIKIM TË SEF 
+Sipas Udhëzim Administrativ (MF) Nr. 01/2026 për Shfrytëzimin e PEF/SF/SEF citojmë: “Çdo 
+person fizik apo juridik i cili zhvillon apo mirëmban SEF për nevoja të fiskalizimit të tatimpaguesve, 
+sipas specifikave teknike dhe funksionale të përcaktuara nga ATK-ja, mund të aplikojë për regjistrim 
+dhe certifikim të atij SEF-i, te Komisioni i përbërë nga ATK-ja.”  
+ 
+Qasja në web application bëhet përmes linkut: https://apps.atk-ks.org/sefaplikimi  
+Ballina e web aplikacionit duket kështu: 
+ 
+ 
+ 
+
+
+--- PDF PAGE 2 ---
+FAZA E PARË – APLIKIMI PËR TESTIM 
+Çdo i interesuar për certifikim te SEF, se pari duhet të testojnë SEF-in para se të Aplikojnë për 
+Certifikim, duke klikuar mbi butonin: 
+ 
+ 
+dhe hapet forma për plotësimin e informatave që kërkohen: 
+ 
+
+
+--- PDF PAGE 3 ---
+Gjate plotësimit të formës, duhet të jepni te dhënat e sakta ne secilën fushë dhe në fund shtypni 
+butonin  
+ 
+Nëse aplikimi ka qene i suksesshëm atëherë do të shfaqet pamja 
+ 
+Të dhënat e aplikuesit për testim të SEF do t’i pranoni ne e-mail, ne këtë format: 
+ 
+ 
+Dokumentacionin teknik për testim mund ta gjeni këtu: GitHub - Fiskalizimi 
+ 
+
+
+--- PDF PAGE 4 ---
+FAZA E DYTË – APLIKIMI PER CERTIFIKIM 
+Pasi te keni testuar SEF dhe gjithqka ka rezultuar me sukses, atëherë duhet të përgatitni dokumentet e 
+nevojshme që kërkohen sipas “Kushtet dhe procedurat për aplikimin, certifikimin dhe mirëmbajtjen e 
+SEF” dhe të aplikoni për certifikim të SEF duke i plotesuar te dhenat që kërkohen nga forma më poshtë: 
+KUJDES: Të dhënat e kërkuara në formë duhet të jenë të sakta, pasi qe pas disa tentimeve të 
+gabuara mund të ju bllokohet aplikimi. 
+ 
+Kujdes! fajllat e ngarkuar duhet të ju pershtaten kërkesave te pershkruara në formë “Lejohen vetëm 
+dokumente PDF, DOCX ose XLSX, maksimumi 5 fajlla në total dhe maksimumi 5MB për secilin fajll.” 
+
+
+--- PDF PAGE 5 ---
+Pasi të aplikoni do të pranoni një e-mail i cili tregon se “Ju njoftojmë se aplikimi juaj për SEF në 
+sistemin ATK - Aplication është pranuar me sukses.” 
+Pas aplikimit të suksesshëm, brenda afateve ligjore, Komisioni për shqyrtimin e aplikacioneve sipas 
+nevojës do të ju kontakton dhe do të ju njofton lidhur me procesin e përmbushjes apo mos 
+përmbushjes së kritereve të përcaktuara sipas:  Kushtet dhe procedurat për aplikimin, certifikimin dhe 
+mirëmbajtjen e SEF. 

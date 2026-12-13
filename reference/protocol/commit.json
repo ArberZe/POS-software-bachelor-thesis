@@ -1,0 +1,101 @@
+{
+  "sha": "97366ef31ab1c6b4ebd9326647250d0230ed2cef",
+  "node_id": "C_kwDOM4FOJNoAKDk3MzY2ZWYzMWFiMWM2YjRlYmQ5MzI2NjQ3MjUwZDAyMzBlZDJjZWY",
+  "commit": {
+    "author": {
+      "name": "Fitim Skenderi",
+      "email": "fitims@gmail.com",
+      "date": "2026-11-27T10:07:07Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-11-27T10:07:07Z"
+    },
+    "message": "Fix RETURN coupon type reference in readme\n\nCorrected the reference for RETURN coupon type in the documentation.",
+    "tree": {
+      "sha": "f84a1f068ceb35d7175f54231237981cacd66e79",
+      "url": "https://api.github.com/repos/fiskalizimi/pos-csharp/git/trees/f84a1f068ceb35d7175f54231237981cacd66e79"
+    },
+    "url": "https://api.github.com/repos/fiskalizimi/pos-csharp/git/commits/97366ef31ab1c6b4ebd9326647250d0230ed2cef",
+    "comment_count": 0,
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCVZLCRC1aQ7uu5UhlAAANgoQAEJfAdP2y7qp1cNkc9ir+mBd\nYB6/Ud5Y43ra5qG6T3HM0KPHTbpDf/34dAaUWyujNMxB8H4hwIljLppkLLy2qV8g\nwJ+b+1daGRpBC9LLhdRpfWZEZMg8reLM9gw3oJr+DnzzoXWrErVMmvW7ErBKwyh0\ncT8cp9ojT4QQ9VeLKjf+iA3mkX+URhIP2NEqGwsJPy62jwgnvpgHdVQqU9ipL045\n8I0vnPjTdXHyK/HKbwwaFY/oydPduRAykr66Ljy1uLam8ygKSjOaK2W2HCTjBBNZ\nNRckyuVb7n+vWQjZRtufhiJ17nTUhKyoWkwZK/bxCu54M/thtYbt8cmnt90x8Ckq\n73xK+4q0o+ZFTVxIWsKG89fDI5ZVys9xmkC385mC0Qg6PC0AEMRgLy7dyc3X0xbB\nmfWdihxchiwDDdhZBV70+jSyG5/OgyWoOkTAKlt0GrWWgclWyMw6cSPlSQ4njgMf\n5rROOYqGcREo8ci36FHYksUNDMF7c4V0CnDN9ODvlM0guZKsn8cXd3GiY96jwsoR\nS4SwvSkt73LS92nM3hto8VFFqfHeRPo8UF2nFJpBb2Danpoy55ZUTWKJaohEHzBO\n5+PU8IovRmrEeazYmpouYDue98dE+3g1Ws4pjCzl5kJ1f0Js+FcShkQU6oLacpbp\napDW/hA/ggMYY1GAF5yL\n=62pi\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree f84a1f068ceb35d7175f54231237981cacd66e79\nparent 09401c83fac00bed4ef702103468792434aef44f\nauthor Fitim Skenderi <fitims@gmail.com> 1795774027 +0000\ncommitter GitHub <noreply@github.com> 1795774027 +0000\n\nFix RETURN coupon type reference in readme\n\nCorrected the reference for RETURN coupon type in the documentation.",
+      "verified_at": "2026-11-27T10:07:08Z"
+    }
+  },
+  "url": "https://api.github.com/repos/fiskalizimi/pos-csharp/commits/97366ef31ab1c6b4ebd9326647250d0230ed2cef",
+  "html_url": "https://github.com/fiskalizimi/pos-csharp/commit/97366ef31ab1c6b4ebd9326647250d0230ed2cef",
+  "comments_url": "https://api.github.com/repos/fiskalizimi/pos-csharp/commits/97366ef31ab1c6b4ebd9326647250d0230ed2cef/comments",
+  "author": {
+    "login": "fitims",
+    "id": 4329268,
+    "node_id": "MDQ6VXNlcjQzMjkyNjg=",
+    "avatar_url": "https://avatars.githubusercontent.com/u/4329268?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/fitims",
+    "html_url": "https://github.com/fitims",
+    "followers_url": "https://api.github.com/users/fitims/followers",
+    "following_url": "https://api.github.com/users/fitims/following{/other_user}",
+    "gists_url": "https://api.github.com/users/fitims/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/fitims/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/fitims/subscriptions",
+    "organizations_url": "https://api.github.com/users/fitims/orgs",
+    "repos_url": "https://api.github.com/users/fitims/repos",
+    "events_url": "https://api.github.com/users/fitims/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/fitims/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "09401c83fac00bed4ef702103468792434aef44f",
+      "url": "https://api.github.com/repos/fiskalizimi/pos-csharp/commits/09401c83fac00bed4ef702103468792434aef44f",
+      "html_url": "https://github.com/fiskalizimi/pos-csharp/commit/09401c83fac00bed4ef702103468792434aef44f"
+    }
+  ],
+  "stats": {
+    "total": 2,
+    "additions": 1,
+    "deletions": 1
+  },
+  "files": [
+    {
+      "sha": "79a8b750145f2488db1ae2d1a9d094c5c4882ea6",
+      "filename": "readme.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/fiskalizimi/pos-csharp/blob/97366ef31ab1c6b4ebd9326647250d0230ed2cef/readme.md",
+      "raw_url": "https://github.com/fiskalizimi/pos-csharp/raw/97366ef31ab1c6b4ebd9326647250d0230ed2cef/readme.md",
+      "contents_url": "https://api.github.com/repos/fiskalizimi/pos-csharp/contents/readme.md?ref=97366ef31ab1c6b4ebd9326647250d0230ed2cef",
+      "patch": "@@ -272,7 +272,7 @@ The POS Coupon includes:\n * **Type** this is the type of the coupon. It is an enum value and can be:\n     * ```SALE``` (numeric value of 1) - represents a sale\n     * ```CANCEL``` (numeric value of 2) - represents a cancelled coupon. When the coupon type is ```CANCEL``` the **ReferenceNo** must be the **CouponId** of the original sale\n-    * ```RETURN``` (numeric value of 3) - represents returned items. When the coupon type is ```SALE``` the **ReferenceNo** must be the **CouponId** of the original sale\n+    * ```RETURN``` (numeric value of 3) - represents returned items. When the coupon type is ```RETURN``` the **ReferenceNo** must be the **CouponId** of the original sale\n * **Time** the time fiscal coupon is issued. The value is Unix timestamp\n * **Items** is an array of `CouponItem` objects. Each `CouponItem` represents an item sold to the customer, and has the following information:\n     * **Name** - is the name of the article"
+    }
+  ]
+}

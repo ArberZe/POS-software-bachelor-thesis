@@ -1,0 +1,7 @@
+@page
+@model ErrorModel
+<main class="login-form"><partial name="_LanguageSelector" />
+<h1 data-i="Error">@UiText.T("Error")</h1>
+<p data-i="Operation failed; check receipt history before retrying.">@UiText.T("Operation failed; check receipt history before retrying.")</p>
+@if (Model.ShowRequestId) { <p><span data-i="Request ID">@UiText.T("Request ID")</span>: <code>@Model.RequestId</code></p> }
+</main>

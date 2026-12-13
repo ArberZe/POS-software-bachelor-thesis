@@ -1,0 +1,7 @@
+@if (UiOptions.ShowLanguageSelector)
+{
+    <select id="language" data-i-aria="Language" aria-label="@UiText.T("Language")">
+        <option value="sq" selected="@(UiText.Language == "sq")" data-i="Albanian">@UiText.T("Albanian")</option>
+        <option value="sr" selected="@(UiText.Language == "sr")" data-i="Serbian">@UiText.T("Serbian")</option>
+    </select>
+}

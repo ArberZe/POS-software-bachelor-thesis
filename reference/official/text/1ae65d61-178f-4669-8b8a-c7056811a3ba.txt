@@ -1,0 +1,27 @@
+
+--- PDF PAGE 1 ---
+KËRKESË PËR CERTIFIKIM DHE MIRËMBAJTJE TË SOFTUERËVE ELEKTRONIK FISKAL (SEF)
+NUI/NF/ID:
+Emri i aplikuesit:
+Adresa e aplikuesit:
+Adresa postare:
+Personi kontaktues:
+Komuna:
+E-mail Adresa:
+Telefoni:
+Çdo person fizik jo afarist, person fizik afarist apo person juridik që aplikon për certifikimin dhe mirëmbajtjen e një Softueri Elektronik 
+Fiskal (SEF) pranë Administratës Tatimore të Kosovës (ATK), duhet të plotësoj këtë formular dhe të dorëzojë dokumentacionin 
+përkatës sipas dokumentit mbi kushtet dhe procedurat për aplikim, certifikim dhe mirëmbajtje të SEF.
+Emri i SEF:
+Versioni i SEF:
+Pershkrimi i zgjidhjes softuerike:
+Kopje të dokumentit identifikues personal (NIP)
+Kopje të certifikates së regjistrimit te biznesit (NUI)
+Kopje të certifikatës të numrit fiskal të konzorciumit (NRF)
+Përshkrimi i përgjithshëm i zgjidhjes softuerike
+Manuali i përdoruesit dhe udhëzimet bazë për përdorim
+Lista e komponentëve dhe teknologjive të përdorura në zhvillimin e softuerit
+Deklaratë të pajtueshmërisë së softuerit
+Dokumente tjera relevante
+Data: 
+Emri , mbiemri dhe nenshkrimi i aplikuesit

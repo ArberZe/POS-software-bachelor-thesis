@@ -1,0 +1,440 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#02438E" />
+    <title>Testo para Aplikimit - AplicationSEF</title>
+    
+
+    <link rel="stylesheet" href="/sefaplikimi/lib/bootstrap/dist/css/bootstrap.min.css?v=sKIQRfQriISuQ9l_44b1zHfQniGXJhGonVtB2LlSuIs" />
+    <link rel="stylesheet" href="/sefaplikimi/css/site.css?v=jd83X26HaVEOfs5LxK1zALuqL8JAsIJTTgkLA4rfOzU" />
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/css/intlTelInput.css" />
+
+    <!-- DataTables CSS -->
+    <link rel="stylesheet"
+          href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css" />
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    
+</head>
+<body>
+
+    
+    <!-- TOP BAR -->
+    <!-- <div class="top-bar py-2">
+        <div class="container-fluid d-flex justify-content-between align-items-center flex-wrap">
+            <div>
+                <a href="#">Shqip</a>
+                <a href="#">English</a>
+                <a href="#">Srpski</a>
+            </div>
+
+            <div class="user-info">
+            </div>
+        </div>
+    </div> -->
+
+    <!-- HEADER INSTITUCIONAL -->
+    <header b-5t848d0kp8 class="institution-header">
+        <div b-5t848d0kp8 class="container">
+            <div b-5t848d0kp8 class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+                <img src="/sefaplikimi/images/atk-logo.png" alt="ATK Logo" class="institution-logo" id="institutionLogo" data-login-url="/sefaplikimi/Identity/Account/Login" />
+                <!--
+                <div>
+                    <div class="institution-title">Administrata Tatimore e Kosovës</div>
+                    <div class="institution-subtitle">AplicationSEF – Sistemi i Menaxhimit të Aplikimeve</div>
+                </div>
+                -->
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav b-5t848d0kp8 class="navbar navbar-expand-lg main-navbar sticky-top mb-0">
+        <div b-5t848d0kp8 class="container">
+            <!--<a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">
+                AplicationSEF
+            </a> b-5t848d0kp8-->
+
+            <button b-5t848d0kp8 class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarMain" aria-controls="navbarMain"
+                    aria-expanded="false" aria-label="Hap menunë">
+                <span b-5t848d0kp8 class="navbar-toggler-icon"></span>
+            </button>
+
+            <div b-5t848d0kp8 class="collapse navbar-collapse" id="navbarMain">
+
+                <!-- MAJTAS -->
+                <ul b-5t848d0kp8 class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li b-5t848d0kp8 class="nav-item">
+                        <a class="nav-link" href="/sefaplikimi">
+                            <i b-5t848d0kp8 class="fa-solid fa-house me-1"></i>
+                            Ballina
+                        </a>
+                    </li>
+
+
+                        <li b-5t848d0kp8 class="nav-item">
+                            <a class="nav-link" href="/sefaplikimi/Application/Create">
+                                <i b-5t848d0kp8 class="fa-solid fa-pen me-1"></i>
+                                Aplikimi për SEF
+                            </a>
+                        </li>
+                        <li b-5t848d0kp8 class="nav-item">
+                            <a class="nav-link" href="/sefaplikimi/PublicSEF">
+                                <i b-5t848d0kp8 class="fa-solid fa-building-shield me-1"></i>
+                                SEF-et e Certifikuar
+                            </a>
+                        </li>
+
+
+
+
+                    <li b-5t848d0kp8 class="nav-item">
+                        <a class="nav-link" href="/sefaplikimi/Njoftime">
+                            <i b-5t848d0kp8 class="fa-solid fa-bullhorn me-1"></i>
+                            Njoftime
+                        </a>
+                    </li>
+                </ul>
+
+                <!-- DJATHTAS -->
+                <ul b-5t848d0kp8 class="navbar-nav ms-lg-auto align-items-lg-center navbar-user-block">
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN -->
+    <main b-5t848d0kp8 role="main" class="page-wrapper py-3 py-md-4">
+        <div b-5t848d0kp8 class="page-content-inner">
+            
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-9">
+
+            <div class="card shadow-sm border-0 rounded-2">
+                <div class="card-header text-white rounded-top-2" style="background-color:#02438E;">
+                    <h4 class="mb-0">
+                        <i class="fa-solid fa-vial-circle-check me-2"></i>
+                        Testo para Aplikimit
+                    </h4>
+                </div>
+
+                <div class="card-body p-4">
+
+                    <div class="alert alert-info border-start border-1 border-primary">
+                        Kjo formë shërben për subjektet që dëshirojnë të testojnë SEF para se të aplikojnë për certifikim.
+                        Të dhënat janë të ndara në dy seksione: <strong>Certifikim të SEF</strong> dhe <strong>Fiskalizim</strong>.
+                    </div>
+
+                    <form method="post" id="preApplicationCreateForm" action="/sefaplikimi/PreApplication/Create">
+                        
+
+                        
+
+                        <!-- SEKSIONI 1 -->
+                        <div class="card border-0 shadow-sm mb-4">
+                            <div class="card-header text-white" style="background-color:#02438E;">
+                                <h5 class="mb-0">
+                                    <i class="fa-solid fa-clipboard-user me-2"></i>
+                                    Seksioni për Certifikim të SEF
+                                </h5>
+                            </div>
+
+                            <div class="card-body">
+
+                                <div class="alert alert-warning mb-3">
+                                    <i class="fa-solid fa-circle-info me-1"></i>
+                                    Plotësoni të dhënat bazë të personit/subjektit që kërkon testim para aplikimit për certifikim.
+                                </div>
+
+                                <!-- Lloji i Aplikantit -->
+                                <div class="mb-4">
+                                    <label class="form-label fw-semibold d-block mb-2">Lloji i Aplikantit</label>
+                                    <div class="d-flex gap-3">
+                                        <div class="aplicant-type-card" id="card-biznes" data-value="Biznes">
+                                            <input type="radio" name="AplikantType" id="rb-biznes" value="Biznes"
+                                                   class="d-none" checked />
+                                            <label for="rb-biznes" class="d-flex flex-column align-items-center justify-content-center border rounded-2 w-100" style="height:62px;">
+                                                <i class="fa-solid fa-building fa-lg"></i>
+                                                <span class="fw-semibold small">Biznes</span>
+                                            </label>
+                                        </div>
+                                        <div class="aplicant-type-card" id="card-person" data-value="PersonFizik">
+                                            <input type="radio" name="AplikantType" id="rb-person" value="PersonFizik"
+                                                   class="d-none"  />
+                                            <label for="rb-person" class="d-flex flex-column align-items-center justify-content-center border rounded-2 w-100" style="height:62px;">
+                                                <i class="fa-solid fa-user fa-lg"></i>
+                                                <span class="fw-semibold small">Person Fizik</span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label fw-semibold" for="FirstName">Emri</label>
+                                        <input class="form-control" type="text" data-val="true" data-val-required="Emri &#xEB;sht&#xEB; i detyruesh&#xEB;m." id="FirstName" name="FirstName" value="" />
+                                        <span class="text-danger field-validation-valid" data-valmsg-for="FirstName" data-valmsg-replace="true"></span>
+                                    </div>
+
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label fw-semibold" for="LastName">Mbiemri</label>
+                                        <input class="form-control" type="text" data-val="true" data-val-required="Mbiemri &#xEB;sht&#xEB; i detyruesh&#xEB;m." id="LastName" name="LastName" value="" />
+                                        <span class="text-danger field-validation-valid" data-valmsg-for="LastName" data-valmsg-replace="true"></span>
+                                    </div>
+                                </div>
+
+                                <!-- NUI - shfaqet vetem per Biznes -->
+                                <div class="mb-3" id="field-nui" style="display:none;">
+                                    <label class="form-label fw-semibold" for="NUI">NUI</label>
+                                    <input class="form-control" maxlength="9" type="text" data-val="true" data-val-length="NUI duhet t&#xEB; ket&#xEB; 9 shifra." data-val-length-max="9" data-val-length-min="9" data-val-regex="NUI duhet t&#xEB; p&#xEB;rb&#xEB;het vet&#xEB;m nga numra." data-val-regex-pattern="^\d{9}$" id="NUI" name="NUI" value="" />
+                                    <span class="text-danger field-validation-valid" data-valmsg-for="NUI" data-valmsg-replace="true"></span>
+                                    <small class="text-muted">NUI duhet të ketë 9 shifra.</small>
+                                </div>
+
+                                <!-- PersonalNumber - shfaqet vetem per Person Fizik -->
+                                <div class="mb-3" id="field-personal">
+                                    <label class="form-label fw-semibold" for="PersonalNumber">Numri Personal</label>
+                                    <input class="form-control" maxlength="10" type="text" id="PersonalNumber" name="PersonalNumber" value="" />
+                                    <span class="text-danger field-validation-valid" data-valmsg-for="PersonalNumber" data-valmsg-replace="true"></span>
+                                    <small class="text-muted">Numri Personal duhet të ketë 10 shifra.</small>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold" for="PhoneNumber">Numri i Telefonit</label>
+                                    <input class="form-control" placeholder="+38344123456" type="text" data-val="true" data-val-required="Numri i telefonit &#xEB;sht&#xEB; i detyruesh&#xEB;m." id="PhoneNumber" name="PhoneNumber" value="" />
+                                    <span class="text-danger field-validation-valid" data-valmsg-for="PhoneNumber" data-valmsg-replace="true"></span>
+                                    <small class="text-muted">
+                                        Shkruani numrin në format ndërkombëtar, p.sh. +38344123456.
+                                    </small>
+                                </div>
+
+                                <div class="mb-0">
+                                    <label class="form-label fw-semibold" for="Email">Email</label>
+                                    <input class="form-control" type="email" data-val="true" data-val-email="Email adresa nuk &#xEB;sht&#xEB; valide." data-val-required="Email adresa &#xEB;sht&#xEB; e detyrueshme." id="Email" name="Email" value="" />
+                                    <span class="text-danger field-validation-valid" data-valmsg-for="Email" data-valmsg-replace="true"></span>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- SEKSIONI 2 -->
+                        <div class="card border-0 shadow-sm mb-4">
+                            <div class="card-header text-white" style="background-color:#198754;">
+                                <h5 class="mb-0">
+                                    <i class="fa-solid fa-receipt me-2"></i>
+                                    Seksioni për Fiskalizim
+                                </h5>
+                            </div>
+
+                            <div class="card-body">
+
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label fw-semibold" for="FiscalizationNUI">NUI</label>
+                                        <input class="form-control" maxlength="9" placeholder="Shkruani NUI për fiskalizim" type="text" data-val="true" data-val-length="NUI p&#xEB;r fiskalizim duhet t&#xEB; ket&#xEB; 9 shifra." data-val-length-max="9" data-val-length-min="9" data-val-regex="NUI p&#xEB;r fiskalizim duhet t&#xEB; p&#xEB;rb&#xEB;het vet&#xEB;m nga numra." data-val-regex-pattern="^\d{9}$" data-val-required="NUI &#xEB;sht&#xEB; i detyruesh&#xEB;m." id="FiscalizationNUI" name="FiscalizationNUI" value="" />
+                                        <span class="text-danger field-validation-valid" data-valmsg-for="FiscalizationNUI" data-valmsg-replace="true"></span>
+                                        <small class="text-muted">
+                                            NUI i subjektit që do të regjistrohet për fiskalizim.
+                                        </small>
+                                    </div>
+
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label fw-semibold" for="FiscalizationTaxPayerName">Emri i Tatimpaguesit</label>
+                                        <input class="form-control" placeholder="Shkruani emrin e tatimpaguesit" type="text" data-val="true" data-val-required="Emri i Tatimpaguesit &#xEB;sht&#xEB; i detyruesh&#xEB;m." id="FiscalizationTaxPayerName" name="FiscalizationTaxPayerName" value="" />
+                                        <span class="text-danger field-validation-valid" data-valmsg-for="FiscalizationTaxPayerName" data-valmsg-replace="true"></span>
+                                        <small class="text-muted">
+                                            Emri i tatimpaguesit siç duhet të shfaqet në procesin e fiskalizimit.
+                                        </small>
+                                    </div>
+                                </div>
+
+                                <div class="alert alert-warning mb-0">
+                                    <i class="fa-solid fa-circle-info me-1"></i>
+                                    Nr. i fiskalizimit do të gjenerohet automatikisht nga sistemi gjatë dërgimit të kërkesës.
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="d-flex justify-content-between flex-wrap gap-2 mt-4 form-actions-row">
+                            <a class="btn btn-secondary rounded-pill px-4" href="/sefaplikimi">
+                                <i class="fa-solid fa-arrow-left me-2"></i>
+                                Kthehu
+                            </a>
+
+                            <button type="submit" id="preApplicationSubmitBtn" class="btn text-white rounded-pill px-4" style="background-color:#02438E;">
+                                <i class="fa-solid fa-paper-plane me-2"></i>
+                                Dërgo kërkesën për testim
+                            </button>
+                        </div>
+
+                    <input name="__RequestVerificationToken" type="hidden" value="CfDJ8AtSB049hI5EjtZJkexc6Fed2apxxHQDWSs6lqzrK7DmF4zMvdN2Z5oWQXRok-ijIfhhSOMAAhUjsPVEqReYUHZDb8_W7aRwhs7RfBpLwDSX8t8pL7vSA-mSuPgE4U1nw330GJhYCs0YLhOet0xmT6Y" /></form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer b-5t848d0kp8 class="footer-atk mt-auto">
+        <div b-5t848d0kp8 class="container">
+            <div b-5t848d0kp8 class="row footer-cols">
+                <div b-5t848d0kp8 class="col-6 col-sm-4 col-md-2 footer-col">
+                    <h6 b-5t848d0kp8 class="footer-heading">Ballina</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Ballina</a></li>
+                    </ul>
+                    <h6 b-5t848d0kp8 class="footer-heading mt-3">Për ne</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Webmail</a></li>
+                    </ul>
+                </div>
+                <div b-5t848d0kp8 class="col-6 col-sm-4 col-md-2 footer-col">
+                    <h6 b-5t848d0kp8 class="footer-heading">Legjislacioni</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Ligjet</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Rregulloret</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Udhëzime Administrative</a></li>
+                    </ul>
+                </div>
+                <div b-5t848d0kp8 class="col-6 col-sm-4 col-md-2 footer-col">
+                    <h6 b-5t848d0kp8 class="footer-heading">Marrëveshjet</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Marrëveshjet ndërkombëtare</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">FATCA</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Memorandumet e bashkëpunimit</a></li>
+                    </ul>
+                </div>
+                <div b-5t848d0kp8 class="col-6 col-sm-4 col-md-2 footer-col">
+                    <h6 b-5t848d0kp8 class="footer-heading">Publikimet</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Dokumente</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Raportet e punës</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Punësimi</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Tenderët/Shpallje publike</a></li>
+                    </ul>
+                </div>
+                <div b-5t848d0kp8 class="col-6 col-sm-4 col-md-2 footer-col">
+                    <h6 b-5t848d0kp8 class="footer-heading">Multimedia</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Fletëpalosje dhe broshura</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Manuale &amp; Prezantime</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Video</a></li>
+                    </ul>
+                </div>
+                <div b-5t848d0kp8 class="col-6 col-sm-4 col-md-2 footer-col">
+                    <h6 b-5t848d0kp8 class="footer-heading">Pyetje të shpeshta – FAQ</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Pyetje të shpeshta – FAQ</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Kontakti</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div b-5t848d0kp8 class="footer-bottom">
+            <div b-5t848d0kp8 class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <span b-5t848d0kp8><i b-5t848d0kp8 class="fas fa-map-marker-alt me-1"></i> Këndi i Rrugëve Dëshmorët e Kombit dhe Bill Klinton, 10 000 Prishtinë</span>
+                <span b-5t848d0kp8><i b-5t848d0kp8 class="fas fa-envelope me-1"></i> <a b-5t848d0kp8 href="mailto:info@atk-ks.org">info@atk-ks.org</a></span>
+                <span b-5t848d0kp8>© 2026 Administrata Tatimore e Kosovës (ATK) · AplicationSEF vv1.5</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/sefaplikimi/lib/jquery/dist/jquery.min.js"></script>
+    <script src="/sefaplikimi/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/sefaplikimi/js/site.js?v=tX_vssCbvA4i-aJJ40NP_eOmVstLAjsDx5bDxUrcs8g"></script>
+
+    <!-- DataTables -->
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+    <script src="/sefaplikimi/js/datatables-atk.js?v=brGmrY9BRuVrRuRJPOI5fjHyPXvfd-jVtiRd73CZ2qQ"></script>
+    <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/js/intlTelInput.min.js"></script>
+
+    
+    <script src="/sefaplikimi/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+<script src="/sefaplikimi/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js"></script>
+
+
+    <style>
+        .aplicant-type-card {
+            width: 140px;
+        }
+        .aplicant-type-card label {
+            cursor: pointer;
+            border-color: #dee2e6 !important;
+            color: #555;
+            transition: border-color 0.15s, color 0.15s, background 0.15s;
+            user-select: none;
+            gap: 0.4rem;
+        }
+        .aplicant-type-card input:checked + label {
+            border-color: var(--sef-primary, #013366) !important;
+            color: var(--sef-primary, #013366);
+            background-color: rgba(1, 51, 102, 0.06);
+            font-weight: 700;
+        }
+        .aplicant-type-card label:hover {
+            border-color: var(--sef-primary, #013366) !important;
+            color: var(--sef-primary, #013366);
+        }
+    </style>
+
+    <script>
+        (function () {
+            const rbPerson = document.getElementById("rb-person");
+            const rbBiznes = document.getElementById("rb-biznes");
+            const fieldNui = document.getElementById("field-nui");
+            const fieldPersonal = document.getElementById("field-personal");
+            const inputNui = document.getElementById("NUI");
+            const inputPersonal = document.getElementById("PersonalNumber");
+
+            function applyType(type) {
+                if (type === "Biznes") {
+                    fieldNui.style.display = "";
+                    fieldPersonal.style.display = "none";
+                    if (inputPersonal) inputPersonal.value = "";
+                } else {
+                    fieldNui.style.display = "none";
+                    fieldPersonal.style.display = "";
+                    if (inputNui) inputNui.value = "";
+                }
+            }
+
+            // Gjendja fillestare
+            applyType(rbPerson && rbPerson.checked ? "PersonFizik" : "Biznes");
+
+            rbPerson.addEventListener("change", () => applyType("PersonFizik"));
+            rbBiznes.addEventListener("change", () => applyType("Biznes"));
+
+            const form = document.getElementById("preApplicationCreateForm");
+            const submitBtn = document.getElementById("preApplicationSubmitBtn");
+
+            if (form && submitBtn) {
+                form.addEventListener("submit", function () {
+                    submitBtn.disabled = true;
+                    submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>Duke dërguar...';
+                });
+            }
+        })();
+    </script>
+
+
+    
+</body>
+</html>

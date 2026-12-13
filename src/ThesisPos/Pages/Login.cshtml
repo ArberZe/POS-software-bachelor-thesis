@@ -1,0 +1,55 @@
+@page
+@model ThesisPos.Pages.LoginModel
+<main class="login-shell"><section class="login-story">
+<a class="wordmark" href="/">Thesis<span> POS</span></a>
+<div><p class="eyebrow" data-i="loginEyebrow">@UiText.T("loginEyebrow")</p>
+<h1><span data-i="loginTitle1">@UiText.T("loginTitle1")</span><br><span data-i="loginTitle2">@UiText.T("loginTitle2")</span></h1>
+<p data-i="loginIntro">@UiText.T("loginIntro")</p><div class="login-graphic" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div></div>
+<small>Windows · <span data-i="@Model.Mode">@UiText.T(Model.Mode)</span> · 0.1.0</small></section>
+<section class="login-form pin-login"><partial name="_LanguageSelector" />
+<span class="badge"><span data-i="@Model.Mode">@UiText.T(Model.Mode)</span> — <span data-i="Jo për shitje reale.">@UiText.T("Jo për shitje reale.")</span></span>
+<h2 data-i="@(Model.Setup ? "pinSetupTitle" : "loginWelcome")">@UiText.T(Model.Setup ? "pinSetupTitle" : "loginWelcome")</h2>
+<p data-i="@(Model.Setup ? "pinSetupHelp" : "pinLoginHelp")">@UiText.T(Model.Setup ? "pinSetupHelp" : "pinLoginHelp")</p>
+<form method="post" asp-page-handler="@(Model.Setup ? "Setup" : null)" id="pin-login-form" data-auto-login="@(Model.Setup ? "false" : "true")">
+<label><span data-i="chooseOperator">@UiText.T("chooseOperator")</span>
+<select asp-for="Username" required>
+<option value="" data-i="chooseOperator">@UiText.T("chooseOperator")</option>
+@foreach (var worker in Model.Operators.Where(x => Model.Setup ? !x.PinReady : x.PinReady))
+{
+<option value="@worker.Username" data-content="@worker.Name">@UiText.Content(worker.Name) (@worker.Username)</option>
+}
+</select></label>
+@if (Model.Setup)
+{
+<label><span data-i="existingPassword">@UiText.T("existingPassword")</span><input asp-for="Password" type="password" required maxlength="200" autocomplete="current-password"></label>
+}
+<label><span data-i="@(Model.Setup ? "newPin" : "pinLabel")">@UiText.T(Model.Setup ? "newPin" : "pinLabel")</span>
+<input asp-for="Pin" class="pin-input" type="password" inputmode="numeric" pattern="[0-9]{6}" minlength="6" maxlength="6" required autocomplete="off" data-pin-field></label>
+@if (Model.Setup)
+{
+<label><span data-i="confirmPin">@UiText.T("confirmPin")</span><input asp-for="ConfirmPin" class="pin-input" type="password" inputmode="numeric" pattern="[0-9]{6}" minlength="6" maxlength="6" required autocomplete="off" data-pin-field></label>
+}
+<div class="pin-keypad" role="group" data-i-aria="pinKeypad" aria-label="@UiText.T("pinKeypad")">
+@foreach (var digit in new[] { "1", "2", "3", "4", "5", "6", "7", "8", "9" })
+{
+<button type="button" data-digit="@digit">@digit</button>
+}
+<button type="button" data-pin-clear data-i="pinClear">@UiText.T("pinClear")</button>
+<button type="button" data-digit="0">0</button>
+<button type="button" data-pin-backspace data-i-aria="pinBackspace" aria-label="@UiText.T("pinBackspace")">⌫</button>
+</div>
+@if (Model.Error != null) { <p class="error" role="alert" data-i="@Model.Error">@UiText.T(Model.Error)</p> }
+<button class="primary" type="submit" data-i="@(Model.Setup ? "pinSetupSubmit" : "loginButton")">@UiText.T(Model.Setup ? "pinSetupSubmit" : "loginButton")</button>
+</form>
+@if (Model.Setup)
+{
+<a href="/Login" data-i="backToPin">@UiText.T("backToPin")</a>
+}
+else if (Model.Operators.Any(x => !x.PinReady))
+{
+<a href="/Login?setup=true" data-i="pinSetupTitle">@UiText.T("pinSetupTitle")</a>
+}
+<p class="muted" data-i="pinHelpManager">@UiText.T("pinHelpManager")</p>
+</section></main>
+@section Scripts { <script src="~/js/pin-login.js" asp-append-version="true"></script> }
+

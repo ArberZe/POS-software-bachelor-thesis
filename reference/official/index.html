@@ -1,0 +1,764 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#02438E" />
+    <title>Ballina - AplicationSEF</title>
+    
+
+    <link rel="stylesheet" href="/sefaplikimi/lib/bootstrap/dist/css/bootstrap.min.css?v=sKIQRfQriISuQ9l_44b1zHfQniGXJhGonVtB2LlSuIs" />
+    <link rel="stylesheet" href="/sefaplikimi/css/site.css?v=jd83X26HaVEOfs5LxK1zALuqL8JAsIJTTgkLA4rfOzU" />
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/css/intlTelInput.css" />
+
+    <!-- DataTables CSS -->
+    <link rel="stylesheet"
+          href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css" />
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    
+</head>
+<body>
+
+    
+    <!-- TOP BAR -->
+    <!-- <div class="top-bar py-2">
+        <div class="container-fluid d-flex justify-content-between align-items-center flex-wrap">
+            <div>
+                <a href="#">Shqip</a>
+                <a href="#">English</a>
+                <a href="#">Srpski</a>
+            </div>
+
+            <div class="user-info">
+            </div>
+        </div>
+    </div> -->
+
+    <!-- HEADER INSTITUCIONAL -->
+    <header b-5t848d0kp8 class="institution-header">
+        <div b-5t848d0kp8 class="container">
+            <div b-5t848d0kp8 class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+                <img src="/sefaplikimi/images/atk-logo.png" alt="ATK Logo" class="institution-logo" id="institutionLogo" data-login-url="/sefaplikimi/Identity/Account/Login" />
+                <!--
+                <div>
+                    <div class="institution-title">Administrata Tatimore e Kosovës</div>
+                    <div class="institution-subtitle">AplicationSEF – Sistemi i Menaxhimit të Aplikimeve</div>
+                </div>
+                -->
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav b-5t848d0kp8 class="navbar navbar-expand-lg main-navbar sticky-top mb-0">
+        <div b-5t848d0kp8 class="container">
+            <!--<a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">
+                AplicationSEF
+            </a> b-5t848d0kp8-->
+
+            <button b-5t848d0kp8 class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarMain" aria-controls="navbarMain"
+                    aria-expanded="false" aria-label="Hap menunë">
+                <span b-5t848d0kp8 class="navbar-toggler-icon"></span>
+            </button>
+
+            <div b-5t848d0kp8 class="collapse navbar-collapse" id="navbarMain">
+
+                <!-- MAJTAS -->
+                <ul b-5t848d0kp8 class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li b-5t848d0kp8 class="nav-item">
+                        <a class="nav-link" href="/sefaplikimi">
+                            <i b-5t848d0kp8 class="fa-solid fa-house me-1"></i>
+                            Ballina
+                        </a>
+                    </li>
+
+
+                        <li b-5t848d0kp8 class="nav-item">
+                            <a class="nav-link" href="/sefaplikimi/Application/Create">
+                                <i b-5t848d0kp8 class="fa-solid fa-pen me-1"></i>
+                                Aplikimi për SEF
+                            </a>
+                        </li>
+                        <li b-5t848d0kp8 class="nav-item">
+                            <a class="nav-link" href="/sefaplikimi/PublicSEF">
+                                <i b-5t848d0kp8 class="fa-solid fa-building-shield me-1"></i>
+                                SEF-et e Certifikuar
+                            </a>
+                        </li>
+
+
+
+
+                    <li b-5t848d0kp8 class="nav-item">
+                        <a class="nav-link" href="/sefaplikimi/Njoftime">
+                            <i b-5t848d0kp8 class="fa-solid fa-bullhorn me-1"></i>
+                            Njoftime
+                        </a>
+                    </li>
+                </ul>
+
+                <!-- DJATHTAS -->
+                <ul b-5t848d0kp8 class="navbar-nav ms-lg-auto align-items-lg-center navbar-user-block">
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN -->
+    <main b-5t848d0kp8 role="main" class="page-wrapper py-3 py-md-4">
+        <div b-5t848d0kp8 class="page-content-inner">
+            
+
+
+
+
+<div class="container mt-4">
+
+    <!-- ================= FEATURED SECTION ================= -->
+    
+    <div class="row mb-5">
+        
+        <div class="col-md-6">
+            <div class="card shadow-sm border-0 rounded-4 featured-card h-100">
+                <div class="card-body">
+                    <h4 class="fw-bold">Informacion i rëndësishëm</h4>
+
+                            <div class="mb-3">
+                                <h6 class="fw-semibold mb-1">Specifikat e implementimit t&#xEB; SEF (Github - Fiskalizimi)</h6>
+
+                                    <p class="text-muted small mb-1">K&#xEB;tu mund t&#xEB; gjeni p&#xEB;rshkrimin rreth implementimit dhe integrimit me Sistemin Elektronik Fiskal me Sistemin Informativ t&#xEB; ATK. Procesi p&#xEB;rfshin nd&#xEB;rtimin e kupon&#xEB;ve fiskal&#xEB; (Kuponat e Qytetar&#xEB;ve dhe POS), n&#xEB;nshkrimin dixhital t&#xEB; tyre dhe d&#xEB;rgimin e tyre n&#xEB; sh&#xEB;rbimin e fiskalizimit. Ky udh&#xEB;zues ju udh&#xEB;zon n&#xEB;p&#xEB;r hapat e nevojsh&#xEB;m p&#xEB;r t&#xEB; integruar dhe ekzekutuar zgjidhjen.</p>
+
+                                    <a href="https://github.com/fiskalizimi" target="_blank" class="read-more-link">
+                                        Lexo m&#xEB; shum&#xEB;
+                                        <i class="fas fa-arrow-right ms-1"></i>
+                                    </a>
+                            </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card shadow-sm border-0 rounded-4 featured-card h-100">
+                <div class="card-body">
+                    <h4 class="fw-bold">Dokumentacioni Zyrtar</h4>
+
+                            <div class="mb-3">
+                                <h6 class="fw-semibold mb-1">Kushtet dhe procedurat p&#xEB;r Aplikimin, Certifikimin dhe Mir&#xEB;mbajtjen e Softuer&#xEB;ve Elektronik&#xEB; Fiskal&#xEB; (SEF)</h6>
+
+                                    <p class="text-muted small mb-1">Ketu mund t&#x27;i shkarkoni Kushtet dhe procedurat p&#xEB;r Aplikimin, Certifikimin dhe Mir&#xEB;mbajtjen e Softuer&#xEB;ve Elektronik&#xEB; Fiskal&#xEB; (SEF)</p>
+
+                                    <a href="https://www.atk-ks.org/wp-content/uploads/2018/12/Kushtet-dhe-Procedurat-per-Aplikimin-Certifikimin-dhe-Mirembajtjen-e-Softuereve-Elektronike-Fiskale-SEF.pdf" target="_blank" class="read-more-link">
+                                        Lexo m&#xEB; shum&#xEB;
+                                        <i class="fas fa-arrow-right ms-1"></i>
+                                    </a>
+                            </div>
+                </div>
+            </div>
+        </div>
+        
+
+    </div>
+
+
+    <!-- ================= DOCUMENT LIST ================= -->
+
+    <div class="card shadow-sm border-0 rounded-4">
+        <div class="card-body">
+
+            <div class="row g-2 mb-4">
+                <div class="col-12 col-sm-6">
+                    <a class="btn btn-outline-primary btn-lg rounded-2 shadow-sm w-100" href="/sefaplikimi/PreApplication/Create">
+                        <i class="fa-solid fa-vial-circle-check me-2"></i>
+                        Testo para Aplikimit
+                    </a>
+                </div>
+
+                <div class="col-12 col-sm-6">
+                    <a class="btn btn-outline-primary btn-lg rounded-2 shadow-sm w-100" href="/sefaplikimi/PreApplication/VerifyTests">
+                        <i class="fa-solid fa-clipboard-check me-2"></i>
+                        Verifiko testimet
+                    </a>
+                </div>
+            </div>
+
+            <h4 class="mb-4 fw-bold">
+                <i class="fas fa-folder-open me-2" style="color: #013366;"></i>
+                Dokumentet e Publikuara
+            </h4>
+
+            <div class="document-filters mb-3">
+                <div class="search-box">
+                    <div class="input-group search-input-group">
+                        <span class="input-group-text">
+                            <i class="fas fa-magnifying-glass"></i>
+                        </span>
+                        <input type="text"
+                               id="documentSearch"
+                               class="form-control"
+                               placeholder="Kërko dokument..." />
+                    </div>
+                </div>
+
+                <div class="category-box">
+                    <div class="dropdown w-100 custom-category-dropdown">
+                        <button class="btn dropdown-toggle w-100 d-flex justify-content-between align-items-center"
+                                type="button"
+                                id="categoryFilterDropdown"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                            <span id="selectedCategoryLabel">Të gjitha kategoritë</span>
+                        </button>
+                        <ul class="dropdown-menu w-100" aria-labelledby="categoryFilterDropdown">
+                            <li>
+                                <a class="dropdown-item active" href="#" data-value="">
+                                    Të gjitha kategoritë
+                                </a>
+                            </li>
+                                <li>
+                                    <a class="dropdown-item" href="#" data-value="Ligj">
+                                        Ligj
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#" data-value="UdhezimAdministrativ">
+                                        UdhezimAdministrativ
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#" data-value="Rregullore">
+                                        Rregullore
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#" data-value="SpecifikaTeknike">
+                                        SpecifikaTeknike
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#" data-value="TeTjera">
+                                        TeTjera
+                                    </a>
+                                </li>
+                        </ul>
+                        <input type="hidden" id="categoryFilter" value="" />
+                    </div>
+                </div>
+            </div>
+
+            <div class="table-responsive">
+
+                <table id="documentsTable"
+                       class="table table-hover align-middle">
+
+                    <thead class="documents-table-header">
+                        <tr>
+                            <th class="d-none d-md-table-cell">Lloji</th>
+                            <th>Titulli</th>
+                            <th class="d-none d-md-table-cell">Data</th>
+                            <th class="d-none d-md-table-cell">Shkarkime</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                            <tr data-category="Ligj">
+                                <td class="d-none d-md-table-cell">
+                                    <span class="badge bg-secondary">
+                                        Ligj
+                                    </span>
+                                </td>
+
+                                <td class="fw-semibold">
+
+
+                                    <i class="fas fa-file-pdf text-danger me-2"></i>
+                                    Ligji Nr.08/L-257 &#x2013; LIGJ P&#xCB;R ATK
+
+                                </td>
+
+
+                                <td class="d-none d-md-table-cell">
+                                    31.03.2026
+                                </td>
+
+                                <td class="d-none d-md-table-cell">
+                                    <span class="badge bg-secondary">
+                                        1745
+                                    </span>
+                                </td>
+
+                                <td class="text-end">
+
+                                    <div class="action-btn-group">
+                                        <!-- OPEN -->
+                                        <a href="/sefaplikimi/uploads/documents/50ac31d7-30ef-4f8b-9cec-a321f8f8a046.pdf"
+                                           target="_blank"
+                                           class="btn btn-sm btn-outline-primary px-3">
+                                            Hap
+                                        </a>
+
+                                        <!-- DOWNLOAD -->
+                                        <a class="btn btn-sm btn-primary px-3" href="/sefaplikimi/Home/Download/5">
+                                            Shkarko
+                                        </a>
+                                    </div>
+
+                                </td>
+                            </tr>
+                            <tr data-category="UdhezimAdministrativ">
+                                <td class="d-none d-md-table-cell">
+                                    <span class="badge bg-secondary">
+                                        UdhezimAdministrativ
+                                    </span>
+                                </td>
+
+                                <td class="fw-semibold">
+
+
+                                    <i class="fas fa-file-pdf text-danger me-2"></i>
+                                    Udh&#xEB;zim Administrativ (MF) Nr. 01/2026 p&#xEB;r Shfryt&#xEB;zimin e PEF/SF/SEF
+
+                                </td>
+
+
+                                <td class="d-none d-md-table-cell">
+                                    14.05.2026
+                                </td>
+
+                                <td class="d-none d-md-table-cell">
+                                    <span class="badge bg-secondary">
+                                        1353
+                                    </span>
+                                </td>
+
+                                <td class="text-end">
+
+                                    <div class="action-btn-group">
+                                        <!-- OPEN -->
+                                        <a href="/sefaplikimi/uploads/documents/87a43adf-6ee2-42e5-a5af-043c031f514f.pdf"
+                                           target="_blank"
+                                           class="btn btn-sm btn-outline-primary px-3">
+                                            Hap
+                                        </a>
+
+                                        <!-- DOWNLOAD -->
+                                        <a class="btn btn-sm btn-primary px-3" href="/sefaplikimi/Home/Download/7">
+                                            Shkarko
+                                        </a>
+                                    </div>
+
+                                </td>
+                            </tr>
+                            <tr data-category="SpecifikaTeknike">
+                                <td class="d-none d-md-table-cell">
+                                    <span class="badge bg-secondary">
+                                        SpecifikaTeknike
+                                    </span>
+                                </td>
+
+                                <td class="fw-semibold">
+
+
+                                    <i class="fas fa-file-pdf text-danger me-2"></i>
+                                    Ndryshim-Plot&#xEB;simi i K&#xEB;rkesave Specifike, Teknike dhe Funksionale p&#xEB;r PEF/SF/SEF
+
+                                </td>
+
+
+                                <td class="d-none d-md-table-cell">
+                                    22.06.2026
+                                </td>
+
+                                <td class="d-none d-md-table-cell">
+                                    <span class="badge bg-secondary">
+                                        1213
+                                    </span>
+                                </td>
+
+                                <td class="text-end">
+
+                                    <div class="action-btn-group">
+                                        <!-- OPEN -->
+                                        <a href="/sefaplikimi/uploads/documents/4994a4cd-75c8-46fd-bb7c-d541e4aa0e40.pdf"
+                                           target="_blank"
+                                           class="btn btn-sm btn-outline-primary px-3">
+                                            Hap
+                                        </a>
+
+                                        <!-- DOWNLOAD -->
+                                        <a class="btn btn-sm btn-primary px-3" href="/sefaplikimi/Home/Download/12">
+                                            Shkarko
+                                        </a>
+                                    </div>
+
+                                </td>
+                            </tr>
+                            <tr data-category="SpecifikaTeknike">
+                                <td class="d-none d-md-table-cell">
+                                    <span class="badge bg-secondary">
+                                        SpecifikaTeknike
+                                    </span>
+                                </td>
+
+                                <td class="fw-semibold">
+
+
+                                    <i class="fas fa-file-pdf text-danger me-2"></i>
+                                    K&#xEB;rkesat specifike teknike dhe funksionale p&#xEB;r PEF/SF/SEF
+
+                                </td>
+
+
+                                <td class="d-none d-md-table-cell">
+                                    01.06.2026
+                                </td>
+
+                                <td class="d-none d-md-table-cell">
+                                    <span class="badge bg-secondary">
+                                        1540
+                                    </span>
+                                </td>
+
+                                <td class="text-end">
+
+                                    <div class="action-btn-group">
+                                        <!-- OPEN -->
+                                        <a href="/sefaplikimi/uploads/documents/150ab6cc-084f-490d-b5fc-d8639d0287dc.pdf"
+                                           target="_blank"
+                                           class="btn btn-sm btn-outline-primary px-3">
+                                            Hap
+                                        </a>
+
+                                        <!-- DOWNLOAD -->
+                                        <a class="btn btn-sm btn-primary px-3" href="/sefaplikimi/Home/Download/8">
+                                            Shkarko
+                                        </a>
+                                    </div>
+
+                                </td>
+                            </tr>
+                            <tr data-category="TeTjera">
+                                <td class="d-none d-md-table-cell">
+                                    <span class="badge bg-secondary">
+                                        TeTjera
+                                    </span>
+                                </td>
+
+                                <td class="fw-semibold">
+
+
+                                    <i class="fas fa-file-word text-primary me-2"></i>
+                                    Nj&#xEB;sit&#xEB; Mat&#xEB;se dhe Kategorit&#xEB; e mallrave dhe sh&#xEB;rbimeve
+
+                                </td>
+
+
+                                <td class="d-none d-md-table-cell">
+                                    29.09.2026
+                                </td>
+
+                                <td class="d-none d-md-table-cell">
+                                    <span class="badge bg-secondary">
+                                        623
+                                    </span>
+                                </td>
+
+                                <td class="text-end">
+
+                                    <div class="action-btn-group">
+                                        <!-- OPEN -->
+                                        <a href="/sefaplikimi/uploads/documents/1d551126-ea39-49eb-8b89-6e0deb6e117f.docx"
+                                           target="_blank"
+                                           class="btn btn-sm btn-outline-primary px-3">
+                                            Hap
+                                        </a>
+
+                                        <!-- DOWNLOAD -->
+                                        <a class="btn btn-sm btn-primary px-3" href="/sefaplikimi/Home/Download/14">
+                                            Shkarko
+                                        </a>
+                                    </div>
+
+                                </td>
+                            </tr>
+                            <tr data-category="TeTjera">
+                                <td class="d-none d-md-table-cell">
+                                    <span class="badge bg-secondary">
+                                        TeTjera
+                                    </span>
+                                </td>
+
+                                <td class="fw-semibold">
+
+
+                                    <i class="fas fa-file-pdf text-danger me-2"></i>
+                                    Kushtet dhe procedurat p&#xEB;r aplikimin, certifikimin dhe mir&#xEB;mbajtjen e SEF
+
+                                </td>
+
+
+                                <td class="d-none d-md-table-cell">
+                                    03.07.2026
+                                </td>
+
+                                <td class="d-none d-md-table-cell">
+                                    <span class="badge bg-secondary">
+                                        1038
+                                    </span>
+                                </td>
+
+                                <td class="text-end">
+
+                                    <div class="action-btn-group">
+                                        <!-- OPEN -->
+                                        <a href="/sefaplikimi/uploads/documents/0d8c2056-98ad-403a-a685-57e8cf33d1cc.pdf"
+                                           target="_blank"
+                                           class="btn btn-sm btn-outline-primary px-3">
+                                            Hap
+                                        </a>
+
+                                        <!-- DOWNLOAD -->
+                                        <a class="btn btn-sm btn-primary px-3" href="/sefaplikimi/Home/Download/13">
+                                            Shkarko
+                                        </a>
+                                    </div>
+
+                                </td>
+                            </tr>
+                            <tr data-category="TeTjera">
+                                <td class="d-none d-md-table-cell">
+                                    <span class="badge bg-secondary">
+                                        TeTjera
+                                    </span>
+                                </td>
+
+                                <td class="fw-semibold">
+
+
+                                    <i class="fas fa-file-pdf text-danger me-2"></i>
+                                    Udh&#xEB;zues i p&#xEB;rdorimit t&#xEB; sistemit p&#xEB;r Testim dhe Aplikim p&#xEB;r Certifikim t&#xEB; SEF
+
+                                </td>
+
+
+                                <td class="d-none d-md-table-cell">
+                                    04.06.2026
+                                </td>
+
+                                <td class="d-none d-md-table-cell">
+                                    <span class="badge bg-secondary">
+                                        1164
+                                    </span>
+                                </td>
+
+                                <td class="text-end">
+
+                                    <div class="action-btn-group">
+                                        <!-- OPEN -->
+                                        <a href="/sefaplikimi/uploads/documents/1e869fe5-02a2-4471-95a8-0ec6844d6f12.pdf"
+                                           target="_blank"
+                                           class="btn btn-sm btn-outline-primary px-3">
+                                            Hap
+                                        </a>
+
+                                        <!-- DOWNLOAD -->
+                                        <a class="btn btn-sm btn-primary px-3" href="/sefaplikimi/Home/Download/10">
+                                            Shkarko
+                                        </a>
+                                    </div>
+
+                                </td>
+                            </tr>
+                            <tr data-category="TeTjera">
+                                <td class="d-none d-md-table-cell">
+                                    <span class="badge bg-secondary">
+                                        TeTjera
+                                    </span>
+                                </td>
+
+                                <td class="fw-semibold">
+
+
+                                    <i class="fas fa-file-pdf text-danger me-2"></i>
+                                    K&#xCB;RKES&#xCB; P&#xCB;R CERTIFIKIM DHE MIR&#xCB;MBAJTJE T&#xCB; SOFTUER&#xCB;VE ELEKTRONIK FISKAL (SEF)
+
+                                </td>
+
+
+                                <td class="d-none d-md-table-cell">
+                                    04.06.2026
+                                </td>
+
+                                <td class="d-none d-md-table-cell">
+                                    <span class="badge bg-secondary">
+                                        1070
+                                    </span>
+                                </td>
+
+                                <td class="text-end">
+
+                                    <div class="action-btn-group">
+                                        <!-- OPEN -->
+                                        <a href="/sefaplikimi/uploads/documents/1ae65d61-178f-4669-8b8a-c7056811a3ba.pdf"
+                                           target="_blank"
+                                           class="btn btn-sm btn-outline-primary px-3">
+                                            Hap
+                                        </a>
+
+                                        <!-- DOWNLOAD -->
+                                        <a class="btn btn-sm btn-primary px-3" href="/sefaplikimi/Home/Download/11">
+                                            Shkarko
+                                        </a>
+                                    </div>
+
+                                </td>
+                            </tr>
+                    </tbody>
+
+                </table>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer b-5t848d0kp8 class="footer-atk mt-auto">
+        <div b-5t848d0kp8 class="container">
+            <div b-5t848d0kp8 class="row footer-cols">
+                <div b-5t848d0kp8 class="col-6 col-sm-4 col-md-2 footer-col">
+                    <h6 b-5t848d0kp8 class="footer-heading">Ballina</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Ballina</a></li>
+                    </ul>
+                    <h6 b-5t848d0kp8 class="footer-heading mt-3">Për ne</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Webmail</a></li>
+                    </ul>
+                </div>
+                <div b-5t848d0kp8 class="col-6 col-sm-4 col-md-2 footer-col">
+                    <h6 b-5t848d0kp8 class="footer-heading">Legjislacioni</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Ligjet</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Rregulloret</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Udhëzime Administrative</a></li>
+                    </ul>
+                </div>
+                <div b-5t848d0kp8 class="col-6 col-sm-4 col-md-2 footer-col">
+                    <h6 b-5t848d0kp8 class="footer-heading">Marrëveshjet</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Marrëveshjet ndërkombëtare</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">FATCA</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Memorandumet e bashkëpunimit</a></li>
+                    </ul>
+                </div>
+                <div b-5t848d0kp8 class="col-6 col-sm-4 col-md-2 footer-col">
+                    <h6 b-5t848d0kp8 class="footer-heading">Publikimet</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Dokumente</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Raportet e punës</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Punësimi</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Tenderët/Shpallje publike</a></li>
+                    </ul>
+                </div>
+                <div b-5t848d0kp8 class="col-6 col-sm-4 col-md-2 footer-col">
+                    <h6 b-5t848d0kp8 class="footer-heading">Multimedia</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Fletëpalosje dhe broshura</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Manuale &amp; Prezantime</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Video</a></li>
+                    </ul>
+                </div>
+                <div b-5t848d0kp8 class="col-6 col-sm-4 col-md-2 footer-col">
+                    <h6 b-5t848d0kp8 class="footer-heading">Pyetje të shpeshta – FAQ</h6>
+                    <ul b-5t848d0kp8 class="footer-links">
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Pyetje të shpeshta – FAQ</a></li>
+                        <li b-5t848d0kp8><a b-5t848d0kp8 href="https://www.atk-ks.org/" target="_blank" rel="noopener">Kontakti</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div b-5t848d0kp8 class="footer-bottom">
+            <div b-5t848d0kp8 class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <span b-5t848d0kp8><i b-5t848d0kp8 class="fas fa-map-marker-alt me-1"></i> Këndi i Rrugëve Dëshmorët e Kombit dhe Bill Klinton, 10 000 Prishtinë</span>
+                <span b-5t848d0kp8><i b-5t848d0kp8 class="fas fa-envelope me-1"></i> <a b-5t848d0kp8 href="mailto:info@atk-ks.org">info@atk-ks.org</a></span>
+                <span b-5t848d0kp8>© 2026 Administrata Tatimore e Kosovës (ATK) · AplicationSEF vv1.5</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/sefaplikimi/lib/jquery/dist/jquery.min.js"></script>
+    <script src="/sefaplikimi/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/sefaplikimi/js/site.js?v=tX_vssCbvA4i-aJJ40NP_eOmVstLAjsDx5bDxUrcs8g"></script>
+
+    <!-- DataTables -->
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+    <script src="/sefaplikimi/js/datatables-atk.js?v=brGmrY9BRuVrRuRJPOI5fjHyPXvfd-jVtiRd73CZ2qQ"></script>
+    <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/js/intlTelInput.min.js"></script>
+
+    
+
+    <script>
+
+        const searchInput = document.getElementById("documentSearch");
+        const categoryFilter = document.getElementById("categoryFilter");
+        const selectedCategoryLabel = document.getElementById("selectedCategoryLabel");
+        const categoryDropdownItems = document.querySelectorAll(".custom-category-dropdown .dropdown-item");
+
+        function filterDocuments() {
+
+            const search = searchInput.value.toLowerCase();
+            const category = categoryFilter.value.toLowerCase();
+
+            document.querySelectorAll("#documentsTable tbody tr")
+                .forEach(row => {
+
+                    const text = row.innerText.toLowerCase();
+                    const rowCategory = row.dataset.category.toLowerCase();
+
+                    const matchSearch = text.includes(search);
+                    const matchCategory = !category || rowCategory === category;
+
+                    row.style.display =
+                        (matchSearch && matchCategory) ? "" : "none";
+                });
+        }
+
+        searchInput.addEventListener("keyup", filterDocuments);
+
+        categoryDropdownItems.forEach(item => {
+            item.addEventListener("click", function (e) {
+                e.preventDefault();
+
+                const value = this.dataset.value;
+                const label = this.textContent.trim();
+
+                categoryFilter.value = value;
+                selectedCategoryLabel.textContent = label;
+
+                categoryDropdownItems.forEach(i => i.classList.remove("active"));
+                this.classList.add("active");
+
+                filterDocuments();
+            });
+        });
+
+    </script>
+
+
+
+    
+</body>
+</html>

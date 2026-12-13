@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="@UiText.Language"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Thesis POS</title><link rel="icon" type="image/svg+xml" href="~/favicon.svg"><link rel="stylesheet" href="~/css/app.css" asp-append-version="true"></head>
+<body>@RenderBody()
+<script id="ui-text" type="application/json">@Html.Raw(System.Text.Json.JsonSerializer.Serialize(new { language = UiText.Language, showLanguageSelector = UiOptions.ShowLanguageSelector, catalog = UiText.Catalog }))</script>
+<script src="~/js/localization.js" asp-append-version="true"></script>
+@await RenderSectionAsync("Scripts", required: false)</body></html>

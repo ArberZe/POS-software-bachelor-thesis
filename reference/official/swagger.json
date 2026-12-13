@@ -1,0 +1,516 @@
+{
+    "schemes": ["https"],
+    "swagger": "2.0",
+    "info": {
+        "description": "An API used for fiscalisation of recepits for small businesses.",
+        "title": "Fiscalization API",
+        "contact": {
+            "name": "API Support Team"
+        },
+        "version": "0.9"
+    },
+    "host": "fiskalizimi-test.atk-ks.org",
+    "basePath": "/",
+    "paths": {
+        "/ca/signcsr": {
+            "post": {
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "summary": "Digitally sign CSR request",
+                "parameters": [
+                    {
+                        "description": "Request",
+                        "name": "request",
+                        "in": "body",
+                        "required": true,
+                        "schema": {
+                            "$ref": "#/definitions/ca.SignCsrRequest"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Signed Certificate",
+                        "schema": {
+                            "$ref": "#/definitions/ca.CsrSuccessResponse"
+                        }
+                    },
+                    "400": {
+                        "description": "if the request is not valid or CSR in not in valid format",
+                        "schema": {
+                            "$ref": "#/definitions/ca.BadRequestErrorResponse"
+                        }
+                    },
+                    "403": {
+                        "description": "if BusinessID, BranchID, PosID or ApplicationID are missing",
+                        "schema": {
+                            "$ref": "#/definitions/ca.ForbiddenErrorResponse"
+                        }
+                    },
+                    "500": {
+                        "description": "if there is an in  internal error",
+                        "schema": {
+                            "$ref": "#/definitions/ca.ErrorResponse"
+                        }
+                    }
+                }
+            }
+        },
+        "/ca/verify/{nui}": {
+            "post": {
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "summary": "Verify business details",
+                "parameters": [
+                    {
+                        "type": "integer",
+                        "format": "int64",
+                        "description": "NUI",
+                        "name": "nui",
+                        "in": "path",
+                        "required": true
+                    },
+                    {
+                        "description": "Request",
+                        "name": "request",
+                        "in": "body",
+                        "required": true,
+                        "schema": {
+                            "$ref": "#/definitions/ca.VerifyRequest"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Business Details",
+                        "schema": {
+                            "$ref": "#/definitions/ca.VerifyResponse"
+                        }
+                    },
+                    "400": {
+                        "description": "if the request is not valid or CSR in not in valid format",
+                        "schema": {
+                            "$ref": "#/definitions/ca.BadRequestResponse"
+                        }
+                    },
+                    "404": {
+                        "description": "if the business is already registered, or the business hasn't received application ID",
+                        "schema": {
+                            "$ref": "#/definitions/ca.ErrorVerifyResponse"
+                        }
+                    },
+                    "500": {
+                        "description": "if there is an in  internal error",
+                        "schema": {
+                            "$ref": "#/definitions/ca.ErrorResponse"
+                        }
+                    }
+                }
+            }
+        },
+        "/citizen/coupon": {
+            "post": {
+                "description": "```CitizenID``` is a unique citizen number (it should be mobile number)\n```QrCode``` should be a string\nAll prices must be in **cents** !",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "summary": "Send the details of QR code from citizen mobile app. NOTE: This is only applies to the Mobile App. It is not relevant for POS Systems.",
+                "parameters": [
+                    {
+                        "description": "Request",
+                        "name": "request",
+                        "in": "body",
+                        "required": true,
+                        "schema": {
+                            "$ref": "#/definitions/citizen_retriever.CouponRequest"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "success message",
+                        "schema": {
+                            "$ref": "#/definitions/citizen_retriever.SuccessResponse"
+                        }
+                    },
+                    "400": {
+                        "description": "if the signature is not valid, business is not registered or coupon is not valid",
+                        "schema": {
+                            "$ref": "#/definitions/citizen_retriever.BadRequestResponse"
+                        }
+                    },
+                    "500": {
+                        "description": "if there is an in  internal error",
+                        "schema": {
+                            "$ref": "#/definitions/citizen_retriever.ErrorResponse"
+                        }
+                    }
+                }
+            }
+        },
+        "/pos/coupon": {
+            "post": {
+                "description": "```Details``` should be a string\n```Signature``` should be a string\n---\nAll prices must be in **cents** !",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "summary": "Send the details of POS coupon from POS system",
+                "parameters": [
+                    {
+                        "description": "Request",
+                        "name": "request",
+                        "in": "body",
+                        "required": true,
+                        "schema": {
+                            "$ref": "#/definitions/pos_retriever.CouponRequest"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "success message",
+                        "schema": {
+                            "$ref": "#/definitions/pos_retriever.SuccessResponse"
+                        }
+                    },
+                    "400": {
+                        "description": "if the signature is not valid",
+                        "schema": {
+                            "$ref": "#/definitions/pos_retriever.BadRequestResponse"
+                        }
+                    },
+                    "500": {
+                        "description": "if there is an in  internal error",
+                        "schema": {
+                            "$ref": "#/definitions/pos_retriever.ErrorResponse"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "ca.BadRequestErrorResponse": {
+            "type": "object",
+            "properties": {
+                "error": {
+                    "type": "string",
+                    "example": "CSR is not in valid format"
+                }
+            }
+        },
+        "ca.BadRequestResponse": {
+            "type": "object",
+            "properties": {
+                "error": {
+                    "type": "string",
+                    "example": "The Fiscalization No is required"
+                }
+            }
+        },
+        "ca.CsrSuccessResponse": {
+            "type": "object",
+            "properties": {
+                "signed_certificate": {
+                    "type": "string"
+                }
+            }
+        },
+        "ca.ErrorResponse": {
+            "type": "object",
+            "properties": {
+                "error": {
+                    "type": "string"
+                }
+            }
+        },
+        "ca.ErrorVerifyResponse": {
+            "type": "object",
+            "properties": {
+                "business_name": {
+                    "type": "string"
+                },
+                "error": {
+                    "type": "object",
+                    "properties": {
+                        "code": {
+                            "type": "string",
+                            "example": "100"
+                        },
+                        "message": {
+                            "type": "string",
+                            "example": "Business is not registered"
+                        }
+                    }
+                },
+                "verification_code": {
+                    "type": "integer"
+                }
+            }
+        },
+        "ca.ForbiddenErrorResponse": {
+            "type": "object",
+            "properties": {
+                "error": {
+                    "type": "string",
+                    "example": "Business ID cannot be 0"
+                }
+            }
+        },
+        "ca.SignCsrRequest": {
+            "type": "object",
+            "properties": {
+                "application_id": {
+                    "type": "integer",
+                    "example": 1234
+                },
+                "branch_id": {
+                    "type": "integer",
+                    "example": 1
+                },
+                "business_id": {
+                    "type": "integer",
+                    "example": 601138177
+                },
+                "business_name": {
+                    "type": "string",
+                    "example": "TEST CORP"
+                },
+                "csr": {
+                    "type": "string",
+                    "example": "-----BEGIN CERTIFICATE REQUEST-----\nMIIBCTCBsAIBADBOMQwwCgYDVQQGEwNSS1MxEjAQBgNVBAoMCUZpdGltXzEyMzES\nMBAGA1UECxMJRjEyMzQ1Njc4MRYwFAYDVQQDEw1GaXRpbSBDb21wYW55MFkwEwYH\nKoZIzj0CAQYIKoZIzj0DAQcDQgAEZrmhC/L7AInvAtjHlLtOn49Fq8cWgvdMdxJs\nGm/0ww0E+7prFsHV/D8goIAlrxMgL8z8M3VJWqRItEPb6wJ0xqAAMAoGCCqGSM49\nBAMCA0gAMEUCIQDB5VvZaz7aJx8uyFVrzE+WojONiHqWLHsiV/0iz42RIgIgF+w/\n+b1dRbe97QiekSjasqVyZwMVpOuNW8jAaQXMmr8=\n-----END CERTIFICATE REQUEST-----\n"
+                },
+                "pos_id": {
+                    "type": "integer",
+                    "example": 1
+                },
+                "verification_no": {
+                    "type": "integer",
+                    "example": 9212537432656285036
+                }
+            }
+        },
+        "ca.VerifyRequest": {
+            "type": "object",
+            "properties": {
+                "application_id": {
+                    "type": "integer",
+                    "example": 1234
+                },
+                "branch_id": {
+                    "type": "integer",
+                    "example": 1
+                },
+                "fiscalization_no": {
+                    "type": "string",
+                    "example": "ac9aaf49-845b-40f3-8f03-6ffa3ee57040"
+                },
+                "pos_id": {
+                    "type": "integer",
+                    "example": 1
+                }
+            }
+        },
+        "ca.VerifyResponse": {
+            "type": "object",
+            "properties": {
+                "business_name": {
+                    "type": "string",
+                    "example": "TEST CORP"
+                },
+                "error": {
+                    "type": "object",
+                    "properties": {
+                        "code": {
+                            "type": "string",
+                            "example": ""
+                        },
+                        "message": {
+                            "type": "string",
+                            "example": ""
+                        }
+                    }
+                },
+                "verification_code": {
+                    "type": "integer",
+                    "example": 9212537432656285036
+                }
+            }
+        },
+        "citizen_retriever.BadRequestResponse": {
+            "type": "object",
+            "properties": {
+                "error": {
+                    "type": "string",
+                    "example": "business is not registered"
+                }
+            }
+        },
+        "citizen_retriever.CouponRequest": {
+            "type": "object",
+            "properties": {
+                "citizen_id": {
+                    "type": "string",
+                    "example": "38344234567"
+                },
+                "qr_code": {
+                    "type": "string",
+                    "example": "CIHI0p4CENIJGAEogZTJtwYwnA46BgoBQxDCAzoICgFEEMACGBo6CQoBRRCaCBi9AUDXAQ==|MEQCIDR2HahnM2FDthUQ/2M8cKr2Qt/sob9GmdX+k3rSIyTcAiAB5jHflu9WTQdVWELif3/+XgddPfFSUHHef6QRuWVbdA=="
+                }
+            }
+        },
+        "citizen_retriever.ErrorResponse": {
+            "type": "object",
+            "properties": {
+                "error": {
+                    "type": "string"
+                }
+            }
+        },
+        "citizen_retriever.SuccessResponse": {
+            "type": "object",
+            "properties": {
+                "BranchID": {
+                    "type": "integer",
+                    "example": 1
+                },
+                "BusinessID": {
+                    "type": "integer",
+                    "example": 601138177
+                },
+                "BusinessName": {
+                    "type": "string",
+                    "example": "TEST CORP"
+                },
+                "CitizenID": {
+                    "type": "integer",
+                    "example": 38344234567
+                },
+                "CouponID": {
+                    "type": "integer",
+                    "example": 123123
+                },
+                "PosID": {
+                    "type": "integer",
+                    "example": 1
+                },
+                "TaxGroups": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/citizen_retriever.TaxGroup"
+                    }
+                },
+                "Time": {
+                    "type": "integer",
+                    "example": 1746697220
+                },
+                "Timestamp": {
+                    "type": "string",
+                    "example": "1746697220"
+                },
+                "TotalNoTax": {
+                    "type": "integer",
+                    "example": 1600
+                },
+                "TotalTax": {
+                    "type": "integer",
+                    "example": 250
+                },
+                "Type": {
+                    "type": "integer",
+                    "enum": [
+                        1,
+                        2,
+                        3
+                    ],
+                    "example": 1
+                },
+                "total": {
+                    "type": "integer",
+                    "example": 1850
+                }
+            }
+        },
+        "citizen_retriever.TaxGroup": {
+            "type": "object",
+            "properties": {
+                "TaxRate": {
+                    "type": "string",
+                    "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "E"
+                    ],
+                    "example": "A"
+                },
+                "TotalForTax": {
+                    "type": "integer",
+                    "example": 1600
+                },
+                "TotalTax": {
+                    "type": "integer",
+                    "example": 250
+                }
+            }
+        },
+        "pos_retriever.BadRequestResponse": {
+            "type": "object",
+            "properties": {
+                "error": {
+                    "type": "string",
+                    "example": "details and signature don't match"
+                }
+            }
+        },
+        "pos_retriever.CouponRequest": {
+            "type": "object",
+            "properties": {
+                "details": {
+                    "type": "string",
+                    "example": "CIHI0p4CENIJGAEiCVByaXNodGluZSoJS3VzaHRyaW1pMAE6EDEyMzQ1Njc4OTAxMjM0NTZIgZTJtwZSJAoKdWplIHJ1Z292ZRCWARoEY29wZSUAAEBAKMIDMgFDOgJUVFIhCgdzZW5kdmlxEKwCGgRjb3BlJQAAAEAo2AQyAUU6AlRUUh0KBGJ1a2UQUBoEY29wZSUAAIBAKMACMgFEOgJUVFIqChBtYWNoaWF0byBlIG1hZGhlEJYBGgRjb3BlJQAAQEAowgMyAUU6AlRUWgUIARD0A1oFCAIQ6AdaBQgDEMACYJwOagYKAUMQwgNqCAoBRBDAAhgaagkKAUUQmggYvQFw1wF4xQw="
+                },
+                "signature": {
+                    "type": "string",
+                    "example": "MEQCIHuWSKaXGXW0H65LehQBtEl8gh64smxXP77eY4GZvk9TAiBie9RrMXM7u6ge/IC5T1SwhKEV9t98lTr/jhg5j6Pe2A=="
+                }
+            }
+        },
+        "pos_retriever.ErrorResponse": {
+            "type": "object",
+            "properties": {
+                "error": {
+                    "type": "string"
+                }
+            }
+        },
+        "pos_retriever.SuccessResponse": {
+            "type": "object",
+            "properties": {
+                "message": {
+                    "type": "string",
+                    "example": "Coupon received successfully"
+                },
+                "transaction_id": {
+                    "type": "integer",
+                    "example": 13850351416
+                }
+            }
+        }
+    }
+}

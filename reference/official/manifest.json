@@ -1,0 +1,112 @@
+{
+  "retrievedUtc": "2026-11-28T00:51:23.893851+00:00",
+  "sources": [
+    {
+      "url": "https://apps.atk-ks.org/sefaplikimi/uploads/documents/0d8c2056-98ad-403a-a685-57e8cf33d1cc.pdf",
+      "file": "0d8c2056-98ad-403a-a685-57e8cf33d1cc.pdf",
+      "sha256": "38e3e08618807c52990b5dc12e1be63f738cfc5c93e7bb8d50df904524f8b9e2",
+      "bytes": 2378190
+    },
+    {
+      "url": "https://apps.atk-ks.org/sefaplikimi/uploads/documents/150ab6cc-084f-490d-b5fc-d8639d0287dc.pdf",
+      "file": "150ab6cc-084f-490d-b5fc-d8639d0287dc.pdf",
+      "sha256": "69ac172e1903dfca9dac4f10b4773f96458bcb6896da3b88c49d441803340962",
+      "bytes": 8046610
+    },
+    {
+      "url": "https://apps.atk-ks.org/sefaplikimi/uploads/documents/1ae65d61-178f-4669-8b8a-c7056811a3ba.pdf",
+      "file": "1ae65d61-178f-4669-8b8a-c7056811a3ba.pdf",
+      "sha256": "b7fbf2ec7d2e247d0321c5823602f610849e75acfe2d800ba0370fed00854df8",
+      "bytes": 273282
+    },
+    {
+      "url": "https://apps.atk-ks.org/sefaplikimi/uploads/documents/1d551126-ea39-49eb-8b89-6e0deb6e117f.docx",
+      "file": "1d551126-ea39-49eb-8b89-6e0deb6e117f.docx",
+      "sha256": "1045a55e2bab7d2a1f702305f8e6c90c59d6f51608004f23adc6c9f46d7ed35d",
+      "bytes": 26786
+    },
+    {
+      "url": "https://apps.atk-ks.org/sefaplikimi/uploads/documents/1e869fe5-02a2-4471-95a8-0ec6844d6f12.pdf",
+      "file": "1e869fe5-02a2-4471-95a8-0ec6844d6f12.pdf",
+      "sha256": "3dc47ab10d5da2418a0b6eab9ae6f1b00afa2b596c8a1abc51c0d3eb661e39e7",
+      "bytes": 448664
+    },
+    {
+      "url": "https://apps.atk-ks.org/sefaplikimi/uploads/documents/4994a4cd-75c8-46fd-bb7c-d541e4aa0e40.pdf",
+      "file": "4994a4cd-75c8-46fd-bb7c-d541e4aa0e40.pdf",
+      "sha256": "1d2aa83cd389e0958d6c84f077bb86108e8176e48f976fcde4a782af486797e2",
+      "bytes": 732132
+    },
+    {
+      "url": "https://apps.atk-ks.org/sefaplikimi/uploads/documents/50ac31d7-30ef-4f8b-9cec-a321f8f8a046.pdf",
+      "file": "50ac31d7-30ef-4f8b-9cec-a321f8f8a046.pdf",
+      "sha256": "2b8de966a3753629abcb1cab72e2456d3f25a56be79cc0e7e9f7f0ba6400c685",
+      "bytes": 465662
+    },
+    {
+      "url": "https://apps.atk-ks.org/sefaplikimi/uploads/documents/87a43adf-6ee2-42e5-a5af-043c031f514f.pdf",
+      "file": "87a43adf-6ee2-42e5-a5af-043c031f514f.pdf",
+      "sha256": "70792e81833bda72285ee088582e7e9798c0334058afb785a105c4ae68a52978",
+      "bytes": 432520
+    },
+    {
+      "url": "https://www.atk-ks.org/wp-content/uploads/2018/12/Kushtet-dhe-Procedurat-per-Aplikimin-Certifikimin-dhe-Mirembajtjen-e-Softuereve-Elektronike-Fiskale-SEF.pdf",
+      "error": "HTTPSConnectionPool(host='www.atk-ks.org', port=443): Max retries exceeded with url: /wp-content/uploads/2018/12/Kushtet-dhe-Procedurat-per-Aplikimin-Certifikimin-dhe-Mirembajtjen-e-Softuereve-Elektronike-Fiskale-SEF.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))"
+    },
+    {
+      "url": "https://apps.atk-ks.org/sefaplikimi/PreApplication/Create",
+      "file": "preapplication.html",
+      "sha256": "1126585cadba749bbc37cfb6ef4bcd31153576031b2d1963e434394d99b7a714"
+    },
+    {
+      "url": "https://apps.atk-ks.org/sefaplikimi/PreApplication/VerifyTests",
+      "file": "verify.html",
+      "sha256": "921fe62d5c1e464007b17cb6697d7d87269a1c8707739c4b29bc0f4d8e27ad0f"
+    },
+    {
+      "url": "https://fiskalizimi-test.atk-ks.org/swagger/v1/swagger.json",
+      "error": "404 Client Error: Not Found for url: https://fiskalizimi-test.atk-ks.org/swagger/v1/swagger.json"
+    },
+    {
+      "url": "https://apps.atk-ks.org/sefaplikimi/",
+      "retrievedUtc": "2026-11-28T10:44:58.578721+00:00",
+      "file": "index.html",
+      "sha256": "8992c6e73946896f465c680566781a47b8d0412e9d1e340b4a514c56f4fba241",
+      "bytes": 36078,
+      "linkedDocuments": [
+        "/sefaplikimi/uploads/documents/0d8c2056-98ad-403a-a685-57e8cf33d1cc.pdf",
+        "/sefaplikimi/uploads/documents/150ab6cc-084f-490d-b5fc-d8639d0287dc.pdf",
+        "/sefaplikimi/uploads/documents/1ae65d61-178f-4669-8b8a-c7056811a3ba.pdf",
+        "/sefaplikimi/uploads/documents/1d551126-ea39-49eb-8b89-6e0deb6e117f.docx",
+        "/sefaplikimi/uploads/documents/1e869fe5-02a2-4471-95a8-0ec6844d6f12.pdf",
+        "/sefaplikimi/uploads/documents/4994a4cd-75c8-46fd-bb7c-d541e4aa0e40.pdf",
+        "/sefaplikimi/uploads/documents/50ac31d7-30ef-4f8b-9cec-a321f8f8a046.pdf",
+        "/sefaplikimi/uploads/documents/87a43adf-6ee2-42e5-a5af-043c031f514f.pdf",
+        "https://www.atk-ks.org/wp-content/uploads/2018/12/Kushtet-dhe-Procedurat-per-Aplikimin-Certifikimin-dhe-Mirembajtjen-e-Softuereve-Elektronike-Fiskale-SEF.pdf"
+      ],
+      "newUnreviewedDocuments": [
+        "https://www.atk-ks.org/wp-content/uploads/2018/12/Kushtet-dhe-Procedurat-per-Aplikimin-Certifikimin-dhe-Mirembajtjen-e-Softuereve-Elektronike-Fiskale-SEF.pdf"
+      ]
+    },
+    {
+      "url": "https://apps.atk-ks.org/sefaplikimi/Application/Create",
+      "retrievedUtc": "2026-11-28T10:44:58.578721+00:00",
+      "file": "application.html",
+      "sha256": "194c45ccaba8477ffb91e280abbd745469be9ed0f0d7bdaffb77b83f2676fe30",
+      "bytes": 33642
+    },
+    {
+      "url": "https://fiskalizimi-test.atk-ks.org/swagger/doc.json",
+      "retrievedUtc": "2026-11-28T10:44:58.578721+00:00",
+      "file": "swagger.json",
+      "sha256": "947a0b8062a943ebf2d397505e8191d44ed710885d6eddb9f5b45b0804517fba",
+      "bytes": 18387
+    },
+    {
+      "url": "https://www.atk-ks.org/portfolio/legjislacioni-perkates/",
+      "retrievedUtc": "2026-11-28T10:44:58.578721+00:00",
+      "error": "HTTPSConnectionPool(host='www.atk-ks.org', port=443): Max retries exceeded with url: /portfolio/legjislacioni-perkates/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))"
+    }
+  ],
+  "packagingReviewUtc": "2026-11-28T10:44:58.578721+00:00"
+}

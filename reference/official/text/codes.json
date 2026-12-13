@@ -1,0 +1,522 @@
+[
+  [
+    [
+      "ID",
+      "Code",
+      "Name",
+      "Description"
+    ],
+    [
+      "1",
+      "EA",
+      "Një (njësi)",
+      "Pjese individuale"
+    ],
+    [
+      "2",
+      "CP",
+      "Copë",
+      "Pjese identike"
+    ],
+    [
+      "3",
+      "LTR",
+      "Litër",
+      "Matje e lendes ne gjendje te lenget"
+    ],
+    [
+      "4",
+      "SEC",
+      "Sekondë",
+      "Njesi matese e kohes"
+    ],
+    [
+      "5",
+      "MIN",
+      "Minutë",
+      "Njesi matese e kohes"
+    ],
+    [
+      "6",
+      "HUR",
+      "Orë",
+      "Njesi matese e kohes"
+    ],
+    [
+      "7",
+      "DAY",
+      "Ditë",
+      "Njesi matese e kohes"
+    ],
+    [
+      "8",
+      "MON",
+      "Muaj",
+      "Njesi matese e kohes"
+    ],
+    [
+      "9",
+      "ANN",
+      "Vite",
+      "Njesi matese e kohes"
+    ],
+    [
+      "10",
+      "KGB",
+      "Kilogram bruto",
+      "Njesi matese e peshes me paketim"
+    ],
+    [
+      "11",
+      "KGN",
+      "Kilogram neto",
+      "Njesi matese e peshes vetem permbajtja"
+    ],
+    [
+      "12",
+      "TN",
+      "ton",
+      "Njesi matese e peshes"
+    ],
+    [
+      "13",
+      "GRM",
+      "Gram",
+      "Njesi matese e peshes"
+    ],
+    [
+      "14",
+      "M4",
+      "Vlerë monetare",
+      ""
+    ],
+    [
+      "15",
+      "UDH",
+      "udhetim",
+      "Udhetim nga nje vend ne vendin tjeter"
+    ],
+    [
+      "16",
+      "KMT",
+      "km",
+      "Njesi matese e largesise"
+    ],
+    [
+      "17",
+      "LM",
+      "metër linear",
+      "Njesi matese e gjatesise"
+    ],
+    [
+      "18",
+      "MTS",
+      "m2",
+      "Njesi matese e siperfaqes"
+    ],
+    [
+      "19",
+      "MTV",
+      "m3",
+      "Njesi matese e vellimit"
+    ],
+    [
+      "20",
+      "MSK",
+      "m/s2",
+      "Njesi matese e largesise"
+    ],
+    [
+      "21",
+      "KWH",
+      "kWh",
+      "Njesi matese e Fuqise"
+    ],
+    [
+      "22",
+      "NFJ",
+      "numri i fjalëve",
+      "Njesi matese e tekstit"
+    ],
+    [
+      "23",
+      "NFQ",
+      "numri i faqeve",
+      "Njesi matese e largesise"
+    ],
+    [
+      "24",
+      "PRQ",
+      "përqindje për njëqind",
+      ""
+    ],
+    [
+      "25",
+      "DP",
+      "ditë pune",
+      "Njesi matese e kohes"
+    ],
+    [
+      "26",
+      "OP",
+      "orë pune",
+      "Njesi matese e kohes"
+    ],
+    [
+      "27",
+      "PRD",
+      "përdorim",
+      "Njesi matese per numrin e perdorimeve"
+    ],
+    [
+      "28",
+      "PAL",
+      "palë",
+      "Njesi matese"
+    ],
+    [
+      "29",
+      "XBX",
+      "kuti",
+      "Njesi matese"
+    ],
+    [
+      "30",
+      "PK",
+      "pako",
+      "Njesi matese"
+    ],
+    [
+      "31",
+      "SET",
+      "set",
+      "Njesi matese"
+    ]
+  ],
+  [
+    [
+      "ItemTypesID",
+      "ItemTypeDescription",
+      "ItemTypeName",
+      "ItemTypeCode"
+    ],
+    [
+      "1",
+      "Te Tjera",
+      "Te Tjera",
+      "TT"
+    ],
+    [
+      "2",
+      "Ushqim Restorani te krijuar ne kuzhinen e tyre",
+      "Ushqim Restorani",
+      "UR"
+    ],
+    [
+      "3",
+      "Artikuj Ushqimore nge nga dyqanet me pakice",
+      "Artikuj Ushqimore",
+      "AU"
+    ],
+    [
+      "4",
+      "Artikuj Vashmbathje, Tesha, Kepuce, nga dyqanet me pakice",
+      "Vashmbathje",
+      "VM"
+    ],
+    [
+      "5",
+      "Kozmetike, Materiale per zbukurim",
+      "Kozmetike",
+      "KO"
+    ],
+    [
+      "6",
+      "Auto Pjese ,nga auto sevriset dhe dyqanet e auto pjeseve",
+      "Auto Pjese",
+      "AP"
+    ],
+    [
+      "7",
+      "Barna mjeksore, Ilaqe",
+      "Barna Mjeksore",
+      "BM"
+    ],
+    [
+      "8",
+      "Paisje Medicionale, aparatura te ndryshme medicionale",
+      "Paisje Medicionale",
+      "PM"
+    ],
+    [
+      "9",
+      "Peme dhe Perime",
+      "Peme dhe Perime",
+      "PP"
+    ],
+    [
+      "10",
+      "Paisje elektronie, Auido Video Paisje",
+      "Paisje Elektronike",
+      "PE"
+    ],
+    [
+      "11",
+      "Paisje shtepiake, Frigorifera, Friza, Thithse Pluhuri, Shporeta, Paisje kuzhine shtepijake,etj",
+      "Paisje Shtepiake",
+      "PS"
+    ],
+    [
+      "12",
+      "Paisje Bujqesore, Makineri Bujqesore",
+      "Paisje Bujqesore",
+      "PB"
+    ],
+    [
+      "13",
+      "Barna Bujqesore",
+      "Barna Bujqesore",
+      "BB"
+    ],
+    [
+      "14",
+      "Karburante,Te gjitha llojet e Naftes dhe te Benzines",
+      "Karburante",
+      "KB"
+    ],
+    [
+      "15",
+      "Energji Elektrike",
+      "Energji Elektrike",
+      "EE"
+    ],
+    [
+      "16",
+      "Paisje Speciale Elektrike",
+      "Paisje Speciale Elektrike",
+      "PSE"
+    ],
+    [
+      "17",
+      "Sherbime Medicionale",
+      "Sherbime Medicionale",
+      "SM"
+    ],
+    [
+      "18",
+      "Sherbime Juridike",
+      "Sherbime Juridike",
+      "SJ"
+    ],
+    [
+      "19",
+      "Sherbime Tjera",
+      "Sherbime Tjera",
+      "ST"
+    ],
+    [
+      "20",
+      "Sherbime Kontabiliteti",
+      "Sherbime Kontabiliteti",
+      "SK"
+    ],
+    [
+      "21",
+      "Sherbime Mekanike",
+      "Sherbime Mekanike",
+      "SMK"
+    ],
+    [
+      "22",
+      "Sherbime Transporti",
+      "Sherbime Transporti",
+      "STR"
+    ],
+    [
+      "23",
+      "Paisje Industriale, Makineri",
+      "Paisje Industriale",
+      "PI"
+    ],
+    [
+      "24",
+      "Mjete Transporti, Autobus, Kamiona, Vetura",
+      "Paisje Transporti",
+      "PT"
+    ],
+    [
+      "25",
+      "Shërbimet edukative arsimore",
+      "Shërbimet edukative arsimore",
+      "SEA"
+    ],
+    [
+      "26",
+      "Klubet sportive",
+      "Klubet sportive",
+      "KS"
+    ],
+    [
+      "27",
+      "Tregtia me pakicë e materialit ndërtimor",
+      "Material ndërtimor",
+      "MN"
+    ],
+    [
+      "28",
+      "Shërbimet ndërtimore",
+      "Shërbimet ndërtimore",
+      "SHN"
+    ],
+    [
+      "29",
+      "Shtypi dhe dizajni grafik",
+      "Shtypi dhe dizajni grafik",
+      "SDG"
+    ],
+    [
+      "30",
+      "Hoteleria dhe Turizmi",
+      "Hoteleria dhe Turizmi",
+      "HT"
+    ],
+    [
+      "31",
+      "Shërbimet Bankare",
+      "Shërbimet Bankare",
+      "SHB"
+    ],
+    [
+      "32",
+      "Shërbimet e TI",
+      "Shërbimet e TI",
+      "STI"
+    ],
+    [
+      "33",
+      "Shërbime të Telekomunikimit",
+      "Shërbime të Telekomunikimit",
+      "SHT"
+    ],
+    [
+      "34",
+      "Tregtia me pakicë e luleve, bimëve, farërave, plehrave artificialë, kafshëve përkdhelëse dhe ushqimi i tyre, në dyqane të specializuara",
+      "Prodhimi Bimor dhe Shtazor",
+      "PBS"
+    ],
+    [
+      "35",
+      "Tregtia me pakicë e mishit dhe produkteve të mishit në dyqane të specializuara",
+      "Mishi dhe produkt i mishit",
+      "MPM"
+    ],
+    [
+      "36",
+      "Mielli dhe produktet e miellit si Buka, byreku…",
+      "Mielli dhe produktet e miellit si Buka, byreku, etj",
+      "PM"
+    ],
+    [
+      "37",
+      "Prodhimi i produkteve të Drurit",
+      "Prodhimi i produkteve të Drurit",
+      "PPD"
+    ],
+    [
+      "38",
+      "Prodhimi i produkteve të Hekurit",
+      "Prodhimi i produkteve të Hekurit",
+      "PPH"
+    ],
+    [
+      "39",
+      "Prodhimi i produkteve të Plastikës",
+      "Prodhimi i produkteve të Plastikës",
+      "PPP"
+    ],
+    [
+      "40",
+      "Prodhimi i produkteve të Aluminit",
+      "Prodhimi i produkteve të Aluminit",
+      "PPA"
+    ],
+    [
+      "41",
+      "Pajisje hidraulike dhe të ngrohjes",
+      "Pajisje hidraulike dhe të ngrohjes",
+      "PHN"
+    ],
+    [
+      "42",
+      "Shërbimet hidraulike",
+      "Shërbimet hidraulike",
+      "SHH"
+    ],
+    [
+      "43",
+      "Agjencionet e udhëtimeve, Sherbime udhetimi, akomodimi",
+      "Sherbime udhetimi, akomodimi",
+      "SUA"
+    ],
+    [
+      "44",
+      "Sallonet e floktarisë dhe trajtimet e tjera të bukurisë, ondulim, etj",
+      "sherbime te zbukurimit",
+      "SHZ"
+    ],
+    [
+      "45",
+      "Pijet jo alkoolike",
+      "Pijet jo alkoolike",
+      "PJA"
+    ],
+    [
+      "46",
+      "Pijet alkoolike",
+      "Pijet alkoolike",
+      "PAL"
+    ],
+    [
+      "47",
+      "Duhani",
+      "Duhani",
+      "DUH"
+    ],
+    [
+      "48",
+      "Agjencitë për publicitet",
+      "Sherbime Marketingu",
+      "SHM"
+    ],
+    [
+      "49",
+      "Prodhimtaria",
+      "Prodhimtaria",
+      "PRO"
+    ],
+    [
+      "50",
+      "Aktivitetet e shpërndarjes së filmave, videove dhe programeve televizive",
+      "shpërndarja e filmave, videove dhe programeve televizive",
+      "SFV"
+    ],
+    [
+      "51",
+      "Blegtoria dhe Shpezëtaria",
+      "Blegtoria dhe Shpezëtaria",
+      "BSH"
+    ],
+    [
+      "52",
+      "Riparimi i pajisjeve të komunikimit",
+      "Riparimi i pajisjeve të komunikimit",
+      "RPK"
+    ],
+    [
+      "53",
+      "Paisje Teknologjis Informative",
+      "PC, Llaptop,",
+      "PTI"
+    ]
+  ]
+]
