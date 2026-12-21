@@ -12,6 +12,7 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
 namespace ThesisPos.Web;
+
 public static class Api
 {
     private static int Id(ClaimsPrincipal u) => int.Parse(u.FindFirstValue(ClaimTypes.NameIdentifier)!);
@@ -22,24 +23,82 @@ public static class Api
         api.MapGet("/receipts/recent", async (IDbContextFactory<FiscalDb> f) =>
         {
             await using var db = await f.CreateDbContextAsync();
-            return await (from r in db.Receipts.AsNoTracking() join d in db.Deliveries on r.Id equals d.ReceiptId where r.Type == 1 orderby r.Id descending
-                select new { r.Id, r.IssuedUnix, r.GrossCents, d.PrintAttempts, d.PrintState, d.State }).Take(8).ToListAsync();
+            return await (from r in db.Receipts.AsNoTracking()
+                          join d in db.Deliveries on r.Id equals d.ReceiptId
+                          where r.Type == 1
+                          orderby r.Id descending
+                          select new
+                          {
+                              r.Id,
+                              r.IssuedUnix,
+                              r.GrossCents,
+                              d.PrintAttempts,
+                              d.PrintState,
+                              d.State
+                          }).Take(8).ToListAsync();
         }).RequireAuthorization("Sell");
         api.MapPost("/operators/{id:int}/pin", (int id, PinRequest r, Administration a, ClaimsPrincipal u) => a.ResetPin(id, r.Pin, Actor(u))).RequireAuthorization("Manage");
         api.MapPost("/pin", async (ChangePinRequest r, OperatorAccess access, ClaimsPrincipal u) =>
-            await access.ChangePin(Id(u), r.Current ?? "", r.NewPin, Actor(u)) ? Results.Ok(true) : Results.BadRequest(new { error = UiText.T("pinLoginInvalid") }));
+            await access.ChangePin(Id(u), r.Current ?? "", r.NewPin, Actor(u)) ? Results.Ok(true) : Results.BadRequest(new
+            {
+                error = UiText.T("pinLoginInvalid")
+            }));
         api.MapGet("/session", (HttpContext c, IAntiforgery a, RuntimeOptions r) => new { token = a.GetAndStoreTokens(c).RequestToken, user = c.User.FindFirstValue(ClaimTypes.GivenName), role = c.User.FindFirstValue(ClaimTypes.Role), environment = r.Mode, r.Version, id = Id(c.User), features = new { splitPayments = r.SplitPaymentsEnabled } });
         api.MapGet("/state", async (IDbContextFactory<FiscalDb> f, Continuity continuity, RuntimeOptions r, CertificateStore certificates, IFiscalClock clock, ClaimsPrincipal u) =>
         {
-            await using var db = await f.CreateDbContextAsync(); var pending = await db.Deliveries.CountAsync(x => x.State != "Accepted" && x.State != "Simulated");
-            long? start = long.TryParse(await db.Value("outageStart"), out var n) ? n : null; var forceOffline = await db.Value("forceOffline") == "true";
+            await using var db = await f.CreateDbContextAsync();
+            var pending = await db.Deliveries.CountAsync(x => x.State != "Accepted" && x.State != "Simulated");
+            var queueHead = await (from delivery in db.Deliveries.AsNoTracking()
+                                   join receipt in db.Receipts on delivery.ReceiptId equals receipt.Id
+                                   where delivery.State != "Accepted" && delivery.State != "Simulated"
+                                   orderby delivery.ReceiptId
+                                   select new
+                                   {
+                                       receipt.Id,
+                                       receipt.IssuedUnix,
+                                       delivery.State,
+                                       delivery.NextAttemptUnix,
+                                       delivery.Attempts
+                                   }).FirstOrDefaultAsync();
+            long? start = long.TryParse(await db.Value("outageStart"), out var n) ? n : null;
+            var forceOffline = await db.Value("forceOffline") == "true";
             var merchant = await db.Merchant();
-            object? visibleMerchant = u.IsInRole("Cashier") ? merchant == null ? null : new { merchant.LegalName, merchant.TradeName, merchant.RegisterIdentifier } : merchant;
-            return new { environment = r.Mode, version = r.Version, merchant = visibleMerchant, pending, offline = forceOffline || start != null, forceOffline, outageStart = start, deadline = start + 48 * 3600, now = clock.UtcNow.ToUnixTimeSeconds(), lastSuccess = await db.Value("lastSuccess"), blockReason = continuity.BlockReason, deactivated = await db.Value("deactivated") == "true", certificate = certificates.Identity is { } i ? new { i.Environment, i.Nui, i.Branch, i.Pos, i.Provenance } : null, clockCheck = await db.Value("clockChecked") };
+            object? visibleMerchant = u.IsInRole("Cashier") ? merchant == null ? null : new
+            {
+                merchant.LegalName,
+                merchant.TradeName,
+                merchant.RegisterIdentifier
+            } : merchant;
+            return new
+            {
+                environment = r.Mode,
+                version = r.Version,
+                merchant = visibleMerchant,
+                pending,
+                queueHead,
+                offline = forceOffline || start != null,
+                forceOffline,
+                outageStart = start,
+                deadline = start + 48 * 3600,
+                now = clock.UtcNow.ToUnixTimeSeconds(),
+                lastSuccess = await db.Value("lastSuccess"),
+                blockReason = continuity.BlockReason,
+                deactivated = await db.Value("deactivated") == "true",
+                certificate = certificates.Identity is { } i ? new
+                {
+                    i.Environment,
+                    i.Nui,
+                    i.Branch,
+                    i.Pos,
+                    i.Provenance
+                } : null,
+                clockCheck = await db.Value("clockChecked")
+            };
         });
         api.MapGet("/products", async (string? search, IDbContextFactory<FiscalDb> f) =>
         {
-            await using var db = await f.CreateDbContextAsync(); var q = db.Products.AsNoTracking();
+            await using var db = await f.CreateDbContextAsync();
+            var q = db.Products.AsNoTracking();
             if (!string.IsNullOrWhiteSpace(search))
             {
                 var translatedNames = UiText.Catalog.Where(x => x.Key.StartsWith("content:", StringComparison.Ordinal) && x.Value[UiText.Language].Contains(search, StringComparison.OrdinalIgnoreCase)).Select(x => x.Key[8..]).ToArray();
@@ -51,27 +110,63 @@ public static class Api
         api.MapPost("/products", (Product p, Administration a, ClaimsPrincipal u) => a.Product(p, Actor(u))).RequireAuthorization("Manage");
         api.MapPost("/settings", (MerchantConfig c, Administration a, ClaimsPrincipal u) => a.Configure(c, Actor(u))).RequireAuthorization("Manage");
         api.MapPost("/seed", (Administration a, ClaimsPrincipal u) => a.Seed(Actor(u))).RequireAuthorization("Manage");
-        api.MapPost("/offline", (OfflineRequest r, Administration a, ClaimsPrincipal u) => a.SetOffline(r.Offline, Actor(u))).RequireAuthorization("Sell");
+        api.MapPost("/offline", (OfflineRequest r, Administration a, ClaimsPrincipal u) => a.SetOffline(r.Offline, Actor(u))).RequireAuthorization("Connectivity");
         api.MapPost("/quote", async (CheckoutCommand c, IDbContextFactory<FiscalDb> f) => { await using var db = await f.CreateDbContextAsync(); var m = await db.Merchant() ?? throw new RuleException("Save merchant settings first."); var lines = Calculations.Lines(c.Lines, await db.Products.ToDictionaryAsync(x => x.Id), m.VatRegistered, c.SubtotalDiscountPercent); return new { lines, taxes = Calculations.Taxes(lines), grossCents = lines.Sum(x => x.GrossCents), taxCents = lines.Sum(x => x.TaxCents), discountCents = lines.Sum(x => x.BeforeCents - x.GrossCents) }; }).RequireAuthorization("Sell");
         api.MapPost("/checkout", async (CheckoutCommand c, Issuance s, DeliveryQueue q, ClaimsPrincipal u) => { var r = await s.Checkout(c, Id(u)); if (!c.Offline) await q.AttemptBeforePrint(r.Id); return new { r.Id, r.VerificationNo }; }).RequireAuthorization("Sell");
         api.MapGet("/commands/{command}", async (string command, IDbContextFactory<FiscalDb> f, WriteGate gate, ClaimsPrincipal u) =>
         {
             await gate.Mutex.WaitAsync();
-            try { await using var db = await f.CreateDbContextAsync(); var r = await db.Receipts.AsNoTracking().SingleOrDefaultAsync(x => x.CommandId == command && x.OperatorId == Id(u)); return new { found = r != null, id = r?.Id }; }
+            try
+            {
+                await using var db = await f.CreateDbContextAsync();
+                var r = await db.Receipts.AsNoTracking().SingleOrDefaultAsync(x => x.CommandId == command && x.OperatorId == Id(u));
+                return new
+                {
+                    found = r != null,
+                    id = r?.Id
+                };
+            }
             finally { gate.Mutex.Release(); }
         }).RequireAuthorization("Sell");
         api.MapPost("/corrections", async (CorrectionCommand c, Issuance s, DeliveryQueue q, ClaimsPrincipal u) => { var r = await s.Correct(c, Id(u)); if (!c.Offline) await q.AttemptBeforePrint(r.Id); return new { r.Id, r.VerificationNo }; }).RequireAuthorization("Manage");
         api.MapGet("/receipts", async (int? page, IDbContextFactory<FiscalDb> f) => { await using var db = await f.CreateDbContextAsync(); return await (from r in db.Receipts join d in db.Deliveries on r.Id equals d.ReceiptId orderby r.Id descending select new { r.Id, r.Type, r.VerificationNo, r.LocalDate, r.GrossCents, r.OperatorId, r.ReferenceId, d.State, d.TransactionNo, d.PrintState, d.PrintAttempts, d.Attempts }).Skip(Math.Max(0, page ?? 0) * 50).Take(50).ToListAsync(); });
         api.MapGet("/receipts/{id:long}", async (long id, IDbContextFactory<FiscalDb> f, Administration a, ClaimsPrincipal u) =>
         {
-            await using var db = await f.CreateDbContextAsync(); var r = await db.Receipts.FindAsync(id) ?? throw new RuleException("Receipt not found.");
-            await a.Log(Actor(u), "ReceiptViewed", new { id }); var corrections = (await db.Receipts.Where(x => x.ReferenceId == id).ToListAsync()).Select(x => Json.Read<ReceiptSnapshot>(x.Snapshot));
-            return new { snapshot = Json.Read<ReceiptSnapshot>(r.Snapshot), delivery = await db.Deliveries.FindAsync(id), qr = Convert.ToBase64String(ReceiptRenderer.QrPng(r)), returned = corrections.SelectMany(x => x.Lines).GroupBy(x => x.LineId).ToDictionary(g => g.Key, g => g.Sum(x => x.Quantity)) };
+            await using var db = await f.CreateDbContextAsync();
+            var r = await db.Receipts.FindAsync(id) ?? throw new RuleException("Receipt not found.");
+            await a.Log(Actor(u), "ReceiptViewed", new
+            {
+                id
+            });
+            var corrections = (await db.Receipts.Where(x => x.ReferenceId == id).ToListAsync()).Select(x => Json.Read<ReceiptSnapshot>(x.Snapshot));
+            return new
+            {
+                snapshot = Json.Read<ReceiptSnapshot>(r.Snapshot),
+                delivery = await db.Deliveries.FindAsync(id),
+                qr = Convert.ToBase64String(ReceiptRenderer.QrPng(r)),
+                returned = corrections.SelectMany(x => x.Lines).GroupBy(x => x.LineId).ToDictionary(g => g.Key, g => g.Sum(x => x.Quantity))
+            };
         });
         api.MapPost("/receipts/{id:long}/evidence", async (long id, Administration a, IDbContextFactory<FiscalDb> f, ClaimsPrincipal u) =>
         {
-            await using var db = await f.CreateDbContextAsync(); var r = await db.Receipts.FindAsync(id) ?? throw new RuleException("Receipt missing."); await a.Log(Actor(u), "ReceiptEvidenceExported", new { id });
-            return Results.File(Encoding.UTF8.GetBytes(Json.Write(new { r.Id, r.Snapshot, r.PosPayload, r.PosSignature, r.CitizenPayload, r.CitizenSignature, r.PublicKey, delivery = await db.Deliveries.FindAsync(id), warning = "Contains merchant/operator identity. Local signature verification is not ATK acceptance." })), "application/json", "ThesisPOS-evidence-" + id + ".json");
+            await using var db = await f.CreateDbContextAsync();
+            var r = await db.Receipts.FindAsync(id) ?? throw new RuleException("Receipt missing.");
+            await a.Log(Actor(u), "ReceiptEvidenceExported", new
+            {
+                id
+            });
+            return Results.File(Encoding.UTF8.GetBytes(Json.Write(new
+            {
+                r.Id,
+                r.Snapshot,
+                r.PosPayload,
+                r.PosSignature,
+                r.CitizenPayload,
+                r.CitizenSignature,
+                r.PublicKey,
+                delivery = await db.Deliveries.FindAsync(id),
+                warning = "Contains merchant/operator identity. Local signature verification is not ATK acceptance."
+            })), "application/json", "ThesisPOS-evidence-" + id + ".json");
         }).RequireAuthorization("Maintain");
         api.MapGet("/receipts/{id:long}/preview", async (long id, IDbContextFactory<FiscalDb> f, ReceiptRenderer renderer) => { await using var db = await f.CreateDbContextAsync(); var r = await db.Receipts.FindAsync(id) ?? throw new RuleException("Receipt missing."); var d = await db.Deliveries.FindAsync(id); return Results.Content(renderer.Html(r, true, d?.OriginalOffline ?? Json.Read<ReceiptSnapshot>(r.Snapshot).Offline), "text/html", Encoding.UTF8); });
         api.MapPost("/receipts/{id:long}/print", async (long id, PrintRequest r, PrintService p, ClaimsPrincipal u) => new { message = UiText.T("printSubmitted"), job = await p.Output(id, r.Copy, true, false, Actor(u)) }).RequireAuthorization("Sell");
@@ -82,8 +177,11 @@ public static class Api
         api.MapGet("/reports", (string? from, string? to, int? operatorId, ReportService r) => r.Summary(from, to, operatorId)).RequireAuthorization("Manage");
         api.MapPost("/export", async (ExportRequest r, ReportService report, Administration a, ClaimsPrincipal u) =>
         {
-            if (r.Unsent && string.IsNullOrWhiteSpace(r.OfficialRequest)) throw new RuleException("Record the ATK/authority request reference before exporting unsent data.");
-            if (r.Format is not ("csv" or "pdf")) throw new RuleException("Select CSV or PDF."); await a.Log(Actor(u), "AuthorizedExport", r);
+            if (r.Unsent && string.IsNullOrWhiteSpace(r.OfficialRequest))
+                throw new RuleException("Record the ATK/authority request reference before exporting unsent data.");
+            if (r.Format is not ("csv" or "pdf"))
+                throw new RuleException("Select CSV or PDF.");
+            await a.Log(Actor(u), "AuthorizedExport", r);
             return Results.File(r.Format == "csv" ? await report.Csv(r.From, r.To, r.OperatorId, r.Unsent) : await report.Pdf(r.From, r.To, r.OperatorId, r.Unsent), r.Format == "csv" ? "text/csv; charset=utf-8" : "application/pdf", "ThesisPOS-" + (r.Unsent ? "unsent" : "report") + "." + r.Format);
         }).RequireAuthorization("Manage");
         api.MapGet("/operators", async (IDbContextFactory<FiscalDb> f) => { await using var db = await f.CreateDbContextAsync(); return await db.Operators.Select(x => new { x.Id, x.Username, x.Name, x.Role, x.Active, pinReady = x.PinHash != null }).ToListAsync(); }).RequireAuthorization("Manage");
@@ -96,8 +194,15 @@ public static class Api
         api.MapGet("/audit", async (IDbContextFactory<FiscalDb> f, AuditTrail a) => { await using var db = await f.CreateDbContextAsync(); return new { valid = await a.Verify(db), rows = await db.Audit.OrderByDescending(x => x.Id).Take(300).AsNoTracking().ToListAsync() }; }).RequireAuthorization("Maintain");
         api.MapPost("/audit/export", async (ExportRequest r, IDbContextFactory<FiscalDb> f, Administration a, ClaimsPrincipal u) =>
         {
-            await a.Log(Actor(u), "AuditExported", new { r.OfficialRequest, r.Format }); await using var db = await f.CreateDbContextAsync(); var rows = await db.Audit.OrderBy(x => x.Id).ToListAsync();
-            if (r.Format == "pdf") return Results.File(PdfDocumentWriter.Create(rows.Select(x => $"{x.Id} | {DateTimeOffset.FromUnixTimeSeconds(x.Time):O} | {x.Actor} | {x.Action} | {x.Detail} | {x.Hash}")), "application/pdf", "ThesisPOS-audit.pdf");
+            await a.Log(Actor(u), "AuditExported", new
+            {
+                r.OfficialRequest,
+                r.Format
+            });
+            await using var db = await f.CreateDbContextAsync();
+            var rows = await db.Audit.OrderBy(x => x.Id).ToListAsync();
+            if (r.Format == "pdf")
+                return Results.File(PdfDocumentWriter.Create(rows.Select(x => $"{x.Id} | {DateTimeOffset.FromUnixTimeSeconds(x.Time):O} | {x.Actor} | {x.Action} | {x.Detail} | {x.Hash}")), "application/pdf", "ThesisPOS-audit.pdf");
             var csv = "Id,Time,Actor,Action,Detail,PreviousHash,Hash\r\n" + string.Join("\r\n", rows.Select(x => string.Join(",", new[] { x.Id.ToString(), x.Time.ToString(), x.Actor, x.Action, x.Detail, x.PreviousHash, x.Hash }.Select(ReportService.CsvCell))));
             return Results.File(Encoding.UTF8.GetPreamble().Concat(Encoding.UTF8.GetBytes(csv)).ToArray(), "text/csv", "ThesisPOS-audit.csv");
         }).RequireAuthorization("Maintain");

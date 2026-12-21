@@ -1,0 +1,132 @@
+@page
+@model DemoModel
+<link rel="stylesheet" href="~/css/demo.css" asp-append-version="true">
+<main class="demo-shell">
+    <header class="demo-header">
+        <div>
+            <p class="eyebrow">THESIS POS</p>
+            <h1 data-i="demoTitle">@UiText.T("demoTitle")</h1>
+            <p data-i="demoSubtitle">@UiText.T("demoSubtitle")</p>
+        </div>
+        <div class="button-row">
+            <partial name="_LanguageSelector" />
+            <a class="demo-link" href="/" data-i="demoBack">@UiText.T("demoBack")</a>
+        </div>
+    </header>
+    <div class="demo-notice" data-i="demoNotice">@UiText.T("demoNotice")</div>
+    <p id="demo-error" class="demo-error" role="alert" hidden></p>
+    <section class="demo-controls panel" aria-labelledby="demo-controls-title">
+        <div class="demo-control-heading">
+            <h2 id="demo-controls-title" data-i="demoControls">@UiText.T("demoControls")</h2>
+            <span id="demo-live" role="status"></span>
+        </div>
+        <div class="demo-control-grid">
+            <div>
+                <h3 data-i="demoChoosePreset">@UiText.T("demoChoosePreset")</h3>
+                <div class="demo-presets" role="group" aria-label="@UiText.T("demoChoosePreset")" data-i-aria="demoChoosePreset">
+                    <button type="button" data-preset="Offline" aria-pressed="false" disabled data-i="demoPresetOffline">@UiText.T("demoPresetOffline")</button>
+                    <button type="button" data-preset="Accept" aria-pressed="false" disabled data-i="demoPresetAccept">@UiText.T("demoPresetAccept")</button>
+                    <button type="button" data-preset="Reject" aria-pressed="false" disabled data-i="demoPresetReject">@UiText.T("demoPresetReject")</button>
+                    <button type="button" data-preset="Unavailable" aria-pressed="false" disabled data-i="demoPresetUnavailable">@UiText.T("demoPresetUnavailable")</button>
+                    <button type="button" data-preset="LostResponse" aria-pressed="false" disabled data-i="demoPresetLostResponse">@UiText.T("demoPresetLostResponse")</button>
+                </div>
+                <p data-i="demoPresetHelp">@UiText.T("demoPresetHelp")</p>
+            </div>
+            <div>
+                <h3 data-i="demoSales">@UiText.T("demoSales")</h3>
+                <label>
+                    <span data-i="demoProduct">@UiText.T("demoProduct")</span>
+                    <select id="demo-product"></select>
+                </label>
+                <div class="button-row">
+                    <button type="button" id="demo-add-one" disabled data-i="demoAddOne">@UiText.T("demoAddOne")</button>
+                    <button type="button" id="demo-add-five" disabled data-i="demoAddFive">@UiText.T("demoAddFive")</button>
+                </div>
+                <button type="button" id="demo-resume" hidden data-i="demoResume">@UiText.T("demoResume")</button>
+                <p data-i="demoSalesHelp">@UiText.T("demoSalesHelp")</p>
+                <p id="demo-sales-status" role="status"></p>
+            </div>
+        </div>
+        <details class="demo-advanced">
+            <summary data-i="demoAdvanced">@UiText.T("demoAdvanced")</summary>
+            <div class="demo-advanced-controls">
+                <label>
+                    <span data-i="demoDelay">@UiText.T("demoDelay")</span>
+                    <select id="demo-delay" disabled>
+                        <option value="0">0 s</option>
+                        <option value="1500" selected>1.5 s</option>
+                        <option value="3000">3 s</option>
+                        <option value="5000">5 s</option>
+                    </select>
+                </label>
+                <button type="button" data-preset="Http503" aria-pressed="false" disabled data-i="demoHttp503">@UiText.T("demoHttp503")</button>
+                <button type="button" id="demo-disable" hidden data-i="demoDisable">@UiText.T("demoDisable")</button>
+            </div>
+            <p data-i="demoServerErrorHelp">@UiText.T("demoServerErrorHelp")</p>
+            <p data-i="demoEndHelp">@UiText.T("demoEndHelp")</p>
+        </details>
+    </section>
+    <p data-i="demoCountsHelp">@UiText.T("demoCountsHelp")</p>
+    <section class="demo-flow" aria-label="@UiText.T("demoFlowLabel")" data-i-aria="demoFlowLabel">
+        <div class="demo-node">
+            <span class="eyebrow">POS</span>
+            <strong id="demo-total">0</strong>
+            <span data-i="demoSaved">@UiText.T("demoSaved")</span>
+            <small data-i="demoSavedHelp">@UiText.T("demoSavedHelp")</small>
+        </div>
+        <div class="demo-arrow" aria-hidden="true">→</div>
+        <div class="demo-node" id="demo-queue-node">
+            <span class="eyebrow" data-i="demoQueue">@UiText.T("demoQueue")</span>
+            <strong id="demo-pending">0</strong>
+            <span data-i="demoWaiting">@UiText.T("demoWaiting")</span>
+            <small id="demo-queue-hint"></small>
+        </div>
+        <div class="demo-arrow" id="demo-send-arrow" aria-hidden="true">→</div>
+        <div class="demo-node" id="demo-atk-node">
+            <span class="eyebrow" data-i="demoSimulator">@UiText.T("demoSimulator")</span>
+            <strong id="demo-sending">0</strong>
+            <span data-i="demoInFlight">@UiText.T("demoInFlight")</span>
+            <small id="demo-atk-hint"></small>
+        </div>
+        <div class="demo-arrow" aria-hidden="true">→</div>
+        <div class="demo-node demo-done">
+            <span class="eyebrow" data-i="demoDelivered">@UiText.T("demoDelivered")</span>
+            <strong id="demo-completed">0</strong>
+            <span data-i="demoCompleted">@UiText.T("demoCompleted")</span>
+            <small data-i="demoMockOnly">@UiText.T("demoMockOnly")</small>
+        </div>
+    </section>
+    <div class="demo-explanation" id="demo-explanation" role="status"></div>
+    <div class="demo-board">
+        <section class="panel">
+            <div class="demo-control-heading">
+                <h2 data-i="demoQueue">@UiText.T("demoQueue")</h2>
+                <span id="demo-queue-count"></span>
+            </div>
+            <p data-i="demoOrderHelp">@UiText.T("demoOrderHelp")</p>
+            <div id="demo-waiting" class="demo-receipts"></div>
+        </section>
+        <section class="panel">
+            <h2 data-i="demoRecentCompleted">@UiText.T("demoRecentCompleted")</h2>
+            <div id="demo-complete-list" class="demo-receipts"></div>
+        </section>
+    </div>
+    <details class="panel demo-guide">
+        <summary data-i="demoTimeline">@UiText.T("demoTimeline")</summary>
+        <p data-i="demoTimelineHelp">@UiText.T("demoTimelineHelp")</p>
+        <ol id="demo-events" class="demo-events"></ol>
+    </details>
+    <details class="panel demo-guide">
+        <summary data-i="demoGuide">@UiText.T("demoGuide")</summary>
+        <ol>
+            <li data-i="demoGuide1">@UiText.T("demoGuide1")</li>
+            <li data-i="demoGuide2">@UiText.T("demoGuide2")</li>
+            <li data-i="demoGuide3">@UiText.T("demoGuide3")</li>
+            <li data-i="demoGuideReject">@UiText.T("demoGuideReject")</li>
+            <li data-i="demoGuide4">@UiText.T("demoGuide4")</li>
+        </ol>
+    </details>
+</main>
+@section Scripts {
+    <script src="~/js/demo.js" asp-append-version="true"></script>
+}

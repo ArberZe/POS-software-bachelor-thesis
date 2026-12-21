@@ -1,0 +1,22 @@
+@page
+@attribute [Microsoft.AspNetCore.Authorization.Authorize(Policy = "Sell")]
+<link rel="stylesheet" href="~/css/store.css" asp-append-version="true">
+<main class="store-shell">
+    <header class="store-header">
+        <div><p class="eyebrow">THESIS POS</p><h1 data-i="Store management">@UiText.T("Store management")</h1></div>
+        <div class="button-row"><partial name="_LanguageSelector" /><a href="/" data-i="demoBack">@UiText.T("demoBack")</a></div>
+    </header>
+    <nav class="store-tabs" aria-label="@UiText.T("Store management")">
+        @if (User.IsInRole("Manager"))
+        {
+            <button data-tab="purchases" data-i="Purchase invoices">@UiText.T("Purchase invoices")</button>
+            <button data-tab="stock" data-i="Stock">@UiText.T("Stock")</button>
+            <button data-tab="suppliers" data-i="Suppliers">@UiText.T("Suppliers")</button>
+        }
+        <button data-tab="shifts" data-i="Cashier shifts">@UiText.T("Cashier shifts")</button>
+    </nav>
+    <p id="store-message" role="status" hidden></p>
+    <div id="store-view" aria-live="polite"></div>
+    <dialog id="store-dialog" aria-labelledby="store-dialog-title"><div class="store-dialog-heading"><h2 id="store-dialog-title"></h2><button id="store-dialog-close" type="button" data-i="Close">@UiText.T("Close")</button></div><p id="store-dialog-message" role="alert" hidden></p><div id="store-dialog-body"></div></dialog>
+</main>
+@section Scripts { <script src="~/js/store.js" asp-append-version="true"></script> }

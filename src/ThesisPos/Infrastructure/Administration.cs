@@ -89,6 +89,22 @@ public sealed class Administration(
             return p.Id;
         });
 
+    internal static MerchantConfig SimulationMerchant() => new MerchantConfig
+            {
+                LegalName = "BIZNES DEMONSTRUES — JO FISKAL",
+                TradeName = "Dyqani demonstrues",
+                Nui = "1",
+                BranchId = "001",
+                PosId = "01",
+                ApplicationId = "1",
+                Address = "Adresë demonstrimi",
+                BranchAddress = "Prishtinë — vetëm simulim",
+                VatRegistered = true,
+                VatNumber = "SIMULATION",
+                DeveloperName = "Identiteti i aplikuesit në pritje",
+                MaintainerName = "Mirëmbajtësi në pritje"
+            };
+
     public Task<bool> Seed(string actor) =>
         Write(actor, "SimulationFixturesCreated", new { mode = runtime.Mode }, async db =>
         {
@@ -103,21 +119,7 @@ public sealed class Administration(
                 throw new RuleException("Fixtures require an empty simulation catalog.");
             }
 
-            await db.Put("merchant", Json.Write(new MerchantConfig
-            {
-                LegalName = "BIZNES DEMONSTRUES — JO FISKAL",
-                TradeName = "Dyqani demonstrues",
-                Nui = "1",
-                BranchId = "001",
-                PosId = "01",
-                ApplicationId = "1",
-                Address = "Adresë demonstrimi",
-                BranchAddress = "Prishtinë — vetëm simulim",
-                VatRegistered = true,
-                VatNumber = "SIMULATION",
-                DeveloperName = "Identiteti i aplikuesit në pritje",
-                MaintainerName = "Mirëmbajtësi në pritje"
-            }));
+            await db.Put("merchant", Json.Write(SimulationMerchant()));
             db.Products.AddRange(new Product
             {
                 Barcode = "1001",
@@ -129,7 +131,7 @@ public sealed class Administration(
             }, new Product
             {
                 Barcode = "1002",
-                Name = "Bukë / Hleb",
+                Name = "Bukë",
                 Price = .60m,
                 Unit = "CP",
                 Category = "AU",
@@ -137,7 +139,7 @@ public sealed class Administration(
             }, new Product
             {
                 Barcode = "1003",
-                Name = "Mollë / Jabuke",
+                Name = "Mollë",
                 Price = 1.25m,
                 Unit = "KGN",
                 Category = "PP",
@@ -197,14 +199,24 @@ public sealed class Administration(
     public Task<bool> SetOffline(bool offline, string actor) =>
         Write(actor, "ConnectivityModeChanged", new { offline }, async db =>
         {
-            await db.Put("forceOffline", offline.ToString().ToLowerInvariant());
-            if (offline && await db.Value("outageStart") == null)
-            {
-                await db.Put("outageStart", clock.UtcNow.ToUnixTimeSeconds().ToString());
-            }
-
+            await SetConnectivity(db, offline);
             return true;
         });
+
+    // Called inside the caller's audited transaction, including mock scenario changes.
+    internal async Task SetConnectivity(FiscalDb db, bool offline)
+    {
+        await db.Put("forceOffline", offline.ToString().ToLowerInvariant());
+        if (offline && await db.Value("outageStart") == null)
+        {
+            await db.Put("outageStart", clock.UtcNow.ToUnixTimeSeconds().ToString());
+        }
+        if (!offline && !await db.Deliveries.AnyAsync(x => x.State != "Accepted" && x.State != "Simulated"))
+        {
+            var outage = await db.Settings.FindAsync("outageStart");
+            if (outage != null) db.Settings.Remove(outage);
+        }
+    }
 
     public Task<int> UserWithPin(string username, string name, string role, string pin, string actor) =>
         Write(actor, "OperatorCreated", new { username, name, role, credential = "PIN" }, async db =>
@@ -233,6 +245,10 @@ public sealed class Administration(
             }
 
             var job = await db.Deliveries.FindAsync(id) ?? throw new RuleException("Receipt missing.");
+            if (runtime.Simulation && job.Response.Contains("MOCK ATK:", StringComparison.Ordinal))
+            {
+                throw new RuleException("Use the simulation controls to check the mock results before retrying.");
+            }
             if (job.State is not ("Ambiguous" or "Rejected" or "Pending"))
             {
                 throw new RuleException("Receipt cannot be retried in its present state.");
@@ -243,6 +259,13 @@ public sealed class Administration(
                 throw new RuleException("Only a documented same-payload retry is supported. This screen cannot fabricate ATK acceptance.");
             }
 
+            await audit.Add(db, actor, "TransmissionRetryAuthorized", Json.Write(new
+            {
+                id,
+                previousState = job.State,
+                previousResponse = job.Response,
+                evidence
+            }));
             job.State = "Pending";
             job.NextAttemptUnix = 0;
             return true;
@@ -325,6 +348,12 @@ public sealed class Administration(
                 OperatorId = operatorId,
                 Time = clock.UtcNow.ToUnixTimeSeconds()
             });
+            if (method == "Cash")
+            {
+                var shift = await db.CashShifts.SingleOrDefaultAsync(x => x.OperatorId == operatorId && x.ClosedUnix == null);
+                if (shift != null) db.CashEntries.Add(new() { Id = "collection:" + commandId, ShiftId = shift.Id,
+                    AmountCents = Calculations.Cents(amount), Kind = "Collection", Note = orderId, Time = clock.UtcNow.ToUnixTimeSeconds() });
+            }
             return true;
         });
 }

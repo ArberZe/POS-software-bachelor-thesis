@@ -8,12 +8,12 @@ public static class Calculations
     public static readonly string[] Methods = ["Cash", "CreditCard", "DebitCard", "BankTransfer", "Voucher", "Cheque", "SMS", "CryptoCurrency", "Other", "Deferred"];
     public static List<FiscalLine> Lines(List<DraftLine> draft, IReadOnlyDictionary<int, Product> products, bool vat, decimal subtotalDiscount)
     {
-        if (draft.Count == 0) throw new RuleException("Shporta është bosh / Korpa je prazna.");
+        if (draft.Count == 0) throw new RuleException("Shporta është bosh");
         ValidateDiscount(subtotalDiscount);
         var lines = new List<FiscalLine>();
         foreach (var group in draft.GroupBy(x => x.ProductId))
         {
-            if (!products.TryGetValue(group.Key, out var p) || !p.Active) throw new RuleException("Artikulli nuk është aktiv / Artikal nije aktivan.");
+            if (!products.TryGetValue(group.Key, out var p) || !p.Active) throw new RuleException("Artikulli nuk është aktiv");
             if (group.Any(x => x.Quantity <= 0 || decimal.Round(x.Quantity, 3) != x.Quantity)) throw new RuleException("Sasia duhet të jetë pozitive, deri 3 shifra dhjetore.");
             foreach (var line in group) ValidateDiscount(line.DiscountPercent);
             var quantity = group.Sum(x => x.Quantity);
@@ -50,7 +50,7 @@ public static class Calculations
     public static List<TaxTotal> Taxes(IEnumerable<FiscalLine> lines) => lines.GroupBy(x => new { x.TaxCode, x.Rate }).Select(g => new TaxTotal(g.Key.TaxCode, g.Key.Rate, g.Sum(x => x.GrossCents), g.Sum(x => x.GrossCents - x.TaxCents), g.Sum(x => x.TaxCents))).OrderBy(x => x.Code).ToList();
     public static void ValidatePayments(List<Tender> payments, long gross, bool allowDeferred = false)
     {
-        if (payments.Count == 0 || payments.Any(x => !Methods.Contains(x.Method) || (!allowDeferred && x.Method == "Deferred") || x.Applied < 0 || x.Tendered < x.Applied || decimal.Round(x.Applied, 2) != x.Applied || decimal.Round(x.Tendered, 2) != x.Tendered || (x.Method != "Cash" && x.Tendered != x.Applied))) throw new RuleException("Pagesa është e pavlefshme / Neispravna uplata.");
-        if (payments.Sum(x => Cents(x.Applied)) != gross) throw new RuleException("Shuma e pagesave nuk përputhet / Zbir uplata se ne poklapa.");
+        if (payments.Count == 0 || payments.Any(x => !Methods.Contains(x.Method) || (!allowDeferred && x.Method == "Deferred") || x.Applied < 0 || x.Tendered < x.Applied || decimal.Round(x.Applied, 2) != x.Applied || decimal.Round(x.Tendered, 2) != x.Tendered || (x.Method != "Cash" && x.Tendered != x.Applied))) throw new RuleException("Pagesa është e pavlefshme");
+        if (payments.Sum(x => Cents(x.Applied)) != gross) throw new RuleException("Shuma e pagesave nuk përputhet");
     }
 }

@@ -1,2918 +1,4202 @@
 {
+  "Read again": {
+    "sq": "Lexo përsëri",
+    "en": "Read again"
+  },
+  "Read the original again? This replaces the suggested lines and any unsaved edits. Stock will not change.": {
+    "sq": "Ta lexojmë dokumentin përsëri? Artikujt e propozuar dhe ndryshimet e paruajtura do të zëvendësohen. Stoku nuk ndryshon.",
+    "en": "Read the original again? This replaces the suggested lines and any unsaved edits. Stock will not change."
+  },
+  "Confirm that reading again may replace the draft details.": {
+    "sq": "Konfirmoni që leximi i përsëritur mund t'i zëvendësojë të dhënat e draftit.",
+    "en": "Confirm that reading again may replace the draft details."
+  },
+  "Reading failed. Your existing draft has not changed.": {
+    "sq": "Leximi dështoi. Drafti ekzistues nuk ka ndryshuar.",
+    "en": "Reading failed. Your existing draft has not changed."
+  },
+  "No article rows could be read reliably. Your existing draft has not changed.": {
+    "sq": "Artikujt nuk u lexuan me siguri. Drafti ekzistues nuk ka ndryshuar.",
+    "en": "No article rows could be read reliably. Your existing draft has not changed."
+  },
+  "No article rows could be read reliably. Try a straight, well-lit image showing the whole invoice, or enter the lines manually.": {
+    "sq": "Artikujt nuk u lexuan me siguri. Provoni një fotografi të drejtë, me dritë të mjaftueshme dhe me tërë faturën, ose shtoni artikujt me dorë.",
+    "en": "No article rows could be read reliably. Try a straight, well-lit image showing the whole invoice, or enter the lines manually."
+  },
+  "Some details are uncertain. Check every product, quantity, price and VAT rate against the original before confirming.": {
+    "sq": "Disa të dhëna janë të pasigurta. Kontrolloni çdo artikull, sasinë, çmimin dhe TVSH-në me dokumentin origjinal para konfirmimit.",
+    "en": "Some details are uncertain. Check every product, quantity, price and VAT rate against the original before confirming."
+  },
+  "Invoice details were read. Check the suggestions and received quantities before confirming.": {
+    "sq": "Të dhënat e faturës u lexuan. Kontrolloni propozimet dhe sasitë e pranuara para konfirmimit.",
+    "en": "Invoice details were read. Check the suggestions and received quantities before confirming."
+  },
+  "You can save an incomplete draft and finish it later. Stock changes only after confirmation.": {
+    "sq": "Mund ta ruani draftin pa i plotësuar të gjitha fushat dhe ta përfundoni më vonë. Stoku ndryshon vetëm pas konfirmimit.",
+    "en": "You can save an incomplete draft and finish it later. Stock changes only after confirmation."
+  },
+  "The preview could not be loaded. Reopen the invoice to try again.": {
+    "sq": "Dokumenti nuk u shfaq. Hapeni faturën përsëri për të provuar edhe një herë.",
+    "en": "The preview could not be loaded. Reopen the invoice to try again."
+  },
+  "The cash balance changed. Reopen the shift and count again before closing.": {
+    "sq": "Gjendja e parave ndryshoi. Hapeni turnin përsëri dhe rinumëroni paratë para mbylljes.",
+    "en": "The cash balance changed. Reopen the shift and count again before closing."
+  },
+  "Stock from a cancelled invoice cannot be increased.": {
+    "sq": "Stoku nga një faturë e anuluar nuk mund të rritet.",
+    "en": "Stock from a cancelled invoice cannot be increased."
+  },
+  "Store management": {
+    "sq": "Menaxhimi i dyqanit",
+    "en": "Store management"
+  },
+  "Purchase invoices": {
+    "sq": "Faturat e blerjes",
+    "en": "Purchase invoices"
+  },
+  "Stock": {
+    "sq": "Stoku",
+    "en": "Stock"
+  },
+  "Suppliers": {
+    "sq": "Furnitorët",
+    "en": "Suppliers"
+  },
+  "Cashier shifts": {
+    "sq": "Ndërrimet e arkëtarëve",
+    "en": "Cashier shifts"
+  },
+  "Close": {
+    "sq": "Mbyll",
+    "en": "Close"
+  },
+  "No records yet.": {
+    "sq": "Ende nuk ka të dhëna.",
+    "en": "No records yet."
+  },
+  "Discard unsaved changes?": {
+    "sq": "Të anulohen ndryshimet e paruajtura?",
+    "en": "Discard unsaved changes?"
+  },
+  "New invoice": {
+    "sq": "Faturë e re",
+    "en": "New invoice"
+  },
+  "Upload invoice": {
+    "sq": "Ngarko faturën",
+    "en": "Upload invoice"
+  },
+  "Search invoice or supplier": {
+    "sq": "Kërko faturën ose furnitorin",
+    "en": "Search invoice or supplier"
+  },
+  "All": {
+    "sq": "Të gjitha",
+    "en": "All"
+  },
+  "Draft": {
+    "sq": "Draft",
+    "en": "Draft"
+  },
+  "Confirmed": {
+    "sq": "Konfirmuar",
+    "en": "Confirmed"
+  },
+  "Cancelled": {
+    "sq": "Anuluar",
+    "en": "Cancelled"
+  },
+  "Unpaid": {
+    "sq": "E papaguar",
+    "en": "Unpaid"
+  },
+  "Partly paid": {
+    "sq": "Pjesërisht e paguar",
+    "en": "Partly paid"
+  },
+  "Paid": {
+    "sq": "E paguar",
+    "en": "Paid"
+  },
+  "Overdue": {
+    "sq": "Me afat të kaluar",
+    "en": "Overdue"
+  },
+  "Upload a PDF, PNG or JPEG, up to 20 MB and 12 pages. Reading is local; always check the suggested details.": {
+    "sq": "Ngarkoni PDF, PNG ose JPEG, deri në 20 MB dhe 12 faqe. Leximi bëhet në këtë kompjuter; kontrolloni gjithmonë të dhënat e propozuara.",
+    "en": "Upload a PDF, PNG or JPEG, up to 20 MB and 12 pages. Reading is local; always check the suggested details."
+  },
+  "Reading invoice…": {
+    "sq": "Po lexohet fatura…",
+    "en": "Reading invoice…"
+  },
+  "This file is already recorded. Its existing invoice has been opened.": {
+    "sq": "Kjo skedë është regjistruar më parë. U hap fatura ekzistuese.",
+    "en": "This file is already recorded. Its existing invoice has been opened."
+  },
+  "Review every suggested field before confirming.": {
+    "sq": "Kontrolloni çdo fushë të propozuar para konfirmimit.",
+    "en": "Review every suggested field before confirming."
+  },
+  "Invoice": {
+    "sq": "Fatura",
+    "en": "Invoice"
+  },
+  "Supplier": {
+    "sq": "Furnitori",
+    "en": "Supplier"
+  },
+  "Issue date": {
+    "sq": "Data e lëshimit",
+    "en": "Issue date"
+  },
+  "Status": {
+    "sq": "Gjendja",
+    "en": "Status"
+  },
+  "Total": {
+    "sq": "Gjithsej",
+    "en": "Total"
+  },
+  "Balance": {
+    "sq": "Mbetja",
+    "en": "Balance"
+  },
+  "Open": {
+    "sq": "Hap",
+    "en": "Open"
+  },
+  "Choose a product": {
+    "sq": "Zgjidhni artikullin",
+    "en": "Choose a product"
+  },
+  "Product / description": {
+    "sq": "Artikulli / përshkrimi",
+    "en": "Product / description"
+  },
+  "Invoiced": {
+    "sq": "Në faturë",
+    "en": "Invoiced"
+  },
+  "Received": {
+    "sq": "Pranuar",
+    "en": "Received"
+  },
+  "Units per pack": {
+    "sq": "Njësi në pako",
+    "en": "Units per pack"
+  },
+  "Buy price, excl. VAT": {
+    "sq": "Çmimi i blerjes pa TVSH",
+    "en": "Buy price, excl. VAT"
+  },
+  "Discount %": {
+    "sq": "Zbritja %",
+    "en": "Discount %"
+  },
+  "Batch": {
+    "sq": "Seria",
+    "en": "Batch"
+  },
+  "Expiry date": {
+    "sq": "Data e skadimit",
+    "en": "Expiry date"
+  },
+  "Original invoice": {
+    "sq": "Fatura origjinale",
+    "en": "Original invoice"
+  },
+  "Download original": {
+    "sq": "Shkarko origjinalin",
+    "en": "Download original"
+  },
+  "No document attached.": {
+    "sq": "Nuk është bashkëngjitur dokument.",
+    "en": "No document attached."
+  },
+  "Back to invoices": {
+    "sq": "Kthehu te faturat",
+    "en": "Back to invoices"
+  },
+  "Extracted text": {
+    "sq": "Teksti i lexuar",
+    "en": "Extracted text"
+  },
+  "Choose a supplier": {
+    "sq": "Zgjidhni furnitorin",
+    "en": "Choose a supplier"
+  },
+  "Invoice number": {
+    "sq": "Numri i faturës",
+    "en": "Invoice number"
+  },
+  "Due date": {
+    "sq": "Afati i pagesës",
+    "en": "Due date"
+  },
+  "Invoice total including VAT": {
+    "sq": "Totali i faturës me TVSH",
+    "en": "Invoice total including VAT"
+  },
+  "New supplier": {
+    "sq": "Furnitor i ri",
+    "en": "New supplier"
+  },
+  "New product": {
+    "sq": "Artikull i ri",
+    "en": "New product"
+  },
+  "Check product matches, quantities, VAT and prices against the original. Purchase prices are before VAT and per invoiced unit or pack.": {
+    "sq": "Krahasoni artikujt, sasitë, TVSH-në dhe çmimet me origjinalin. Çmimi i blerjes është pa TVSH, për njësi ose pako sipas faturës.",
+    "en": "Check product matches, quantities, VAT and prices against the original. Purchase prices are before VAT and per invoiced unit or pack."
+  },
+  "Add line": {
+    "sq": "Shto rresht",
+    "en": "Add line"
+  },
+  "Stock received = received packs × units per pack. Confirm only goods already received. Unreceived quantities are not added later automatically.": {
+    "sq": "Stoku i pranuar = pakot e pranuara × njësitë në pako. Konfirmoni vetëm mallin e pranuar fizikisht. Sasitë e papranuara nuk shtohen më vonë automatikisht.",
+    "en": "Stock received = received packs × units per pack. Confirm only goods already received. Unreceived quantities are not added later automatically."
+  },
+  "Notes": {
+    "sq": "Shënime",
+    "en": "Notes"
+  },
+  "I checked the invoice, product matches and received goods.": {
+    "sq": "E kontrollova faturën, përputhjen e artikujve dhe mallin e pranuar.",
+    "en": "I checked the invoice, product matches and received goods."
+  },
+  "Save draft": {
+    "sq": "Ruaj draftin",
+    "en": "Save draft"
+  },
+  "Confirm and add to stock": {
+    "sq": "Konfirmo dhe shto në stok",
+    "en": "Confirm and add to stock"
+  },
+  "Confirmed by": {
+    "sq": "Konfirmuar nga",
+    "en": "Confirmed by"
+  },
+  "Record supplier payment": {
+    "sq": "Regjistro pagesën e furnitorit",
+    "en": "Record supplier payment"
+  },
+  "Cancel invoice": {
+    "sq": "Anulo faturën",
+    "en": "Cancel invoice"
+  },
+  "Payments": {
+    "sq": "Pagesat",
+    "en": "Payments"
+  },
+  "Date": {
+    "sq": "Data",
+    "en": "Date"
+  },
+  "Amount": {
+    "sq": "Shuma",
+    "en": "Amount"
+  },
+  "Method": {
+    "sq": "Mënyra",
+    "en": "Method"
+  },
+  "Calculated total": {
+    "sq": "Totali i llogaritur",
+    "en": "Calculated total"
+  },
+  "Difference": {
+    "sq": "Diferenca",
+    "en": "Difference"
+  },
+  "Complete the required fields.": {
+    "sq": "Plotësoni fushat e detyrueshme.",
+    "en": "Complete the required fields."
+  },
+  "Draft saved. Stock has not changed.": {
+    "sq": "Drafti u ruajt. Stoku nuk ndryshoi.",
+    "en": "Draft saved. Stock has not changed."
+  },
+  "Name": {
+    "sq": "Emri",
+    "en": "Name"
+  },
+  "Business number": {
+    "sq": "Numri i biznesit",
+    "en": "Business number"
+  },
+  "Contact": {
+    "sq": "Kontakti",
+    "en": "Contact"
+  },
+  "Address": {
+    "sq": "Adresa",
+    "en": "Address"
+  },
+  "Save": {
+    "sq": "Ruaj",
+    "en": "Save"
+  },
+  "Selling price including VAT": {
+    "sq": "Çmimi i shitjes me TVSH",
+    "en": "Selling price including VAT"
+  },
+  "Unit": {
+    "sq": "Njësia",
+    "en": "Unit"
+  },
+  "Category": {
+    "sq": "Kategoria",
+    "en": "Category"
+  },
+  "Product created. Select it on the invoice line.": {
+    "sq": "Artikulli u krijua. Zgjidheni në rreshtin e faturës.",
+    "en": "Product created. Select it on the invoice line."
+  },
+  "Edit": {
+    "sq": "Ndrysho",
+    "en": "Edit"
+  },
+  "Tracked products": {
+    "sq": "Artikuj me stok të regjistruar",
+    "en": "Tracked products"
+  },
+  "Low stock": {
+    "sq": "Stok i ulët",
+    "en": "Low stock"
+  },
+  "Expiring within 30 days": {
+    "sq": "Skadojnë brenda 30 ditësh",
+    "en": "Expiring within 30 days"
+  },
+  "Expired stock": {
+    "sq": "Stok i skaduar",
+    "en": "Expired stock"
+  },
+  "Search product or barcode": {
+    "sq": "Kërko artikullin ose barkodin",
+    "en": "Search product or barcode"
+  },
+  "Untracked": {
+    "sq": "Pa stok të regjistruar",
+    "en": "Untracked"
+  },
+  "Refresh": {
+    "sq": "Rifresko",
+    "en": "Refresh"
+  },
+  "Record opening stock before tracking an existing product. Tracked sales use the earliest expiry first and cannot sell expired or insufficient stock.": {
+    "sq": "Regjistroni stokun fillestar të artikujve ekzistues. Shitjet përdorin fillimisht serinë që skadon më herët. Nuk lejohet shitja e stokut të skaduar ose e një sasie më të madhe se stoku.",
+    "en": "Record opening stock before tracking an existing product. Tracked sales use the earliest expiry first and cannot sell expired or insufficient stock."
+  },
+  "Product": {
+    "sq": "Artikulli",
+    "en": "Product"
+  },
+  "Quantity": {
+    "sq": "Sasia",
+    "en": "Quantity"
+  },
+  "Low-stock level": {
+    "sq": "Kufiri i stokut të ulët",
+    "en": "Low-stock level"
+  },
+  "Expiring": {
+    "sq": "Afër skadimit",
+    "en": "Expiring"
+  },
+  "Expired": {
+    "sq": "Skaduar",
+    "en": "Expired"
+  },
+  "Back to stock": {
+    "sq": "Kthehu te stoku",
+    "en": "Back to stock"
+  },
+  "Record stock count": {
+    "sq": "Regjistro numërimin e stokut",
+    "en": "Record stock count"
+  },
+  "Unbatched": {
+    "sq": "Pa seri",
+    "en": "Unbatched"
+  },
+  "Batches and expiry dates": {
+    "sq": "Seritë dhe datat e skadimit",
+    "en": "Batches and expiry dates"
+  },
+  "Supplier price history": {
+    "sq": "Historiku i çmimeve të blerjes",
+    "en": "Supplier price history"
+  },
+  "Stock movements": {
+    "sq": "Lëvizjet e stokut",
+    "en": "Stock movements"
+  },
+  "Movement": {
+    "sq": "Lëvizja",
+    "en": "Movement"
+  },
+  "Source": {
+    "sq": "Burimi",
+    "en": "Source"
+  },
+  "Reason": {
+    "sq": "Arsyeja",
+    "en": "Reason"
+  },
+  "Count one batch at a time. Use unbatched for opening stock without an expiry date. Enter the actual quantity, not the difference.": {
+    "sq": "Numëroni secilën seri veçmas. Përdorni «Pa seri» për stokun fillestar pa datë skadimi. Shënoni sasinë reale, jo diferencën.",
+    "en": "Count one batch at a time. Use unbatched for opening stock without an expiry date. Enter the actual quantity, not the difference."
+  },
+  "Actual quantity": {
+    "sq": "Sasia reale",
+    "en": "Actual quantity"
+  },
+  "Save count": {
+    "sq": "Ruaj numërimin",
+    "en": "Save count"
+  },
+  "Recorded quantity": {
+    "sq": "Sasia e regjistruar",
+    "en": "Recorded quantity"
+  },
+  "Stock count saved.": {
+    "sq": "Numërimi i stokut u ruajt.",
+    "en": "Stock count saved."
+  },
+  "Saved.": {
+    "sq": "U ruajt.",
+    "en": "Saved."
+  },
+  "Open your shift before taking payments. Each cashier has a separate cash balance. Cash sales and refunds are recorded once; card payments are excluded. Sales made without an open shift are not included.": {
+    "sq": "Hapni ndërrimin para se të pranoni pagesa. Secili arkëtar ka gjendjen e vet të parasë së gatshme. Shitjet dhe rimbursimet me para të gatshme regjistrohen vetëm një herë; pagesat me kartelë nuk përfshihen. Shitjet pa ndërrim të hapur nuk përfshihen.",
+    "en": "Open your shift before taking payments. Each cashier has a separate cash balance. Cash sales and refunds are recorded once; card payments are excluded. Sales made without an open shift are not included."
+  },
+  "Open my shift": {
+    "sq": "Hap ndërrimin tim",
+    "en": "Open my shift"
+  },
+  "Start shift": {
+    "sq": "Fillo ndërrimin",
+    "en": "Start shift"
+  },
+  "Opened": {
+    "sq": "Hapur",
+    "en": "Opened"
+  },
+  "Closed": {
+    "sq": "Mbyllur",
+    "en": "Closed"
+  },
+  "Opening cash": {
+    "sq": "Paratë në fillim",
+    "en": "Opening cash"
+  },
+  "Expected cash": {
+    "sq": "Paratë e pritshme",
+    "en": "Expected cash"
+  },
+  "Counted cash": {
+    "sq": "Paratë e numëruara",
+    "en": "Counted cash"
+  },
+  "Cashier shift": {
+    "sq": "Ndërrimi i arkëtarit",
+    "en": "Cashier shift"
+  },
+  "Cash in / out": {
+    "sq": "Hyrje / dalje parash",
+    "en": "Cash in / out"
+  },
+  "Close shift": {
+    "sq": "Mbyll ndërrimin",
+    "en": "Close shift"
+  },
+  "Explain any difference": {
+    "sq": "Shpjegoni çdo diferencë",
+    "en": "Explain any difference"
+  },
+  "CashIn": {
+    "sq": "Hyrje parash",
+    "en": "CashIn"
+  },
+  "CashOut": {
+    "sq": "Dalje parash",
+    "en": "CashOut"
+  },
+  "Sale": {
+    "sq": "Shitje",
+    "en": "Sale"
+  },
+  "Refund": {
+    "sq": "Rimbursim",
+    "en": "Refund"
+  },
+  "Return": {
+    "sq": "Kthim",
+    "en": "Return"
+  },
+  "Purchase": {
+    "sq": "Blerje",
+    "en": "Purchase"
+  },
+  "PurchaseCancellation": {
+    "sq": "Anulim blerjeje",
+    "en": "PurchaseCancellation"
+  },
+  "Count": {
+    "sq": "Numërim stoku",
+    "en": "Count"
+  },
+  "Collection": {
+    "sq": "Arkëtim",
+    "en": "Collection"
+  },
+  "Stock count": {
+    "sq": "Numërim stoku",
+    "en": "Stock count"
+  },
+  "Invoice confirmed. Stock updated.": {
+    "sq": "Fatura u konfirmua. Stoku u përditësua.",
+    "en": "Invoice confirmed. Stock updated."
+  },
+  "This records a supplier payment. If cash came from your till, also record Cash out in your shift.": {
+    "sq": "Kjo regjistron pagesën e furnitorit. Nëse paratë dolën nga arka juaj, regjistroni edhe «Dalje parash» në ndërrimin tuaj.",
+    "en": "This records a supplier payment. If cash came from your till, also record Cash out in your shift."
+  },
+  "Return these goods to stock (only if physically received and checked).": {
+    "sq": "Ktheji këta artikuj në stok (vetëm nëse janë pranuar fizikisht dhe kontrolluar).",
+    "en": "Return these goods to stock (only if physically received and checked)."
+  },
+  "Choose a PDF, PNG or JPEG file up to 20 MB.": {
+    "sq": "Zgjidhni një PDF, PNG ose JPEG deri në 20 MB.",
+    "en": "Choose a PDF, PNG or JPEG file up to 20 MB."
+  },
+  "Another invoice is being read. Try again shortly.": {
+    "sq": "Një faturë tjetër po lexohet. Provoni pas pak.",
+    "en": "Another invoice is being read. Try again shortly."
+  },
+  "The document was saved, but automatic reading failed. Enter or paste the details manually.": {
+    "sq": "Dokumenti u ruajt, por leximi automatik dështoi. Plotësoni të dhënat manualisht.",
+    "en": "The document was saved, but automatic reading failed. Enter or paste the details manually."
+  },
+  "Invoice not found.": {
+    "sq": "Fatura nuk u gjet.",
+    "en": "Invoice not found."
+  },
+  "Supplier not found.": {
+    "sq": "Furnitori nuk u gjet.",
+    "en": "Supplier not found."
+  },
+  "Batch not found.": {
+    "sq": "Seria nuk u gjet.",
+    "en": "Batch not found."
+  },
+  "Choose an invoice file.": {
+    "sq": "Zgjidhni skedën e faturës.",
+    "en": "Choose an invoice file."
+  },
+  "This supplier invoice is already recorded.": {
+    "sq": "Kjo faturë e furnitorit është regjistruar më parë.",
+    "en": "This supplier invoice is already recorded."
+  },
+  "A supplier with this business number already exists.": {
+    "sq": "Ekziston një furnitor me këtë numër biznesi.",
+    "en": "A supplier with this business number already exists."
+  },
+  "Only draft invoices can be edited.": {
+    "sq": "Mund të ndryshohen vetëm faturat draft.",
+    "en": "Only draft invoices can be edited."
+  },
+  "This draft changed. Reopen it before saving.": {
+    "sq": "Drafti ka ndryshuar. Hapeni përsëri para ruajtjes.",
+    "en": "This draft changed. Reopen it before saving."
+  },
+  "Review the invoice and received goods before confirming.": {
+    "sq": "Kontrolloni faturën dhe mallin e pranuar para konfirmimit.",
+    "en": "Review the invoice and received goods before confirming."
+  },
+  "Reopen the current draft before confirming.": {
+    "sq": "Hapni draftin aktual para konfirmimit.",
+    "en": "Reopen the current draft before confirming."
+  },
+  "Choose a supplier first.": {
+    "sq": "Zgjidhni furnitorin fillimisht.",
+    "en": "Choose a supplier first."
+  },
+  "Complete the invoice number and date first.": {
+    "sq": "Plotësoni fillimisht numrin dhe datën e faturës.",
+    "en": "Complete the invoice number and date first."
+  },
+  "Calculated total does not match the invoice total. Correct the lines before confirming.": {
+    "sq": "Totali i llogaritur nuk përputhet me faturën. Korrigjoni rreshtat para konfirmimit.",
+    "en": "Calculated total does not match the invoice total. Correct the lines before confirming."
+  },
+  "Match every line to a product before confirming.": {
+    "sq": "Lidhni çdo rresht me një artikull para konfirmimit.",
+    "en": "Match every line to a product before confirming."
+  },
+  "An invoice line is linked to an inactive product.": {
+    "sq": "Një rresht i faturës është lidhur me një artikull joaktiv.",
+    "en": "An invoice line is linked to an inactive product."
+  },
+  "Invoice changed. Reopen it first.": {
+    "sq": "Fatura ka ndryshuar. Hapeni përsëri.",
+    "en": "Invoice changed. Reopen it first."
+  },
+  "This invoice has payments. Record a supplier credit separately instead of cancelling it.": {
+    "sq": "Kjo faturë ka pagesa. Nuk mund të anulohet; kërkohet rregullim i veçantë me furnitorin.",
+    "en": "This invoice has payments. Record a supplier credit separately instead of cancelling it."
+  },
+  "This stock has already moved. Use a stock adjustment instead of cancelling the invoice.": {
+    "sq": "Ky stok ka pasur lëvizje. Regjistroni një korrigjim të stokut në vend të anulimit të faturës.",
+    "en": "This stock has already moved. Use a stock adjustment instead of cancelling the invoice."
+  },
+  "Enter a payment amount and method.": {
+    "sq": "Shënoni shumën dhe mënyrën e pagesës.",
+    "en": "Enter a payment amount and method."
+  },
+  "This action was already saved with different details.": {
+    "sq": "Ky veprim është ruajtur më parë me të dhëna të tjera.",
+    "en": "This action was already saved with different details."
+  },
+  "Confirm the invoice before recording payments.": {
+    "sq": "Konfirmoni faturën para regjistrimit të pagesave.",
+    "en": "Confirm the invoice before recording payments."
+  },
+  "Payment exceeds the unpaid balance.": {
+    "sq": "Pagesa është më e madhe se shuma e papaguar.",
+    "en": "Payment exceeds the unpaid balance."
+  },
+  "Enter between 1 and 300 invoice lines.": {
+    "sq": "Shënoni nga 1 deri në 300 rreshta në faturë.",
+    "en": "Enter between 1 and 300 invoice lines."
+  },
+  "Check invoiced quantity, received quantity and units per pack.": {
+    "sq": "Kontrolloni sasinë e faturuar, sasinë e pranuar dhe njësitë në pako.",
+    "en": "Check invoiced quantity, received quantity and units per pack."
+  },
+  "Check purchase price, discount and VAT (0%, 8% or 18%).": {
+    "sq": "Kontrolloni çmimin e blerjes, zbritjen dhe TVSH-në (0%, 8% ose 18%).",
+    "en": "Check purchase price, discount and VAT (0%, 8% or 18%)."
+  },
+  "Invoice total is too large.": {
+    "sq": "Totali i faturës është shumë i madh.",
+    "en": "Invoice total is too large."
+  },
+  "Due date cannot be before issue date.": {
+    "sq": "Afati i pagesës nuk mund të jetë para datës së lëshimit.",
+    "en": "Due date cannot be before issue date."
+  },
+  "Record an opening stock count or confirm a purchase first.": {
+    "sq": "Regjistroni stokun fillestar ose konfirmoni një blerje fillimisht.",
+    "en": "Record an opening stock count or confirm a purchase first."
+  },
+  "Stock changed while you were counting. Refresh and check the quantity again.": {
+    "sq": "Stoku ka ndryshuar gjatë numërimit. Rifreskoni dhe kontrolloni sasinë përsëri.",
+    "en": "Stock changed while you were counting. Refresh and check the quantity again."
+  },
+  "Batch does not belong to this product.": {
+    "sq": "Seria nuk i përket këtij artikulli.",
+    "en": "Batch does not belong to this product."
+  },
+  "Quantity must be non-negative with at most three decimal places.": {
+    "sq": "Sasia nuk mund të jetë negative dhe mund të ketë deri në tri shifra dhjetore.",
+    "en": "Quantity must be non-negative with at most three decimal places."
+  },
+  "Enter a non-negative amount with at most two decimal places.": {
+    "sq": "Shënoni një shumë jo negative me deri në dy shifra dhjetore.",
+    "en": "Enter a non-negative amount with at most two decimal places."
+  },
+  "Enter a valid date.": {
+    "sq": "Shënoni një datë të vlefshme.",
+    "en": "Enter a valid date."
+  },
+  "You already have an open shift.": {
+    "sq": "Ju tashmë keni një ndërrim të hapur.",
+    "en": "You already have an open shift."
+  },
+  "This shift is already closed with different details.": {
+    "sq": "Ky ndërrim është mbyllur me të dhëna të tjera.",
+    "en": "This shift is already closed with different details."
+  },
+  "Explain the cash difference before closing.": {
+    "sq": "Shpjegoni diferencën e parave para mbylljes.",
+    "en": "Explain the cash difference before closing."
+  },
+  "Choose cash in or cash out and enter an amount.": {
+    "sq": "Zgjidhni hyrje ose dalje parash dhe shënoni shumën.",
+    "en": "Choose cash in or cash out and enter an amount."
+  },
+  "This shift is closed.": {
+    "sq": "Ky ndërrim është mbyllur.",
+    "en": "This shift is closed."
+  },
+  "Cash out exceeds the expected cash in this shift.": {
+    "sq": "Dalja tejkalon gjendjen e pritshme të parave në këtë ndërrim.",
+    "en": "Cash out exceeds the expected cash in this shift."
+  },
+  "Shift not found.": {
+    "sq": "Ndërrimi nuk u gjet.",
+    "en": "Shift not found."
+  },
+  "You can only manage your own shift.": {
+    "sq": "Mund të menaxhoni vetëm ndërrimin tuaj.",
+    "en": "You can only manage your own shift."
+  },
+  "The original sale did not track stock. Leave restock unchecked and record a separate stock count if needed.": {
+    "sq": "Shitja origjinale nuk e regjistroi stokun. Mos zgjidhni kthimin në stok; regjistroni numërim të veçantë nëse nevojitet.",
+    "en": "The original sale did not track stock. Leave restock unchecked and record a separate stock count if needed."
+  },
+  "Return stock exceeds the original stock allocation.": {
+    "sq": "Sasia për kthim tejkalon stokun e regjistruar në shitjen origjinale.",
+    "en": "Return stock exceeds the original stock allocation."
+  },
   "workspace": {
     "sq": "Hapësira e punës",
-    "sr": "Radni prostor"
+    "en": "Workspace"
   },
   "Hapësira e punës": {
     "sq": "Hapësira e punës",
-    "sr": "Radni prostor"
+    "en": "Workspace"
   },
   "sale": {
     "sq": "Shitje e re",
-    "sr": "Nova prodaja"
+    "en": "New sale"
   },
   "Shitje e re": {
     "sq": "Shitje e re",
-    "sr": "Nova prodaja"
+    "en": "New sale"
   },
   "receipts": {
     "sq": "Kuponët",
-    "sr": "Računi"
+    "en": "Receipts"
   },
   "Kuponët": {
     "sq": "Kuponët",
-    "sr": "Računi"
+    "en": "Receipts"
   },
   "catalog": {
     "sq": "Artikujt",
-    "sr": "Artikli"
+    "en": "Products"
   },
   "Artikujt": {
     "sq": "Artikujt",
-    "sr": "Artikli"
+    "en": "Products"
   },
   "reports": {
     "sq": "Raportet",
-    "sr": "Izveštaji"
+    "en": "Reports"
   },
   "Raportet": {
     "sq": "Raportet",
-    "sr": "Izveštaji"
+    "en": "Reports"
   },
   "orders": {
     "sq": "Porositë",
-    "sr": "Narudžbine"
+    "en": "Orders"
   },
   "Porositë": {
     "sq": "Porositë",
-    "sr": "Narudžbine"
+    "en": "Orders"
   },
   "settings": {
     "sq": "Konfigurimi",
-    "sr": "Podešavanja"
+    "en": "Settings"
   },
   "Konfigurimi": {
     "sq": "Konfigurimi",
-    "sr": "Podešavanja"
+    "en": "Settings"
   },
   "users": {
     "sq": "Operatorët",
-    "sr": "Operateri"
+    "en": "Operators"
   },
   "Operatorët": {
     "sq": "Operatorët",
-    "sr": "Operateri"
+    "en": "Operators"
   },
   "maintenance": {
     "sq": "Mirëmbajtja",
-    "sr": "Održavanje"
+    "en": "Maintenance"
   },
   "Mirëmbajtja": {
     "sq": "Mirëmbajtja",
-    "sr": "Održavanje"
+    "en": "Maintenance"
   },
   "help": {
     "sq": "Udhëzuesi",
-    "sr": "Uputstvo"
+    "en": "Help"
   },
   "Udhëzuesi": {
     "sq": "Udhëzuesi",
-    "sr": "Uputstvo"
+    "en": "Help"
   },
   "logout": {
     "sq": "Dil",
-    "sr": "Odjavi se"
+    "en": "Sign out"
   },
   "Dil": {
     "sq": "Dil",
-    "sr": "Odjavi se"
+    "en": "Sign out"
   },
   "checkout": {
     "sq": "ARKA",
-    "sr": "KASA"
+    "en": "CHECKOUT"
   },
   "ARKA": {
     "sq": "ARKA",
-    "sr": "KASA"
+    "en": "CHECKOUT"
   },
   "clear": {
     "sq": "Pastro shportën",
-    "sr": "Isprazni korpu"
+    "en": "Clear basket"
   },
   "Pastro shportën": {
     "sq": "Pastro shportën",
-    "sr": "Isprazni korpu"
+    "en": "Clear basket"
   },
   "setupfirst": {
     "sq": "Filloni me konfigurimin",
-    "sr": "Počnite podešavanjem"
+    "en": "Start with setup"
   },
   "Filloni me konfigurimin": {
     "sq": "Filloni me konfigurimin",
-    "sr": "Počnite podešavanjem"
+    "en": "Start with setup"
   },
   "setuptext": {
     "sq": "Ruani identitetin e biznesit ose ngarkoni artikujt demonstrues në simulim.",
-    "sr": "Sačuvajte poslovni identitet ili učitajte demonstracione artikle u simulaciji."
+    "en": "Save your business details or load demonstration products in Simulation."
   },
   "Ruani identitetin e biznesit ose ngarkoni artikujt demonstrues në simulim.": {
     "sq": "Ruani identitetin e biznesit ose ngarkoni artikujt demonstrues në simulim.",
-    "sr": "Sačuvajte poslovni identitet ili učitajte demonstracione artikle u simulaciji."
+    "en": "Save your business details or load demonstration products in Simulation."
   },
   "seed": {
     "sq": "Ngarko demonstrimin",
-    "sr": "Učitaj demonstraciju"
+    "en": "Load demo"
   },
   "Ngarko demonstrimin": {
     "sq": "Ngarko demonstrimin",
-    "sr": "Učitaj demonstraciju"
+    "en": "Load demo"
   },
   "products": {
     "sq": "Artikujt",
-    "sr": "Artikli"
+    "en": "Products"
   },
   "scanhelp": {
     "sq": "F2 për skanim · Enter për shtim",
-    "sr": "F2 za skeniranje · Enter za dodavanje"
+    "en": "F2 to scan · Enter to add"
   },
   "F2 për skanim · Enter për shtim": {
     "sq": "F2 për skanim · Enter për shtim",
-    "sr": "F2 za skeniranje · Enter za dodavanje"
+    "en": "F2 to scan · Enter to add"
   },
   "basket": {
     "sq": "Shporta",
-    "sr": "Korpa"
+    "en": "Basket"
   },
   "Shporta": {
     "sq": "Shporta",
-    "sr": "Korpa"
+    "en": "Basket"
   },
   "subtotaladjust": {
     "sq": "Zbritja në nëntotal %",
-    "sr": "Popust na međuzbir %"
+    "en": "Subtotal discount %"
   },
   "Zbritja në nëntotal %": {
     "sq": "Zbritja në nëntotal %",
-    "sr": "Popust na međuzbir %"
+    "en": "Subtotal discount %"
   },
   "surchargehint": {
     "sq": "Vlerë negative = shtesë",
-    "sr": "Negativna vrednost = dodatak"
+    "en": "Negative value = surcharge"
   },
   "Vlerë negative = shtesë": {
     "sq": "Vlerë negative = shtesë",
-    "sr": "Negativna vrednost = dodatak"
+    "en": "Negative value = surcharge"
   },
   "total": {
     "sq": "Gjithsej",
-    "sr": "Ukupno"
+    "en": "Total"
   },
   "Gjithsej": {
     "sq": "Gjithsej",
-    "sr": "Ukupno"
+    "en": "Total"
   },
   "payment": {
     "sq": "Pagesa",
-    "sr": "Plaćanje"
+    "en": "Payment"
   },
   "Pagesa": {
     "sq": "Pagesa",
-    "sr": "Plaćanje"
+    "en": "Payment"
   },
   "split": {
     "sq": "+ Pagesë e ndarë",
-    "sr": "+ Podeljeno plaćanje"
+    "en": "+ Split payment"
   },
   "+ Pagesë e ndarë": {
     "sq": "+ Pagesë e ndarë",
-    "sr": "+ Podeljeno plaćanje"
+    "en": "+ Split payment"
   },
   "offlineissue": {
     "sq": "Lësho OFFLINE gjatë ndërprerjes",
-    "sr": "Izdaj OFFLINE tokom prekida"
+    "en": "Issue OFFLINE during an outage"
   },
   "Lësho OFFLINE gjatë ndërprerjes": {
     "sq": "Lësho OFFLINE gjatë ndërprerjes",
-    "sr": "Izdaj OFFLINE tokom prekida"
+    "en": "Issue OFFLINE during an outage"
   },
   "paperbook": {
     "sq": "Rikthim nga blloku tatimor (simulim)",
-    "sr": "Oporavak iz poreskog bloka (simulacija)"
+    "en": "Paper receipt book recovery (simulation)"
   },
   "Rikthim nga blloku tatimor (simulim)": {
     "sq": "Rikthim nga blloku tatimor (simulim)",
-    "sr": "Oporavak iz poreskog bloka (simulacija)"
+    "en": "Paper receipt book recovery (simulation)"
   },
   "issue": {
     "sq": "Perfundo shitjen · F8",
-    "sr": "Završi prodaju · F8"
+    "en": "Complete sale · F8"
   },
   "Lësho kuponin · F8": {
     "sq": "Perfundo shitjen · F8",
-    "sr": "Završi prodaju · F8"
+    "en": "Complete sale · F8"
   },
   "issuehint": {
     "sq": "Shitja ruhet dhe kuponi printohet automatikisht.",
-    "sr": "Prodaja se čuva i račun se automatski štampa."
+    "en": "The sale is saved and the receipt is printed automatically."
   },
   "Kuponi ruhet përpara dërgimit. Printoni origjinalin në hapin pasues.": {
     "sq": "Shitja ruhet dhe kuponi printohet automatikisht.",
-    "sr": "Prodaja se čuva i račun se automatski štampa."
+    "en": "The sale is saved and the receipt is printed automatically."
   },
   "history": {
     "sq": "HISTORIKU",
-    "sr": "ISTORIJA"
+    "en": "HISTORY"
   },
   "HISTORIKU": {
     "sq": "HISTORIKU",
-    "sr": "ISTORIJA"
+    "en": "HISTORY"
   },
   "refresh": {
     "sq": "Rifresko",
-    "sr": "Osveži"
+    "en": "Refresh"
   },
   "Rifresko": {
     "sq": "Rifresko",
-    "sr": "Osveži"
+    "en": "Refresh"
   },
   "type": {
     "sq": "Lloji",
-    "sr": "Vrsta"
+    "en": "Type"
   },
   "Lloji": {
     "sq": "Lloji",
-    "sr": "Vrsta"
+    "en": "Type"
   },
   "printing": {
     "sq": "Printimi",
-    "sr": "Štampa"
+    "en": "Printing"
   },
   "Printimi": {
     "sq": "Printimi",
-    "sr": "Štampa"
+    "en": "Printing"
   },
   "addproduct": {
     "sq": "+ Artikull i ri",
-    "sr": "+ Novi artikal"
+    "en": "+ New product"
   },
   "+ Artikull i ri": {
     "sq": "+ Artikull i ri",
-    "sr": "+ Novi artikal"
+    "en": "+ New product"
   },
   "name": {
     "sq": "Emri",
-    "sr": "Naziv"
+    "en": "Name"
   },
   "Emri": {
     "sq": "Emri",
-    "sr": "Naziv"
+    "en": "Name"
   },
   "unit": {
     "sq": "Njësia",
-    "sr": "Jedinica"
+    "en": "Unit"
   },
   "Njësia": {
     "sq": "Njësia",
-    "sr": "Jedinica"
+    "en": "Unit"
   },
   "show": {
     "sq": "Shfaq",
-    "sr": "Prikaži"
+    "en": "Show"
   },
   "Shfaq": {
     "sq": "Shfaq",
-    "sr": "Prikaži"
+    "en": "Show"
   },
   "unsent": {
     "sq": "Eksporti i kuponëve të padërguar",
-    "sr": "Izvoz neposlatih računa"
+    "en": "Export unsent receipts"
   },
   "Eksporti i kuponëve të padërguar": {
     "sq": "Eksporti i kuponëve të padërguar",
-    "sr": "Izvoz neposlatih računa"
+    "en": "Export unsent receipts"
   },
   "save": {
     "sq": "Ruaj",
-    "sr": "Sačuvaj"
+    "en": "Save"
   },
   "Ruaj": {
     "sq": "Ruaj",
-    "sr": "Sačuvaj"
+    "en": "Save"
   },
   "newuser": {
     "sq": "Operator i ri",
-    "sr": "Novi operater"
+    "en": "New operator"
   },
   "Operator i ri": {
     "sq": "Operator i ri",
-    "sr": "Novi operater"
+    "en": "New operator"
   },
   "product": {
     "sq": "Artikull",
-    "sr": "Artikal"
+    "en": "Product"
   },
   "Artikull": {
     "sq": "Artikull",
-    "sr": "Artikal"
+    "en": "Product"
   },
   "empty": {
     "sq": "Shporta është bosh",
-    "sr": "Korpa je prazna"
+    "en": "The basket is empty"
   },
   "Shporta është bosh": {
     "sq": "Shporta është bosh",
-    "sr": "Korpa je prazna"
+    "en": "The basket is empty"
   },
   "emptyhint": {
     "sq": "Skanoni barkodin ose zgjidhni një artikull.",
-    "sr": "Skenirajte barkod ili izaberite artikal."
+    "en": "Scan a barcode or choose a product."
   },
   "Skanoni barkodin ose zgjidhni një artikull.": {
     "sq": "Skanoni barkodin ose zgjidhni një artikull.",
-    "sr": "Skenirajte barkod ili izaberite artikal."
+    "en": "Scan a barcode or choose a product."
   },
   "qty": {
     "sq": "Sasia",
-    "sr": "Količina"
+    "en": "Quantity"
   },
   "Sasia": {
     "sq": "Sasia",
-    "sr": "Količina"
+    "en": "Quantity"
   },
   "discount": {
     "sq": "Zbritje %",
-    "sr": "Popust %"
+    "en": "Discount %"
   },
   "Zbritje %": {
     "sq": "Zbritje %",
-    "sr": "Popust %"
+    "en": "Discount %"
   },
   "tendered": {
     "sq": "Dhënë",
-    "sr": "Dato"
+    "en": "Tendered"
   },
   "Dhënë": {
     "sq": "Dhënë",
-    "sr": "Dato"
+    "en": "Tendered"
   },
   "applied": {
     "sq": "Aplikuar",
-    "sr": "Primenjeno"
+    "en": "Applied"
   },
   "Aplikuar": {
     "sq": "Aplikuar",
-    "sr": "Primenjeno"
+    "en": "Applied"
   },
   "saved": {
     "sq": "U ruajt.",
-    "sr": "Sačuvano."
+    "en": "Saved."
   },
   "U ruajt.": {
     "sq": "U ruajt.",
-    "sr": "Sačuvano."
+    "en": "Saved."
   },
   "saleType": {
     "sq": "Shitje",
-    "sr": "Prodaja"
+    "en": "Sale"
   },
   "Shitje": {
     "sq": "Shitje",
-    "sr": "Prodaja"
+    "en": "Sale"
   },
   "cancelType": {
     "sq": "Anulim",
-    "sr": "Storno"
+    "en": "Cancellation"
   },
   "Anulim": {
     "sq": "Anulim",
-    "sr": "Storno"
+    "en": "Cancellation"
   },
   "returnType": {
     "sq": "Kthim",
-    "sr": "Povraćaj"
+    "en": "Return"
   },
   "Kthim": {
     "sq": "Kthim",
-    "sr": "Povraćaj"
+    "en": "Return"
   },
   "open": {
     "sq": "Hap",
-    "sr": "Otvori"
+    "en": "Open"
   },
   "Hap": {
     "sq": "Hap",
-    "sr": "Otvori"
+    "en": "Open"
   },
   "edit": {
     "sq": "Ndrysho",
-    "sr": "Izmeni"
+    "en": "Edit"
   },
   "Ndrysho": {
     "sq": "Ndrysho",
-    "sr": "Izmeni"
+    "en": "Change"
   },
   "change": {
     "sq": "Kusuri",
-    "sr": "Kusur"
+    "en": "Change"
   },
   "Kusuri": {
     "sq": "Kusuri",
-    "sr": "Kusur"
+    "en": "Change"
   },
   "online": {
     "sq": "Lidhja aktive",
-    "sr": "Veza aktivna"
+    "en": "Connected"
   },
   "Lidhja aktive": {
     "sq": "Lidhja aktive",
-    "sr": "Veza aktivna"
+    "en": "Connected"
   },
   "pending": {
     "sq": "në pritje",
-    "sr": "na čekanju"
+    "en": "pending"
   },
   "në pritje": {
     "sq": "në pritje",
-    "sr": "na čekanju"
+    "en": "pending"
   },
   "hours": {
     "sq": "orë deri në afatin 48h",
-    "sr": "sati do roka od 48h"
+    "en": "hours until the 48-hour deadline"
   },
   "orë deri në afatin 48h": {
     "sq": "orë deri në afatin 48h",
-    "sr": "sati do roka od 48h"
+    "en": "hours until the 48-hour deadline"
   },
   "confirmclear": {
     "sq": "Pastro të gjithë artikujt e shportës?",
-    "sr": "Ukloniti sve artikle iz korpe?"
+    "en": "Clear all products from the basket?"
   },
   "Pastro të gjithë artikujt e shportës?": {
     "sq": "Pastro të gjithë artikujt e shportës?",
-    "sr": "Ukloniti sve artikle iz korpe?"
+    "en": "Clear all products from the basket?"
   },
   "noitems": {
     "sq": "Asnjë artikull. Konfiguroni katalogun.",
-    "sr": "Nema artikala. Podesite katalog."
+    "en": "No products. Set up the catalog."
   },
   "Asnjë artikull. Konfiguroni katalogun.": {
     "sq": "Asnjë artikull. Konfiguroni katalogun.",
-    "sr": "Nema artikala. Podesite katalog."
+    "en": "No products. Set up the catalog."
   },
   "confirmissue": {
     "sq": "Konfirmoni kuponin",
-    "sr": "Potvrdite račun"
+    "en": "Confirm receipt"
   },
   "Konfirmoni kuponin": {
     "sq": "Konfirmoni kuponin",
-    "sr": "Potvrdite račun"
+    "en": "Confirm receipt"
   },
   "reason": {
     "sq": "Arsyeja",
-    "sr": "Razlog"
+    "en": "Reason"
   },
   "Arsyeja": {
     "sq": "Arsyeja",
-    "sr": "Razlog"
+    "en": "Reason"
   },
   "refund": {
     "sq": "Mënyra e rimbursimit",
-    "sr": "Način povraćaja"
+    "en": "Refund method"
   },
   "Mënyra e rimbursimit": {
     "sq": "Mënyra e rimbursimit",
-    "sr": "Način povraćaja"
+    "en": "Refund method"
   },
   "cancel": {
     "sq": "Anulo kuponin",
-    "sr": "Storniraj račun"
+    "en": "Cancel receipt"
   },
   "Anulo kuponin": {
     "sq": "Anulo kuponin",
-    "sr": "Storniraj račun"
+    "en": "Cancel receipt"
   },
   "returns": {
     "sq": "Regjistro kthimin",
-    "sr": "Evidentiraj povraćaj"
+    "en": "Record return"
   },
   "Regjistro kthimin": {
     "sq": "Regjistro kthimin",
-    "sr": "Evidentiraj povraćaj"
+    "en": "Record return"
   },
   "TEST / SIMULATION": {
     "sq": "TEST / SIMULIM",
-    "sr": "TEST / SIMULACIJA"
+    "en": "TEST / SIMULATION"
   },
-  "Seria e bllokut / Serijski broj": {
+  "Seria e bllokut": {
     "sq": "Seria e bllokut",
-    "sr": "Serijski broj"
+    "en": "Receipt book serial number"
   },
-  "Koha origjinale / Originalno vreme": {
+  "Koha origjinale": {
     "sq": "Koha origjinale",
-    "sr": "Originalno vreme"
+    "en": "Original time"
   },
   "# / Data": {
     "sq": "# / Data",
-    "sr": "# / Datum"
+    "en": "# / Date"
   },
-  "KATALOG / KATALOG": {
+  "KATALOG": {
     "sq": "KATALOG",
-    "sr": "KATALOG"
+    "en": "CATALOG"
   },
-  "TVSH / PDV": {
+  "TVSH": {
     "sq": "TVSH",
-    "sr": "PDV"
+    "en": "VAT"
   },
-  "PASQYRA / PREGLED": {
+  "PASQYRA": {
     "sq": "PASQYRA",
-    "sr": "PREGLED"
+    "en": "OVERVIEW"
   },
-  "JOFISKAL / NEFISKALNI": {
+  "JOFISKAL": {
     "sq": "JOFISKAL",
-    "sr": "NEFISKALNI"
+    "en": "NONFISCAL"
   },
-  "Nga / Od": {
+  "Nga": {
     "sq": "Nga",
-    "sr": "Od"
+    "en": "From"
   },
-  "Deri / Do": {
+  "Deri": {
     "sq": "Deri",
-    "sr": "Do"
+    "en": "To"
   },
-  "Referenca e kërkesës zyrtare / Referenca službenog zahteva": {
+  "Referenca e kërkesës zyrtare": {
     "sq": "Referenca e kërkesës zyrtare",
-    "sr": "Referenca službenog zahteva"
+    "en": "Official request reference"
   },
-  "INSTALIMI / INSTALACIJA": {
+  "INSTALIMI": {
     "sq": "INSTALIMI",
-    "sr": "INSTALACIJA"
+    "en": "INSTALLATION"
   },
-  "Regjistrimi zyrtar / Zvanična registracija": {
+  "Regjistrimi zyrtar": {
     "sq": "Regjistrimi zyrtar",
-    "sr": "Zvanična registracija"
+    "en": "Official enrollment"
   },
-  "Kërko qasje TEST / Zatraži TEST pristup ↗": {
+  "Kërko qasje TEST": {
     "sq": "Kërko qasje TEST",
-    "sr": "Zatraži TEST pristup ↗"
+    "en": "Request TEST access"
   },
-  "Kodi i fiskalizimit / Fiskalizacioni kod": {
+  "Kodi i fiskalizimit": {
     "sq": "Kodi i fiskalizimit",
-    "sr": "Fiskalizacioni kod"
+    "en": "Fiscalization code"
   },
-  "Regjistro TEST / Registruj TEST": {
+  "Regjistro TEST": {
     "sq": "Regjistro TEST",
-    "sr": "Registruj TEST"
+    "en": "Enroll in TEST"
   },
-  "Ora / Vreme": {
+  "Ora": {
     "sq": "Ora",
-    "sr": "Vreme"
+    "en": "Time"
   },
-  "Windows Time Service duhet të jetë aktiv. / Windows Time mora biti aktivan.": {
+  "Windows Time Service duhet të jetë aktiv.": {
     "sq": "Windows Time Service duhet të jetë aktiv.",
-    "sr": "Windows Time mora biti aktivan."
+    "en": "Windows Time Service must be running."
   },
-  "Kontrollo me ATK / Proveri sa ATK": {
+  "Kontrollo me ATK": {
     "sq": "Kontrollo me ATK",
-    "sr": "Proveri sa ATK"
+    "en": "Check against ATK"
   },
-  "Printeri / Štampač": {
+  "Printeri": {
     "sq": "Printeri",
-    "sr": "Štampač"
+    "en": "Printer"
   },
-  "Import nga onboarder zyrtar / Uvoz iz zvaničnog onboardera": {
+  "Import nga onboarder zyrtar": {
     "sq": "Import nga onboarder zyrtar",
-    "sr": "Uvoz iz zvaničnog onboardera"
+    "en": "Import from the official onboarding tool"
   },
-  "ATK TEST CA PEM (nga burimi zyrtar / zvanični izvor)": {
+  "CA e ATK TEST në PEM (nga burimi zyrtar)": {
     "sq": "CA e ATK TEST në PEM (nga burimi zyrtar)",
-    "sr": "ATK TEST CA PEM (zvanični izvor)"
+    "en": "ATK TEST CA PEM (from an official source)"
   },
-  "Burimi / Poreklo": {
+  "Burimi": {
     "sq": "Burimi",
-    "sr": "Poreklo"
+    "en": "Source"
   },
-  "Importo / Uvezi": {
+  "Importo": {
     "sq": "Importo",
-    "sr": "Uvezi"
+    "en": "Import"
   },
-  "Emri / Ime": {
-    "sq": "Emri",
-    "sr": "Ime"
-  },
-  "Përdoruesi / Korisnik": {
+  "Përdoruesi": {
     "sq": "Përdoruesi",
-    "sr": "Korisnik"
+    "en": "Username"
   },
-  "Roli / Uloga": {
+  "Roli": {
     "sq": "Roli",
-    "sr": "Uloga"
+    "en": "Role"
   },
-  "Fjalëkalimi / Lozinka": {
+  "Fjalëkalimi": {
     "sq": "Fjalëkalimi",
-    "sr": "Lozinka"
+    "en": "Password"
   },
-  "Fjalëkalimi im / Moja lozinka": {
+  "Fjalëkalimi im": {
     "sq": "Fjalëkalimi im",
-    "sr": "Moja lozinka"
+    "en": "My password"
   },
-  "Aktual / Trenutna": {
+  "Aktual": {
     "sq": "Aktual",
-    "sr": "Trenutna"
+    "en": "Current"
   },
-  "I ri / Nova": {
+  "I ri": {
     "sq": "I ri",
-    "sr": "Nova"
+    "en": "New"
   },
-  "Ndrysho / Promeni": {
-    "sq": "Ndrysho",
-    "sr": "Promeni"
-  },
-  "Dërgo radhën / Pošalji red": {
+  "Dërgo radhën": {
     "sq": "Dërgo radhën",
-    "sr": "Pošalji red"
+    "en": "Send queued receipts"
   },
-  "Backup i enkriptuar / Šifrovana kopija": {
+  "Kopje rezervë e enkriptuar": {
     "sq": "Kopje rezervë e enkriptuar",
-    "sr": "Šifrovana kopija"
+    "en": "Encrypted backup"
   },
-  "Fjalëkalimi / Lozinka (16+)": {
+  "Fjalëkalimi (16+)": {
     "sq": "Fjalëkalimi (16+)",
-    "sr": "Lozinka (16+)"
+    "en": "Password (16+)"
   },
-  "Shkarko backup / Preuzmi kopiju": {
+  "Shkarko kopjen rezervë": {
     "sq": "Shkarko kopjen rezervë",
-    "sr": "Preuzmi kopiju"
+    "en": "Download backup"
   },
-  "Përshkrimi, provat, njoftimi ATK / Opis, dokazi, ATK obaveštenje": {
+  "Përshkrimi, provat, njoftimi ATK": {
     "sq": "Përshkrimi, provat, njoftimi ATK",
-    "sr": "Opis, dokazi, ATK obaveštenje"
+    "en": "Description, evidence, ATK notification"
   },
-  "Ndërprerjet / Prekidi": {
+  "Ndërprerjet": {
     "sq": "Ndërprerjet",
-    "sr": "Prekidi"
+    "en": "Outages"
   },
-  "Kontrollo / Proveri": {
+  "Kontrollo": {
     "sq": "Kontrollo",
-    "sr": "Proveri"
+    "en": "Check"
   },
-  "Çaktivizo regjistrin / Deaktiviraj kasu": {
+  "Çaktivizo regjistrin": {
     "sq": "Çaktivizo regjistrin",
-    "sr": "Deaktiviraj kasu"
+    "en": "Deactivate register"
   },
-  "Arsyeja dhe referenca ATK / Razlog i ATK referenca": {
+  "Arsyeja dhe referenca ATK": {
     "sq": "Arsyeja dhe referenca ATK",
-    "sr": "Razlog i ATK referenca"
+    "en": "Reason and ATK reference"
   },
-  "Çaktivizo / Deaktiviraj": {
+  "Çaktivizo": {
     "sq": "Çaktivizo",
-    "sr": "Deaktiviraj"
+    "en": "Deactivate"
   },
-  "Paradhëniet, pagesat me afat dhe regjistrimi nga blloku kërkojnë konfirmimin e trajtimit fiskal nga ATK përpara aktivizimit në TEST. / Avansi, odloženo plaćanje i unos iz bloka čekaju ATK potvrdu.": {
+  "Paradhëniet, pagesat me afat dhe regjistrimi nga blloku kërkojnë konfirmimin e trajtimit fiskal nga ATK përpara aktivizimit në TEST.": {
     "sq": "Paradhëniet, pagesat me afat dhe regjistrimi nga blloku kërkojnë konfirmimin e trajtimit fiskal nga ATK përpara aktivizimit në TEST.",
-    "sr": "Avansi, odloženo plaćanje i unos iz bloka čekaju ATK potvrdu."
+    "en": "Advances, deferred payments and paper receipt book entries require ATK confirmation of their fiscal treatment before being enabled in TEST."
   },
-  "Lloji / Vrsta": {
-    "sq": "Lloji",
-    "sr": "Vrsta"
-  },
-  "Paradhënie / Avans": {
+  "Paradhënie": {
     "sq": "Paradhënie",
-    "sr": "Avans"
+    "en": "Advance"
   },
-  "Pagesë me afat / Odloženo": {
+  "Pagesë me afat": {
     "sq": "Pagesë me afat",
-    "sr": "Odloženo"
+    "en": "Deferred payment"
   },
-  "Përshkrimi / Opis": {
+  "Përshkrimi": {
     "sq": "Përshkrimi",
-    "sr": "Opis"
+    "en": "Description"
   },
-  "Vlera e kontratës EUR / Ugovor EUR": {
+  "Vlera e kontratës EUR": {
     "sq": "Vlera e kontratës EUR",
-    "sr": "Ugovor EUR"
+    "en": "Contract amount EUR"
   },
-  "Krijo / Kreiraj": {
+  "Krijo": {
     "sq": "Krijo",
-    "sr": "Kreiraj"
+    "en": "Create"
   },
-  "Ky version shërben për zhvillim, testim dhe përgatitje për vlerësim. Nuk është certifikuar nga ATK dhe nuk lëshon kuponë prodhimi. / Ova verzija služi za razvoj i testiranje. ATK sertifikacija nije završena.": {
+  "Ky version shërben për zhvillim, testim dhe përgatitje për vlerësim. Nuk është certifikuar nga ATK dhe nuk lëshon kuponë prodhimi.": {
     "sq": "Ky version shërben për zhvillim, testim dhe përgatitje për vlerësim. Nuk është certifikuar nga ATK dhe nuk lëshon kuponë prodhimi.",
-    "sr": "Ova verzija služi za razvoj i testiranje. ATK sertifikacija nije završena."
+    "en": "This version is for development, testing and preparation for evaluation. It is not ATK certified and does not issue production receipts."
   },
-  "Verifiko testimet / Proveri testove ↗": {
+  "Verifiko testimet": {
     "sq": "Verifiko testimet",
-    "sr": "Proveri testove ↗"
+    "en": "Verify tests"
   },
-  "Shkurtesat / Prečice": {
+  "Shkurtesat": {
     "sq": "Shkurtesat",
-    "sr": "Prečice"
+    "en": "Keyboard shortcuts"
   },
-  "Rikthimi / Oporavak": {
+  "Rikthimi": {
     "sq": "Rikthimi",
-    "sr": "Oporavak"
+    "en": "Recovery"
   },
-  "ThesisPOS · Lokal / Lokalno · EUR": {
+  "ThesisPOS · Lokal · EUR": {
     "sq": "ThesisPOS · Lokal · EUR",
-    "sr": "ThesisPOS · Lokalno · EUR"
-  },
-  "Emri / Naziv": {
-    "sq": "Emri",
-    "sr": "Naziv"
+    "en": "ThesisPOS · Local · EUR"
   },
   "EUR / Njësi": {
     "sq": "EUR / Njësi",
-    "sr": "EUR / Jedinica"
+    "en": "EUR / Unit"
   },
-  "Njësia / Jedinica": {
-    "sq": "Njësia",
-    "sr": "Jedinica"
-  },
-  "Kategoria / Kategorija": {
+  "Kategoria": {
     "sq": "Kategoria",
-    "sr": "Kategorija"
+    "en": "Category"
   },
-  "Aktiv / Aktivan": {
+  "Aktiv": {
     "sq": "Aktiv",
-    "sr": "Aktivan"
+    "en": "Active"
   },
-  "REGJISTRI I ÇAKTIVIZUAR / KASA DEAKTIVIRANA": {
+  "REGJISTRI I ÇAKTIVIZUAR": {
     "sq": "REGJISTRI I ÇAKTIVIZUAR",
-    "sr": "KASA DEAKTIVIRANA"
+    "en": "REGISTER DEACTIVATED"
   },
-  "— JO FISKAL / NIJE FISKALNO": {
+  "— JO FISKAL": {
     "sq": "— JO FISKAL",
-    "sr": "NIJE FISKALNO"
+    "en": "— NONFISCAL"
   },
-  "Rikthe lidhjen / Vrati vezu": {
-    "sq": "Rikthe lidhjen",
-    "sr": "Vrati vezu"
+  "Rikthe lidhjen": {
+    "sq": "Vazhdo dërgimin",
+    "en": "Resume sending"
   },
-  "Shëno ndërprerje / Označi prekid": {
-    "sq": "Shëno ndërprerje",
-    "sr": "Označi prekid"
+  "Shëno ndërprerje": {
+    "sq": "Ndalo dërgimin",
+    "en": "Pause sending"
   },
-  "Certifikata TEST në pritje / TEST sertifikat na čekanju": {
+  "Certifikata TEST në pritje": {
     "sq": "Certifikata TEST në pritje",
-    "sr": "TEST sertifikat na čekanju"
+    "en": "TEST certificate pending"
   },
-  "Në pritje / Na čekanju": {
+  "Në pritje": {
     "sq": "Në pritje",
-    "sr": "Na čekanju"
+    "en": "Pending"
   },
-  "Fillimi / Početak:": {
+  "Fillimi": {
     "sq": "Fillimi",
-    "sr": "Početak:"
+    "en": "Start"
   },
-  "· Suksesi i fundit / Poslednji uspeh:": {
+  "· Suksesi i fundit": {
     "sq": "· Suksesi i fundit",
-    "sr": "Poslednji uspeh:"
+    "en": "· Last success"
   },
-  "· Në pamundësi, njoftoni ATK me prova; eskalim deri më 10 të muajit pasues. / Ako nije moguće, obavestite ATK uz dokaze; eskalacija do 10. sledećeg meseca.": {
+  "· Në pamundësi, njoftoni ATK me prova; eskalim deri më 10 të muajit pasues.": {
     "sq": "· Në pamundësi, njoftoni ATK me prova; eskalim deri më 10 të muajit pasues.",
-    "sr": "Ako nije moguće, obavestite ATK uz dokaze; eskalacija do 10. sledećeg meseca."
+    "en": "· If transmission is impossible, notify ATK with evidence; escalate by the 10th of the following month."
   },
-  "Kesh / Gotovina": {
+  "Kesh": {
     "sq": "Kesh",
-    "sr": "Gotovina"
+    "en": "Cash"
   },
-  "Kredit kartelë / Kreditna": {
+  "Kredit kartelë": {
     "sq": "Kredit kartelë",
-    "sr": "Kreditna"
+    "en": "Credit card"
   },
-  "Debit kartelë / Debitna": {
+  "Debit kartelë": {
     "sq": "Debit kartelë",
-    "sr": "Debitna"
+    "en": "Debit card"
   },
-  "Bankë / Banka": {
+  "Bankë": {
     "sq": "Bankë",
-    "sr": "Banka"
+    "en": "Bank"
   },
-  "Vauçer / Vaučer": {
+  "Vauçer": {
     "sq": "Vauçer",
-    "sr": "Vaučer"
+    "en": "Voucher"
   },
-  "Çek / Ček": {
+  "Çek": {
     "sq": "Çek",
-    "sr": "Ček"
+    "en": "Cheque"
   },
-  "Tjetër / Drugo": {
+  "Tjetër": {
     "sq": "Tjetër",
-    "sr": "Drugo"
+    "en": "Other"
   },
-  "Me afat / Odloženo": {
+  "Me afat": {
     "sq": "Me afat",
-    "sr": "Odloženo"
+    "en": "Deferred"
   },
-  "Emri ligjor / Pravni naziv": {
+  "Emri ligjor": {
     "sq": "Emri ligjor",
-    "sr": "Pravni naziv"
+    "en": "Legal name"
   },
-  "Emri tregtar / Trgovinski naziv": {
+  "Emri tregtar": {
     "sq": "Emri tregtar",
-    "sr": "Trgovinski naziv"
+    "en": "Trade name"
   },
-  "Regjistruar për TVSH / PDV obveznik": {
+  "Regjistruar për TVSH": {
     "sq": "Regjistruar për TVSH",
-    "sr": "PDV obveznik"
+    "en": "VAT registered"
   },
-  "Numri TVSH / PDV broj": {
+  "Numri TVSH": {
     "sq": "Numri TVSH",
-    "sr": "PDV broj"
+    "en": "VAT number"
   },
-  "Adresa ligjore / Sedište": {
+  "Adresa ligjore": {
     "sq": "Adresa ligjore",
-    "sr": "Sedište"
+    "en": "Registered address"
   },
-  "Adresa e njësisë / Adresa jedinice": {
+  "Adresa e njësisë": {
     "sq": "Adresa e njësisë",
-    "sr": "Adresa jedinice"
+    "en": "Branch address"
   },
-  "Numri i njësisë / Broj jedinice": {
+  "Numri i njësisë": {
     "sq": "Numri i njësisë",
-    "sr": "Broj jedinice"
+    "en": "Branch number"
   },
-  "Zhvilluesi / Razvojni subjekt": {
+  "Zhvilluesi": {
     "sq": "Zhvilluesi",
-    "sr": "Razvojni subjekt"
+    "en": "Developer"
   },
-  "NUI i zhvilluesit / NUI programera": {
+  "NUI i zhvilluesit": {
     "sq": "NUI i zhvilluesit",
-    "sr": "NUI programera"
+    "en": "Developer NUI"
   },
-  "Mirëmbajtësi / Održavanje": {
+  "Mirëmbajtësi": {
     "sq": "Mirëmbajtësi",
-    "sr": "Održavanje"
+    "en": "Maintainer"
   },
-  "ID i mirëmbajtësit / ID održavanja": {
+  "ID i mirëmbajtësit": {
     "sq": "ID i mirëmbajtësit",
-    "sr": "ID održavanja"
+    "en": "Maintainer ID"
   },
-  "Kontakti / Kontakt (Kosovë)": {
+  "Kontakti": {
     "sq": "Kontakti",
-    "sr": "Kontakt (Kosovë)"
+    "en": "Contact"
   },
-  "Formati i nënshkrimit / Format potpisa": {
+  "Formati i nënshkrimit": {
     "sq": "Formati i nënshkrimit",
-    "sr": "Format potpisa"
+    "en": "Signature format"
   },
-  "Qarkullimi / Promet": {
+  "Qarkullimi": {
     "sq": "Qarkullimi",
-    "sr": "Promet"
+    "en": "Turnover"
   },
-  "Kuponët / Računi": {
-    "sq": "Kuponët",
-    "sr": "Računi"
-  },
-  "Aktivizo / Aktiviraj": {
+  "Aktivizo": {
     "sq": "Aktivizo",
-    "sr": "Aktiviraj"
+    "en": "Activate"
   },
-  "✓ Integriteti u verifikua / Integritet potvrđen": {
+  "✓ Integriteti u verifikua": {
     "sq": "✓ Integriteti u verifikua",
-    "sr": "✓ Integritet potvrđen"
+    "en": "✓ Integrity verified"
   },
-  "· Mbetur / Preostalo": {
+  "· Mbetur": {
     "sq": "· Mbetur",
-    "sr": "Preostalo"
+    "en": "· Remaining"
   },
-  "Lësho në furnizim / Izdaj pri isporuci": {
+  "Lësho në furnizim": {
     "sq": "Lësho në furnizim",
-    "sr": "Izdaj pri isporuci"
+    "en": "Issue on supply"
   },
-  "Regjistro pagesën / Evidentiraj uplatu": {
+  "Regjistro pagesën": {
     "sq": "Regjistro pagesën",
-    "sr": "Evidentiraj uplatu"
+    "en": "Record payment"
   },
-  "Lësho paradhënien / Izdaj avans": {
+  "Lësho paradhënien": {
     "sq": "Lësho paradhënien",
-    "sr": "Izdaj avans"
+    "en": "Issue advance receipt"
   },
-  "Kërkesë e ndërprerë: F8 riprovon të njëjtën kërkesë. / Prekinut zahtev: F8 ponavlja isti zahtev.": {
+  "Kërkesë e ndërprerë: F8 riprovon të njëjtën kërkesë.": {
     "sq": "Kërkesë e ndërprerë: F8 riprovon të njëjtën kërkesë.",
-    "sr": "Prekinut zahtev: F8 ponavlja isti zahtev."
+    "en": "Interrupted request: F8 retries the same request."
   },
-  "Kërkesa mund të jetë regjistruar. Riprovoni të njëjtën kërkesë ose kontrolloni historikun. / Zahtev je možda evidentiran: ponovite isti zahtev ili proverite istoriju.": {
+  "Kërkesa mund të jetë regjistruar. Riprovoni të njëjtën kërkesë ose kontrolloni historikun.": {
     "sq": "Kërkesa mund të jetë regjistruar. Riprovoni të njëjtën kërkesë ose kontrolloni historikun.",
-    "sr": "Zahtev je možda evidentiran: ponovite isti zahtev ili proverite istoriju."
+    "en": "The request may already have been recorded. Retry the same request or check receipt history."
   },
-  "Çaktivizimi bllokon shitjet. / Deaktivacija blokira prodaju.": {
+  "Çaktivizimi bllokon shitjet.": {
     "sq": "Çaktivizimi bllokon shitjet.",
-    "sr": "Deaktivacija blokira prodaju."
+    "en": "Deactivation blocks sales."
   },
   "Language": {
     "sq": "Gjuha",
-    "sr": "Jezik"
+    "en": "Language"
   },
   "Albanian": {
     "sq": "Shqip",
-    "sr": "Albanski"
+    "en": "Albanian"
   },
-  "Serbian": {
-    "sq": "Serbisht",
-    "sr": "Srpski"
+  "English": {
+    "sq": "Anglisht",
+    "en": "English"
   },
   "Simulation": {
     "sq": "Simulim",
-    "sr": "Simulacija"
+    "en": "Simulation"
   },
   "Test": {
     "sq": "Test",
-    "sr": "Test"
+    "en": "Test"
   },
   "0.1.0 · Certification candidate": {
     "sq": "0.1.0 · Kandidat për certifikim",
-    "sr": "0.1.0 · Kandidat za sertifikaciju"
+    "en": "0.1.0 · Certification candidate"
   },
   "Jo për shitje reale.": {
     "sq": "Jo për shitje reale.",
-    "sr": "Nije za stvarnu prodaju."
+    "en": "Not for real sales."
   },
   "Barcode": {
     "sq": "Barkodi",
-    "sr": "Barkod"
+    "en": "Barcode"
   },
   "Data": {
     "sq": "Data",
-    "sr": "Datum"
+    "en": "Date"
   },
   "Operator": {
     "sq": "Operatori",
-    "sr": "Operater"
+    "en": "Operator"
   },
   "Operator ID": {
     "sq": "ID e operatorit",
-    "sr": "ID operatera"
+    "en": "Operator ID"
   },
   "Cashier": {
     "sq": "Kasier",
-    "sr": "Blagajnik"
+    "en": "Cashier"
   },
   "Manager": {
     "sq": "Menaxher",
-    "sr": "Menadžer"
+    "en": "Manager"
   },
   "Maintenance": {
     "sq": "Mirëmbajtës",
-    "sr": "Održavanje"
+    "en": "Maintenance"
   },
   "Private key PEM": {
     "sq": "Çelësi privat PEM",
-    "sr": "Privatni ključ PEM"
+    "en": "Private key PEM"
   },
   "Certificate PEM": {
     "sq": "Certifikata PEM",
-    "sr": "Sertifikat PEM"
+    "en": "Certificate PEM"
   },
-  "Incident / Ndërhyrje / Intervencija": {
+  "Incident / Ndërhyrje": {
     "sq": "Incident / Ndërhyrje",
-    "sr": "Incident / Intervencija"
+    "en": "Incident / Intervention"
   },
   "SIMULATION ONLY": {
     "sq": "VETËM SIMULIM",
-    "sr": "SAMO SIMULACIJA"
+    "en": "SIMULATION ONLY"
   },
   "ThesisPOS · 0.1.0 candidate": {
     "sq": "ThesisPOS · 0.1.0 kandidat",
-    "sr": "ThesisPOS · 0.1.0 kandidat"
+    "en": "ThesisPOS · 0.1.0 candidate"
   },
   "1 biznes · 1 njësi · 1 POS": {
     "sq": "1 biznes · 1 njësi · 1 POS",
-    "sr": "1 preduzeće · 1 jedinica · 1 POS"
+    "en": "1 business · 1 branch · 1 POS"
   },
   "Vetëm blloku i fiskalizuar paraprakisht nga ATK. Nuk krijohet bllok këtu.": {
     "sq": "Vetëm blloku i fiskalizuar paraprakisht nga ATK. Nuk krijohet bllok këtu.",
-    "sr": "Samo blok koji je ATK prethodno fiskalizovala. Ovde se ne kreira blok."
+    "en": "Only use a receipt book fiscalized in advance by ATK. Receipt books cannot be created here."
   },
   "80 mm ESC/POS USB, 576 pika në rresht. Emri duhet të përputhet me radhën Windows. Verifikimi në letër është në pritje.": {
     "sq": "80 mm ESC/POS USB, 576 pika në rresht. Emri duhet të përputhet me radhën Windows. Verifikimi në letër është në pritje.",
-    "sr": "80 mm ESC/POS USB, 576 tačaka po redu. Naziv mora odgovarati Windows redu za štampu. Provera na papiru još nije izvršena."
+    "en": "80 mm ESC/POS USB, 576 dots per row. The name must match the Windows print queue. Paper output verification is pending."
   },
   "Rikthimi kryhet me komandën --restore-backup në një dosje të re. Lëshimi bllokohet deri në rakordimin e pavarur.": {
     "sq": "Rikthimi kryhet me komandën --restore-backup në një dosje të re. Lëshimi bllokohet deri në rakordimin e pavarur.",
-    "sr": "Oporavak se vrši komandom --restore-backup u novu fasciklu. Izdavanje je blokirano do nezavisnog usaglašavanja."
+    "en": "Restore using --restore-backup into a new folder. Receipt issuance remains blocked until independent reconciliation."
   },
   "Konfiguroni biznesin ose ngarkoni demonstrimin në Simulation.": {
     "sq": "Konfiguroni biznesin ose ngarkoni demonstrimin në simulim.",
-    "sr": "Podesite preduzeće ili učitajte demonstraciju u simulaciji."
+    "en": "Configure your business or load the demo in Simulation."
   },
   "Hapni Shitje e re. Skanoni barkodin, vendosni sasinë, kontrolloni TVSH dhe pagesat.": {
     "sq": "Hapni Shitje e re. Skanoni barkodin, vendosni sasinë, kontrolloni TVSH dhe pagesat.",
-    "sr": "Otvorite Nova prodaja. Skenirajte barkod, unesite količinu i proverite PDV i plaćanja."
+    "en": "Open New sale. Scan the barcode, enter the quantity, and check VAT and payments."
   },
   "Lëshoni kuponin me F8. Pastaj printoni origjinalin dhe konfirmoni daljen në letër.": {
     "sq": "Përfundoni shitjen me F8. Kuponi printohet automatikisht. Nëse nuk del në letër, klikoni Nuk u printua.",
-    "sr": "Završite prodaju tasterom F8. Račun se automatski štampa. Ako ne izađe na papiru, kliknite Nije odštampano."
+    "en": "Complete the sale with F8. The receipt prints automatically. If no paper is printed, click Not printed."
   },
   "Për gabim përdorni Anulim; për mall të kthyer përdorni Kthim. Ndërrimi është kthim dhe shitje e re.": {
     "sq": "Për gabim përdorni Anulim; për mall të kthyer përdorni Kthim. Ndërrimi është kthim dhe shitje e re.",
-    "sr": "Za grešku koristite Storno, a za vraćenu robu Povraćaj. Zamena se evidentira kao povraćaj i nova prodaja."
+    "en": "Use Cancellation for a mistake and Return for returned goods. An exchange is a return followed by a new sale."
   },
   "Kontrolloni radhën ATK dhe bëni backup çdo ditë. Mos e fshini dosjen e të dhënave.": {
     "sq": "Kontrolloni radhën ATK dhe bëni kopje rezervë çdo ditë. Mos e fshini dosjen e të dhënave.",
-    "sr": "Proveravajte ATK red i pravite rezervnu kopiju svakog dana. Ne brišite fasciklu sa podacima."
+    "en": "Check the ATK queue and back up daily. Do not delete the data folder."
   },
   "Testi zyrtar: regjistrim, shitje A + anulim A, shitje B + kthim B, verifikim në portal dhe skanim fizik. Përdorni identitetin e aplikuesit.": {
     "sq": "Testi zyrtar: regjistrim, shitje A + anulim A, shitje B + kthim B, verifikim në portal dhe skanim fizik. Përdorni identitetin e aplikuesit.",
-    "sr": "Zvanični test: registracija, prodaja A i storno A, prodaja B i povraćaj B, provera na portalu i skeniranje papira. Koristite identitet podnosioca zahteva."
+    "en": "Official test: enrollment, sale A + cancellation A, sale B + return B, portal verification and a physical scan. Use the applicant's identity."
   },
-  "F2: kërkimi / pretraga · F8: lësho / izdaj · Escape: mbyll / zatvori": {
+  "F2: kërkimi · F8: përfundo shitjen · F9: riprinto të fundit · Escape: mbyll": {
     "sq": "F2: kërkimi · F8: përfundo shitjen · F9: riprinto të fundit · Escape: mbyll",
-    "sr": "F2: pretraga · F8: završi prodaju · F9: ponovi poslednji račun · Escape: zatvori"
+    "en": "F2: search · F8: complete sale · F9: reprint last · Escape: close"
   },
   "Backup-et janë të enkriptuara me fjalëkalim. Ruajeni veçmas. Rikthimi bllokon lëshimin deri në rakordimin e numrave dhe kuponëve kundrejt provave të pavarura. Dokumentacioni i plotë është në dosjen docs të paketës.": {
     "sq": "Kopjet rezervë janë të enkriptuara me fjalëkalim. Ruajeni veçmas. Rikthimi bllokon lëshimin deri në rakordimin e numrave dhe kuponëve kundrejt provave të pavarura. Dokumentacioni i plotë është në dosjen docs të paketës.",
-    "sr": "Rezervne kopije su šifrovane lozinkom. Čuvajte je odvojeno. Oporavak blokira izdavanje dok se brojevi i računi ne usaglase sa nezavisnim dokazima. Dokumentacija je u fascikli docs u paketu."
+    "en": "Backups are password encrypted. Keep the password separately. Restoring blocks issuance until receipt numbers and receipts are reconciled against independent evidence. Full documentation is in the package's docs folder."
   },
   "outageHelp": {
     "sq": "48 orë nga ndërprerja e internetit për dërgimin. Kur kjo është e pamundur, njoftoni ATK me prova; nëse nuk rikthehet lidhja deri më 10 të muajit vijues, paraqitni kuponët e padërguar. Dështimi i pajisjes: riparim/zëvendësim brenda 48 orëve, regjistrimi i bllokut brenda 5 ditëve pas atij afati. UA 01/2026, nenet 44–45.",
-    "sr": "Rok za slanje je 48 sati od prekida interneta. Ako slanje nije moguće, obavestite ATK uz dokaze; ako veza nije vraćena do 10. sledećeg meseca, dostavite neposlate račune. Kvar uređaja: popravka/zamena za 48 sati, unos bloka u narednih 5 dana. UA 01/2026, članovi 44–45."
+    "en": "Submit within 48 hours of the internet outage. If this is impossible, notify ATK with evidence; if the connection is not restored by the 10th of the following month, submit the unsent receipts. Device failure: repair/replacement within 48 hours, with paper receipt book entries recorded within 5 days after that deadline. AI 01/2026, Articles 44–45."
   },
   "Audit": {
     "sq": "Gjurmët e veprimeve",
-    "sr": "Evidencija radnji"
+    "en": "Audit trail"
   },
-  "Emri / Naziv / Barcode": {
+  "Emri / Barkodi": {
     "sq": "Emri / Barkodi",
-    "sr": "Naziv / Barkod"
+    "en": "Name / Barcode"
   },
   "Product search": {
     "sq": "Kërkimi i artikujve",
-    "sr": "Pretraga artikala"
+    "en": "Product search"
   },
   "Kërko me emër ose skano barkodin…": {
     "sq": "Kërko me emër ose skano barkodin…",
-    "sr": "Pretraži naziv ili skeniraj barkod…"
+    "en": "Search by name or scan a barcode…"
   },
   "Remove": {
     "sq": "Hiq",
-    "sr": "Ukloni"
+    "en": "Remove"
   },
   "Session expired": {
     "sq": "Sesioni ka skaduar. Hyni sërish.",
-    "sr": "Sesija je istekla. Prijavite se ponovo."
+    "en": "Your session has expired. Sign in again."
   },
   "Invalid pending request": {
     "sq": "Kërkesa e ruajtur është e pavlefshme.",
-    "sr": "Sačuvani zahtev nije ispravan."
+    "en": "The saved request is invalid."
   },
   "Cash": {
     "sq": "Kesh",
-    "sr": "Gotovina"
+    "en": "Cash"
   },
   "CreditCard": {
     "sq": "Kartelë krediti",
-    "sr": "Kreditna kartica"
+    "en": "Credit card"
   },
   "DebitCard": {
     "sq": "Kartelë debiti",
-    "sr": "Debitna kartica"
+    "en": "Debit card"
   },
   "BankTransfer": {
     "sq": "Transfer bankar",
-    "sr": "Bankovni prenos"
+    "en": "Bank transfer"
   },
   "Voucher": {
     "sq": "Vauçer",
-    "sr": "Vaučer"
+    "en": "Voucher"
   },
   "Cheque": {
     "sq": "Çek",
-    "sr": "Ček"
+    "en": "Cheque"
   },
   "CryptoCurrency": {
     "sq": "Kriptomonedhë",
-    "sr": "Kriptovaluta"
+    "en": "Cryptocurrency"
   },
   "Other": {
     "sq": "Tjetër",
-    "sr": "Drugo"
+    "en": "Other"
   },
   "Deferred": {
     "sq": "Pagesë me afat",
-    "sr": "Odloženo plaćanje"
+    "en": "Deferred payment"
   },
   "Advance": {
     "sq": "Paradhënie",
-    "sr": "Avans"
+    "en": "Advance"
   },
   "Accepted": {
     "sq": "Pranuar",
-    "sr": "Prihvaćeno"
+    "en": "Accepted"
   },
   "Simulated": {
     "sq": "Simuluar",
-    "sr": "Simulirano"
+    "en": "Simulated"
   },
   "Pending": {
     "sq": "Në pritje",
-    "sr": "Na čekanju"
+    "en": "Pending"
   },
   "Sending": {
     "sq": "Duke u dërguar",
-    "sr": "Slanje u toku"
+    "en": "Sending"
   },
   "Rejected": {
     "sq": "Refuzuar",
-    "sr": "Odbijeno"
+    "en": "Rejected"
   },
   "Ambiguous": {
     "sq": "Dërgim i pasigurt",
-    "sr": "Neizvesna isporuka"
+    "en": "Delivery uncertain"
   },
   "NotPrinted": {
     "sq": "Pa printuar",
-    "sr": "Nije štampano"
+    "en": "Not printed"
   },
   "Printing": {
     "sq": "Duke u printuar",
-    "sr": "Štampanje u toku"
+    "en": "Printing"
   },
   "SpooledUnconfirmed": {
     "sq": "Printuar",
-    "sr": "Odštampano"
+    "en": "Printed"
   },
   "Uncertain": {
     "sq": "Printim i pasigurt",
-    "sr": "Neizvesna štampa"
+    "en": "Printing uncertain"
   },
   "OperatorConfirmed": {
     "sq": "Letra u konfirmua",
-    "sr": "Papir potvrđen"
+    "en": "Paper output confirmed"
   },
   "ElectronicPrepared": {
     "sq": "Kuponi elektronik u përgatit",
-    "sr": "Elektronski račun pripremljen"
+    "en": "Electronic receipt prepared"
   },
   "TransactionNo": {
     "sq": "Numri i transaksionit",
-    "sr": "Broj transakcije"
+    "en": "Transaction number"
   },
   "HTML origjinal ↓": {
     "sq": "HTML origjinal ↓",
-    "sr": "HTML original ↓"
+    "en": "Original HTML ↓"
   },
   "HTML kopje ↓": {
     "sq": "HTML kopje ↓",
-    "sr": "HTML kopija ↓"
+    "en": "Copy HTML ↓"
   },
-  "Blerësi pranon / Kupac pristaje (vetëm pa kesh / bez gotovine)": {
+  "Blerësi pranon (vetëm pa kesh)": {
     "sq": "Blerësi pranon (vetëm pa kesh)",
-    "sr": "Kupac pristaje (samo bez gotovine)"
+    "en": "Buyer consents (non-cash only)"
   },
   "Windows printer name (ESC/POS 80 mm)": {
     "sq": "Emri i printerit Windows (ESC/POS 80 mm)",
-    "sr": "Naziv Windows štampača (ESC/POS 80 mm)"
+    "en": "Windows printer name (ESC/POS 80 mm)"
   },
   "Application ID (ATK)": {
     "sq": "ID e aplikacionit (ATK)",
-    "sr": "ID aplikacije (ATK)"
+    "en": "Application ID (ATK)"
   },
   "POS ID": {
     "sq": "ID e POS-it",
-    "sr": "POS ID"
+    "en": "POS ID"
   },
   "INTEGRITY FAILED": {
     "sq": "VERIFIKIMI I INTEGRITETIT DËSHTOI",
-    "sr": "PROVERA INTEGRITETA NIJE USPELA"
+    "en": "INTEGRITY CHECK FAILED"
   },
   "VAT": {
     "sq": "TVSH",
-    "sr": "PDV"
+    "en": "VAT"
   },
   "Baza": {
     "sq": "Baza",
-    "sr": "Osnovica"
+    "en": "Taxable base"
   },
   "Artikull #": {
     "sq": "Artikull #",
-    "sr": "Artikal #"
+    "en": "Product #"
   },
   "Start": {
     "sq": "Fillimi",
-    "sr": "Početak"
+    "en": "Start"
   },
   "Last success": {
     "sq": "Suksesi i fundit",
-    "sr": "Poslednji uspeh"
+    "en": "Last success"
   },
   "Outage escalation": {
     "sq": "Në pamundësi, njoftoni ATK me prova; eskalim deri më 10 të muajit pasues.",
-    "sr": "Ako slanje nije moguće, obavestite ATK uz dokaze; eskalacija do 10. sledećeg meseca."
+    "en": "If transmission is impossible, notify ATK with evidence; escalate by the 10th of the following month."
   },
   "HTTP error": {
     "sq": "Kërkesa dështoi. Kodi HTTP:",
-    "sr": "Zahtev nije uspeo. HTTP kod:"
+    "en": "Request failed. HTTP code:"
   },
   "Network error": {
     "sq": "Lidhja dështoi. Kontrolloni kuponët përpara riprovimit.",
-    "sr": "Veza nije uspela. Proverite račune pre ponavljanja."
+    "en": "Connection failed. Check receipts before retrying."
   },
   "Clock offset": {
     "sq": "Dallimi i orës në sekonda",
-    "sr": "Razlika vremena u sekundama"
+    "en": "Clock offset in seconds"
   },
   "Certificate ready": {
     "sq": "Certifikata TEST është gati.",
-    "sr": "TEST sertifikat je spreman."
+    "en": "TEST certificate ready."
   },
   "Clock checked": {
     "sq": "Ora është kontrolluar.",
-    "sr": "Vreme je provereno."
+    "en": "Clock checked."
   },
   "Technical response": {
     "sq": "Përgjigjja teknike e ATK",
-    "sr": "Tehnički odgovor ATK"
+    "en": "ATK technical response"
   },
   "Technical details": {
     "sq": "Të dhënat teknike",
-    "sr": "Tehnički podaci"
+    "en": "Technical details"
   },
   "operationError": {
     "sq": "Veprimi dështoi. Kontaktoni mirëmbajtësin.",
-    "sr": "Radnja nije uspela. Obratite se održavanju."
+    "en": "Operation failed. Contact your maintainer."
   },
   "loginEyebrow": {
     "sq": "PIKA JUAJ E SHITJES",
-    "sr": "VAŠE PRODAJNO MESTO"
+    "en": "YOUR POINT OF SALE"
   },
   "loginTitle1": {
     "sq": "Çdo shitje.",
-    "sr": "Svaka prodaja."
+    "en": "Every sale."
   },
   "loginTitle2": {
     "sq": "Një gjurmë e qartë.",
-    "sr": "Jasan trag."
+    "en": "A clear record."
   },
   "loginIntro": {
     "sq": "Shitje, kuponë dhe raporte në një vend.",
-    "sr": "Prodaja, računi i izveštaji na jednom mestu."
+    "en": "Sales, receipts and reports in one place."
   },
   "loginWelcome": {
     "sq": "Mirë se vini",
-    "sr": "Dobro došli"
+    "en": "Welcome"
   },
   "loginPersonal": {
     "sq": "Hyni me llogarinë tuaj personale.",
-    "sr": "Prijavite se svojim nalogom."
+    "en": "Sign in with your personal account."
   },
   "loginButton": {
     "sq": "Hyr →",
-    "sr": "Prijavi se →"
+    "en": "Sign in →"
   },
   "loginFirst": {
     "sq": "Hyrja e parë",
-    "sr": "Prva prijava"
+    "en": "First sign-in"
   },
   "loginAccount": {
     "sq": "Llogaria fillestare:",
-    "sr": "Početni nalog:"
+    "en": "Initial account:"
   },
   "loginPassword": {
     "sq": "Fjalëkalimi fillestar është në skedarin e mbrojtur initial-login.txt të dosjes së të dhënave të instalimit. Kërkojani instaluesit dhe ndryshojeni pas hyrjes.",
-    "sr": "Početna lozinka je u zaštićenoj datoteci initial-login.txt u fascikli sa podacima instalacije. Zatražite je od instalatera i promenite nakon prijave."
+    "en": "Your initial password is in the protected initial-login.txt file in the installation's data folder. Ask your installer for it and change it after signing in."
   },
   "loginMissing": {
     "sq": "Shënoni përdoruesin dhe fjalëkalimin.",
-    "sr": "Unesite korisničko ime i lozinku."
+    "en": "Enter your username and password."
   },
   "loginInvalid": {
     "sq": "Të dhënat janë të pasakta ose llogaria është bllokuar përkohësisht.",
-    "sr": "Podaci nisu tačni ili je nalog privremeno zaključan."
+    "en": "The credentials are incorrect or the account is temporarily locked."
   },
   "candidate": {
     "sq": "Kandidat për certifikim",
-    "sr": "Kandidat za sertifikaciju"
+    "en": "Certification candidate"
   },
   "Error": {
     "sq": "Gabim",
-    "sr": "Greška"
+    "en": "Error"
   },
   "Request ID": {
     "sq": "ID e kërkesës",
-    "sr": "ID zahteva"
+    "en": "Request ID"
   },
   "Operation failed; check receipt history before retrying.": {
     "sq": "Veprimi dështoi; kontrolloni historikun e kuponëve para riprovimit.",
-    "sr": "Radnja nije uspela; proverite istoriju računa pre ponavljanja."
+    "en": "Operation failed; check receipt history before retrying."
   },
   "Session verification failed. Reload the page.": {
     "sq": "Verifikimi i sesionit dështoi. Ringarkoni faqen.",
-    "sr": "Provera sesije nije uspela. Ponovo učitajte stranicu."
+    "en": "Session verification failed. Reload the page."
   },
   "KRYPTO": {
     "sq": "Kriptomonedhë",
-    "sr": "Kriptovaluta"
+    "en": "Cryptocurrency"
   },
-  " — JO FISKAL / NIJE FISKALNO": {
+  " — JO FISKAL": {
     "sq": " — JO FISKAL",
-    "sr": "NIJE FISKALNO"
+    "en": " — NONFISCAL"
   },
-  "Fillimi / Početak: ": {
-    "sq": "Fillimi",
-    "sr": "Početak: "
-  },
-  " · Suksesi i fundit / Poslednji uspeh: ": {
+  " · Suksesi i fundit": {
     "sq": " · Suksesi i fundit",
-    "sr": "Poslednji uspeh: "
+    "en": " · Last success"
   },
-  " · Në pamundësi, njoftoni ATK me prova; eskalim deri më 10 të muajit pasues. / Ako nije moguće, obavestite ATK uz dokaze; eskalacija do 10. sledećeg meseca.": {
+  " · Në pamundësi, njoftoni ATK me prova; eskalim deri më 10 të muajit pasues.": {
     "sq": " · Në pamundësi, njoftoni ATK me prova; eskalim deri më 10 të muajit pasues.",
-    "sr": "Ako nije moguće, obavestite ATK uz dokaze; eskalacija do 10. sledećeg meseca."
+    "en": " · If transmission is impossible, notify ATK with evidence; escalate by the 10th of the following month."
   },
-  " · Mbetur / Preostalo ": {
+  " · Mbetur": {
     "sq": " · Mbetur",
-    "sr": "Preostalo "
+    "en": " · Remaining"
   },
-  "Joaktiv / Neaktivan": {
+  "Joaktiv": {
     "sq": "Joaktiv",
-    "sr": "Neaktivan"
+    "en": "Inactive"
   },
-  "Printo origjinalin / Štampaj original": {
+  "Printo origjinalin": {
     "sq": "Printo origjinalin",
-    "sr": "Štampaj original"
+    "en": "Print original"
   },
-  "KOPJE / KOPIJA": {
+  "Printo kopje": {
     "sq": "Printo kopje",
-    "sr": "Štampaj kopiju"
+    "en": "Print copy"
   },
-  "Pamja / Pregled ↗": {
+  "Pamja": {
     "sq": "Pamja",
-    "sr": "Pregled ↗"
+    "en": "Preview"
   },
-  "Konfirmo letrën / Potvrdi papir": {
+  "Konfirmo letrën": {
     "sq": "Konfirmo letrën",
-    "sr": "Potvrdi papir"
+    "en": "Confirm paper output"
   },
-  "Kupon elektronik / Elektronski račun": {
+  "Kupon elektronik": {
     "sq": "Kupon elektronik",
-    "sr": "Elektronski račun"
+    "en": "Electronic receipt"
   },
-  "Dorëzojeni skedarin klientit përmes kanalit të pranuar; shkarkimi nuk dëshmon pranimin. / Dostavite datoteku prihvaćenim kanalom.": {
+  "Dorëzojeni skedarin klientit përmes kanalit të pranuar; shkarkimi nuk dëshmon pranimin.": {
     "sq": "Dorëzojeni skedarin klientit përmes kanalit të pranuar; shkarkimi nuk dëshmon pranimin.",
-    "sr": "Dostavite datoteku prihvaćenim kanalom."
+    "en": "Deliver the file to the customer through the agreed channel; downloading does not prove receipt."
   },
-  "Provat teknike / Tehnički dokazi ↓": {
+  "Provat teknike": {
     "sq": "Provat teknike",
-    "sr": "Tehnički dokazi ↓"
+    "en": "Technical evidence"
   },
-  "Rakordimi ATK / ATK usaglašavanje": {
+  "Rakordimi ATK": {
     "sq": "Rakordimi ATK",
-    "sr": "ATK usaglašavanje"
+    "en": "ATK reconciliation"
   },
-  "Prova zyrtare për riprovim / Zvanični dokaz za ponavljanje": {
+  "Prova zyrtare për riprovim": {
     "sq": "Prova zyrtare për riprovim",
-    "sr": "Zvanični dokaz za ponavljanje"
+    "en": "Official evidence for retry"
   },
-  "Ripërdor të njëjtin payload / Ponovi isti payload": {
+  "Ripërdor të njëjtin payload": {
     "sq": "Ripërdor të njëjtin payload",
-    "sr": "Ponovi isti payload"
+    "en": "Retry the same payload"
   },
-  "Asnjë status Accepted nuk vendoset manualisht. / Accepted se ne postavlja ručno.": {
+  "Asnjë status Accepted nuk vendoset manualisht.": {
     "sq": "Asnjë status Accepted nuk vendoset manualisht.",
-    "sr": "Accepted se ne postavlja ručno."
-  },
-  "Pagesa / Plaćanje": {
-    "sq": "Pagesa",
-    "sr": "Plaćanje"
+    "en": "Accepted status cannot be set manually."
   },
   "Remaining": {
     "sq": "Mbetur",
-    "sr": "Preostalo"
+    "en": "Remaining"
   },
   "OFFLINE": {
     "sq": "OFFLINE",
-    "sr": "OFFLINE"
+    "en": "OFFLINE"
   },
   "NotAttempted": {
     "sq": "Pa përpjekje printimi",
-    "sr": "Štampanje nije pokušano"
+    "en": "No print attempt"
   },
   "None": {
     "sq": "Asnjë",
-    "sr": "Nema"
+    "en": "None"
   },
   "Unknown VAT code.": {
     "sq": "Kodi i TVSH-së nuk njihet.",
-    "sr": "Nepoznata PDV oznaka."
+    "en": "Unknown VAT code."
   },
   "Sasia duhet të jetë pozitive, deri 3 shifra dhjetore.": {
     "sq": "Sasia duhet të jetë pozitive, deri 3 shifra dhjetore.",
-    "sr": "Količina mora biti pozitivna, sa najviše 3 decimale."
+    "en": "Quantity must be positive, with up to 3 decimal places."
   },
   "Quantity exceeds protocol precision.": {
     "sq": "Sasia tejkalon saktësinë e protokollit.",
-    "sr": "Količina prelazi preciznost protokola."
+    "en": "Quantity exceeds protocol precision."
   },
   "Adjustment must be between -100% (surcharge) and 100% (discount).": {
     "sq": "Ndryshimi duhet të jetë nga -100% (shtesë) deri 100% (zbritje).",
-    "sr": "Izmena mora biti od -100% (dodatak) do 100% (popust)."
+    "en": "Adjustment must be between -100% (surcharge) and 100% (discount)."
   },
   "NUI, njësia, POS dhe aplikacioni duhet të jenë numra pozitivë.": {
     "sq": "NUI, njësia, POS dhe aplikacioni duhet të jenë numra pozitivë.",
-    "sr": "NUI, jedinica, POS i aplikacija moraju biti pozitivni brojevi."
+    "en": "NUI, branch, POS and application must be positive numbers."
   },
   "Invalid signature format.": {
     "sq": "Formati i nënshkrimit është i pavlefshëm.",
-    "sr": "Neispravan format potpisa."
+    "en": "Invalid signature format."
   },
   "Text is too long.": {
     "sq": "Teksti është tepër i gjatë.",
-    "sr": "Tekst je predugačak."
+    "en": "Text is too long."
   },
   "Simulation data cannot be sent to ATK.": {
     "sq": "Të dhënat e simulimit nuk dërgohen në ATK.",
-    "sr": "Podaci simulacije ne mogu se slati ATK-u."
+    "en": "Simulation data cannot be sent to ATK."
   },
   "Open the TEST installation for official enrollment.": {
     "sq": "Hapni instalimin TEST për regjistrimin zyrtar.",
-    "sr": "Otvorite TEST instalaciju za zvaničnu registraciju."
+    "en": "Open the TEST installation for official enrollment."
   },
   "Fiscalization code is required.": {
     "sq": "Kërkohet kodi i fiskalizimit.",
-    "sr": "Potreban je fiskalizacioni kod."
+    "en": "Fiscalization code is required."
   },
   "ATK verification rejected the identity.": {
     "sq": "ATK refuzoi identitetin gjatë verifikimit.",
-    "sr": "ATK je odbila identitet pri proveri."
+    "en": "ATK verification rejected the identity."
   },
   "Legal name must exactly match the business name returned by ATK. Check the official enrollment identity.": {
     "sq": "Emri ligjor duhet të përputhet saktësisht me emrin nga ATK. Kontrolloni identitetin e regjistrimit.",
-    "sr": "Pravni naziv mora se potpuno poklapati sa nazivom koji vraća ATK. Proverite identitet registracije."
+    "en": "Legal name must exactly match the business name returned by ATK. Check the official enrollment identity."
   },
   "Unrecognized verification code response.": {
     "sq": "Përgjigjja e kodit të verifikimit nuk njihet.",
-    "sr": "Nepoznat odgovor sa kodom za proveru."
+    "en": "Unrecognized verification code response."
   },
   "ATK did not return a certificate.": {
     "sq": "ATK nuk ktheu certifikatë.",
-    "sr": "ATK nije vratila sertifikat."
+    "en": "ATK did not return a certificate."
   },
   "Use TEST mode to import an ATK identity.": {
     "sq": "Përdorni mënyrën TEST për importin e identitetit ATK.",
-    "sr": "Koristite TEST režim za uvoz ATK identiteta."
+    "en": "Use TEST mode to import an ATK identity."
   },
   "Certificate chain does not match the supplied ATK TEST CA. Obtain the CA through an official channel.": {
     "sq": "Zinxhiri i certifikatës nuk përputhet me CA e ATK TEST. Merreni CA-në nga kanali zyrtar.",
-    "sr": "Lanac sertifikata ne odgovara dostavljenoj ATK TEST CA. Nabavite CA preko zvaničnog kanala."
+    "en": "Certificate chain does not match the supplied ATK TEST CA. Obtain the CA through an official channel."
   },
   "Only a manager can enter a fiscalized paper-book receipt.": {
     "sq": "Vetëm menaxheri mund të regjistrojë kupon nga blloku i fiskalizuar.",
-    "sr": "Samo menadžer može uneti račun iz fiskalizovanog bloka."
+    "en": "Only a manager can enter a fiscalized paper-book receipt."
   },
   "Paper-book TEST mapping requires ATK clarification; local rehearsal is available in Simulation.": {
     "sq": "Regjistrimi nga blloku në TEST kërkon sqarim nga ATK; ushtrimi lejohet në simulim.",
-    "sr": "Unos iz bloka u TEST zahteva pojašnjenje ATK; vežba je dostupna u simulaciji."
+    "en": "Paper-book TEST mapping requires ATK clarification; local rehearsal is available in Simulation."
   },
   "Invalid paper-book serial/original timestamp.": {
     "sq": "Seria ose koha origjinale e bllokut është e pavlefshme.",
-    "sr": "Neispravan serijski broj ili originalno vreme iz bloka."
+    "en": "Invalid paper-book serial/original timestamp."
   },
   "Paper receipt was already recorded.": {
     "sq": "Kuponi nga blloku është regjistruar më parë.",
-    "sr": "Račun iz bloka je već evidentiran."
+    "en": "Paper receipt was already recorded."
   },
   "Advance/deferred wire and VAT treatment are awaiting ATK confirmation. Simulation rehearsal only.": {
     "sq": "Trajtimi fiskal i paradhënieve/pagesave me afat pret konfirmimin e ATK. Vetëm ushtrim në simulim.",
-    "sr": "Fiskalni tretman avansa i odloženih plaćanja čeka potvrdu ATK. Samo vežba u simulaciji."
+    "en": "Advance/deferred wire and VAT treatment are awaiting ATK confirmation. Simulation rehearsal only."
   },
   "Order not found.": {
     "sq": "Porosia nuk u gjet.",
-    "sr": "Narudžbina nije pronađena."
+    "en": "Order not found."
   },
   "Invalid order payment/settlement amount.": {
     "sq": "Shuma e pagesës së porosisë është e pavlefshme.",
-    "sr": "Neispravan iznos plaćanja narudžbine."
+    "en": "Invalid order payment/settlement amount."
   },
   "No adjustments allowed on an agreed order amount.": {
     "sq": "Nuk lejohen ndryshime mbi shumën e kontraktuar të porosisë.",
-    "sr": "Izmene ugovorenog iznosa narudžbine nisu dozvoljene."
+    "en": "No adjustments allowed on an agreed order amount."
   },
   "Deferred supply must record the full receivable once.": {
     "sq": "Furnizimi me afat duhet të regjistrojë të gjithë detyrimin një herë.",
-    "sr": "Odložena isporuka mora jednom evidentirati celo potraživanje."
+    "en": "Deferred supply must record the full receivable once."
   },
   "Choose cancellation/return and enter a reason.": {
     "sq": "Zgjidhni anulim ose kthim dhe shënoni arsyen.",
-    "sr": "Izaberite storno ili povraćaj i unesite razlog."
+    "en": "Choose cancellation/return and enter a reason."
   },
   "Original receipt not found.": {
     "sq": "Kuponi origjinal nuk u gjet.",
-    "sr": "Originalni račun nije pronađen."
+    "en": "Original receipt not found."
   },
   "Only ordinary sales can be corrected here. Order correction requires a reviewed fiscal treatment.": {
     "sq": "Këtu korrigjohen vetëm shitjet e zakonshme. Korrigjimi i porosive kërkon trajtim fiskal të rishikuar.",
-    "sr": "Ovde se ispravljaju samo obične prodaje. Ispravka narudžbina zahteva proveren fiskalni tretman."
+    "en": "Only ordinary sales can be corrected here. Order correction requires a reviewed fiscal treatment."
   },
   "This sale has already been reversed or partially returned.": {
     "sq": "Kjo shitje është anuluar ose kthyer pjesërisht.",
-    "sr": "Ova prodaja je već stornirana ili delimično vraćena."
+    "en": "This sale has already been reversed or partially returned."
   },
   "Unknown original line.": {
     "sq": "Rreshti i kuponit origjinal nuk njihet.",
-    "sr": "Nepoznata stavka originalnog računa."
+    "en": "Unknown original line."
   },
   "Return quantity exceeds remaining sold quantity.": {
     "sq": "Sasia e kthimit tejkalon sasinë e mbetur të shitur.",
-    "sr": "Količina povraćaja prelazi preostalu prodatu količinu."
+    "en": "Return quantity exceeds remaining sold quantity."
   },
   "Select at least one remaining item to return.": {
     "sq": "Zgjidhni të paktën një artikull të mbetur për kthim.",
-    "sr": "Izaberite najmanje jednu preostalu stavku za povraćaj."
+    "en": "Select at least one remaining item to return."
   },
   "Register is deactivated.": {
     "sq": "Regjistri është çaktivizuar.",
-    "sr": "Kasa je deaktivirana."
+    "en": "Register is deactivated."
   },
   "Operator missing.": {
     "sq": "Operatori nuk u gjet.",
-    "sr": "Operater nije pronađen."
+    "en": "Operator missing."
   },
   "Operator is not authorized to issue receipts.": {
     "sq": "Operatori nuk ka të drejtë të lëshojë kuponë.",
-    "sr": "Operater nema pravo da izdaje račune."
+    "en": "Operator is not authorized to issue receipts."
   },
   "Complete installation settings first.": {
     "sq": "Plotësoni fillimisht konfigurimin e instalimit.",
-    "sr": "Prvo dovršite podešavanje instalacije."
+    "en": "Complete installation settings first."
   },
   "Clock moved backwards. Correct the clock before issuing.": {
     "sq": "Ora u kthye prapa. Korrigjojeni para lëshimit.",
-    "sr": "Vreme je pomereno unazad. Ispravite sat pre izdavanja."
+    "en": "Clock moved backwards. Correct the clock before issuing."
   },
   "Verify time against the ATK server from Settings before TEST issuance.": {
     "sq": "Verifikoni orën me ATK te Konfigurimi para lëshimit në TEST.",
-    "sr": "Proverite vreme sa ATK serverom u Podešavanjima pre TEST izdavanja."
+    "en": "Verify time against the ATK server from Settings before TEST issuance."
   },
   "A stable command UUID is required.": {
     "sq": "Kërkohet një UUID i qëndrueshëm i kërkesës.",
-    "sr": "Potreban je stabilan UUID zahteva."
+    "en": "A stable command UUID is required."
   },
   "Command ID was already used with different contents.": {
     "sq": "ID e kërkesës është përdorur me përmbajtje tjetër.",
-    "sr": "ID zahteva je već korišćen sa drugim sadržajem."
+    "en": "Command ID was already used with different contents."
   },
   "Certificate identity/environment mismatch.": {
     "sq": "Identiteti ose mjedisi i certifikatës nuk përputhet.",
-    "sr": "Identitet ili okruženje sertifikata se ne poklapa."
+    "en": "Certificate identity/environment mismatch."
   },
   "Certificate is expired or not yet valid.": {
     "sq": "Certifikata ka skaduar ose ende nuk është e vlefshme.",
-    "sr": "Sertifikat je istekao ili još ne važi."
+    "en": "Certificate is expired or not yet valid."
   },
   "Certificate must use ECDSA.": {
     "sq": "Certifikata duhet të përdorë ECDSA.",
-    "sr": "Sertifikat mora koristiti ECDSA."
+    "en": "Certificate must use ECDSA."
   },
   "Certificate/key pair is invalid or not P-256.": {
     "sq": "Çifti certifikatë/çelës është i pavlefshëm ose nuk është P-256.",
-    "sr": "Par sertifikat/ključ nije ispravan ili nije P-256."
+    "en": "Certificate/key pair is invalid or not P-256."
   },
   "Certificate subject does not match NUI, branch, POS and business name.": {
     "sq": "Subjekti i certifikatës nuk përputhet me NUI, njësinë, POS dhe emrin e biznesit.",
-    "sr": "Subjekt sertifikata ne odgovara NUI-u, jedinici, POS-u i nazivu preduzeća."
+    "en": "Certificate subject does not match NUI, branch, POS and business name."
   },
   "Issued installation identity cannot be changed. Use the documented device-replacement process.": {
     "sq": "Identiteti i instalimit me kuponë të lëshuar nuk ndryshohet. Ndiqni procedurën e zëvendësimit të pajisjes.",
-    "sr": "Identitet instalacije sa izdatim računima ne može se menjati. Pratite postupak zamene uređaja."
+    "en": "Issued installation identity cannot be changed. Use the documented device-replacement process."
   },
   "Invalid product name/barcode/price/unit/category.": {
     "sq": "Emri, barkodi, çmimi, njësia ose kategoria e artikullit është e pavlefshme.",
-    "sr": "Neispravan naziv, barkod, cena, jedinica ili kategorija artikla."
+    "en": "Invalid product name/barcode/price/unit/category."
   },
   "Barcode already exists.": {
     "sq": "Barkodi ekziston tashmë.",
-    "sr": "Barkod već postoji."
+    "en": "Barcode already exists."
   },
   "Product not found.": {
     "sq": "Artikulli nuk u gjet.",
-    "sr": "Artikal nije pronađen."
+    "en": "Product not found."
   },
   "Fixtures are allowed only in Simulation.": {
     "sq": "Demonstrimi lejohet vetëm në simulim.",
-    "sr": "Demonstracija je dozvoljena samo u simulaciji."
+    "en": "Fixtures are allowed only in Simulation."
   },
   "Fixtures require an empty simulation catalog.": {
     "sq": "Demonstrimi kërkon katalog bosh në simulim.",
-    "sr": "Demonstracija zahteva prazan katalog simulacije."
+    "en": "Fixtures require an empty simulation catalog."
   },
   "Use a unique username, name, role and password of 12–200 characters.": {
     "sq": "Përdorni përdorues unik, emër, rol dhe fjalëkalim me 12–200 karaktere.",
-    "sr": "Unesite jedinstveno korisničko ime, ime, ulogu i lozinku od 12–200 znakova."
+    "en": "Use a unique username, name, role and password of 12–200 characters."
   },
   "Username already exists.": {
     "sq": "Përdoruesi ekziston tashmë.",
-    "sr": "Korisničko ime već postoji."
+    "en": "Username already exists."
   },
   "Record the official support/verification evidence and reason.": {
     "sq": "Shënoni provën zyrtare të mbështetjes/verifikimit dhe arsyen.",
-    "sr": "Unesite zvanični dokaz podrške/provere i razlog."
+    "en": "Record the official support/verification evidence and reason."
   },
   "Receipt missing.": {
     "sq": "Kuponi nuk u gjet.",
-    "sr": "Račun nije pronađen."
+    "en": "Receipt missing."
   },
   "Receipt cannot be retried in its present state.": {
     "sq": "Kuponi nuk mund të riprovohet në këtë gjendje.",
-    "sr": "Račun se ne može ponoviti u trenutnom stanju."
+    "en": "Receipt cannot be retried in its present state."
   },
   "Only a documented same-payload retry is supported. This screen cannot fabricate ATK acceptance.": {
     "sq": "Lejohet vetëm riprovim i dokumentuar me të njëjtat të dhëna. Ky ekran nuk krijon pranim nga ATK.",
-    "sr": "Dozvoljeno je samo dokumentovano ponavljanje istih podataka. Ovaj ekran ne može kreirati prihvatanje ATK."
+    "en": "Only a documented same-payload retry is supported. This screen cannot fabricate ATK acceptance."
   },
   "Advance and deferred treatment require ATK confirmation before enabling in TEST.": {
     "sq": "Paradhëniet dhe pagesat me afat kërkojnë konfirmimin e ATK para aktivizimit në TEST.",
-    "sr": "Avansi i odložena plaćanja zahtevaju potvrdu ATK pre aktiviranja u TEST-u."
+    "en": "Advance and deferred treatment require ATK confirmation before enabling in TEST."
   },
   "Invalid order.": {
     "sq": "Porosia është e pavlefshme.",
-    "sr": "Neispravna narudžbina."
+    "en": "Invalid order."
   },
   "Configure the merchant first.": {
     "sq": "Konfiguroni fillimisht biznesin.",
-    "sr": "Prvo podesite preduzeće."
+    "en": "Configure the merchant first."
   },
   "Command UUID required.": {
     "sq": "Kërkohet UUID e kërkesës.",
-    "sr": "Potreban je UUID zahteva."
+    "en": "Command UUID required."
   },
   "Command mismatch.": {
     "sq": "Kërkesa nuk përputhet.",
-    "sr": "Zahtev se ne poklapa."
+    "en": "Command mismatch."
   },
   "Order missing.": {
     "sq": "Porosia nuk u gjet.",
-    "sr": "Narudžbina nije pronađena."
+    "en": "Order missing."
   },
   "Issue the deferred supply receipt first.": {
     "sq": "Lëshoni fillimisht kuponin e furnizimit me afat.",
-    "sr": "Prvo izdajte račun za odloženu isporuku."
+    "en": "Issue the deferred supply receipt first."
   },
   "Collection exceeds receivable.": {
     "sq": "Arkëtimi tejkalon shumën e detyrimit.",
-    "sr": "Naplata prelazi potraživanje."
+    "en": "Collection exceeds receivable."
   },
   "Backup passphrase must have 16–200 characters.": {
     "sq": "Fjalëkalimi i kopjes rezervë duhet të ketë 16–200 karaktere.",
-    "sr": "Lozinka rezervne kopije mora imati 16–200 znakova."
+    "en": "Backup passphrase must have 16–200 characters."
   },
   "Invalid backup format.": {
     "sq": "Formati i kopjes rezervë është i pavlefshëm.",
-    "sr": "Neispravan format rezervne kopije."
+    "en": "Invalid backup format."
   },
   "Restore destination must be a new empty data root. Existing installation is preserved.": {
     "sq": "Rikthimi kërkon dosje të re bosh. Instalimi ekzistues ruhet.",
-    "sr": "Oporavak zahteva novu praznu fasciklu. Postojeća instalacija se čuva."
+    "en": "Restore destination must be a new empty data root. Existing installation is preserved."
   },
   "Missing backup manifest.": {
     "sq": "Mungon përshkruesi i kopjes rezervë.",
-    "sr": "Nedostaje manifest rezervne kopije."
+    "en": "Missing backup manifest."
   },
   "Backup environment mismatch.": {
     "sq": "Mjedisi i kopjes rezervë nuk përputhet.",
-    "sr": "Okruženje rezervne kopije se ne poklapa."
+    "en": "Backup environment mismatch."
   },
   "Missing database.": {
     "sq": "Mungon databaza.",
-    "sr": "Nedostaje baza podataka."
+    "en": "Missing database."
   },
   "Invalid secret entry.": {
     "sq": "Regjistri i çelësit të mbrojtur është i pavlefshëm.",
-    "sr": "Neispravan zapis zaštićenog ključa."
+    "en": "Invalid secret entry."
   },
   "Select an installed ESC/POS 80 mm printer in Settings.": {
     "sq": "Zgjidhni printerin e instaluar ESC/POS 80 mm te Konfigurimi.",
-    "sr": "Izaberite instalirani ESC/POS štampač od 80 mm u Podešavanjima."
+    "en": "Select an installed ESC/POS 80 mm printer in Settings."
   },
   "QR exceeds tested print-head width.": {
     "sq": "QR tejkalon gjerësinë e testuar të printerit.",
-    "sr": "QR prelazi testiranu širinu glave štampača."
+    "en": "QR exceeds tested print-head width."
   },
   "Printing is unavailable until the rejected/in-flight submission is resolved.": {
     "sq": "Printimi bllokohet deri në zgjidhjen e dërgimit të refuzuar ose në proces.",
-    "sr": "Štampanje je blokirano do razrešenja odbijenog slanja ili slanja u toku."
+    "en": "Printing is unavailable until the rejected/in-flight submission is resolved."
   },
   "An original was already attempted. Print a marked copy.": {
     "sq": "Origjinali është tentuar më parë. Printoni kopje të shënuar.",
-    "sr": "Original je već pokušan. Odštampajte označenu kopiju."
+    "en": "An original was already attempted. Print a marked copy."
   },
   "Create the original before a copy.": {
     "sq": "Krijoni origjinalin para kopjes.",
-    "sr": "Kreirajte original pre kopije."
+    "en": "Create the original before a copy."
   },
   "Electronic delivery requires a non-cash payment and recorded buyer consent.": {
     "sq": "Dorëzimi elektronik kërkon pagesë pa kesh dhe pëlqimin e regjistruar të blerësit.",
-    "sr": "Elektronska isporuka zahteva bezgotovinsko plaćanje i zabeleženu saglasnost kupca."
+    "en": "Electronic delivery requires a non-cash payment and recorded buyer consent."
   },
   "Invalid date filter.": {
     "sq": "Filtri i datës është i pavlefshëm.",
-    "sr": "Neispravan filter datuma."
+    "en": "Invalid date filter."
   },
   "Save merchant settings first.": {
     "sq": "Ruani fillimisht konfigurimin e biznesit.",
-    "sr": "Prvo sačuvajte podešavanja preduzeća."
+    "en": "Save merchant settings first."
   },
   "Receipt not found.": {
     "sq": "Kuponi nuk u gjet.",
-    "sr": "Račun nije pronađen."
+    "en": "Receipt not found."
   },
   "No paper-print attempt to confirm.": {
     "sq": "Nuk ka përpjekje printimi për konfirmim.",
-    "sr": "Nema pokušaja štampanja za potvrdu."
+    "en": "No paper-print attempt to confirm."
   },
   "Record the ATK/authority request reference before exporting unsent data.": {
     "sq": "Shënoni referencën e kërkesës zyrtare para eksportimit të kuponëve të padërguar.",
-    "sr": "Unesite referencu zvaničnog zahteva pre izvoza neposlatih računa."
+    "en": "Record the ATK/authority request reference before exporting unsent data."
   },
   "Select CSV or PDF.": {
     "sq": "Zgjidhni CSV ose PDF.",
-    "sr": "Izaberite CSV ili PDF."
+    "en": "Select CSV or PDF."
   },
   "At least one active manager must remain.": {
     "sq": "Duhet të mbetet të paktën një menaxher aktiv.",
-    "sr": "Mora ostati najmanje jedan aktivan menadžer."
+    "en": "At least one active manager must remain."
   },
   "Current password incorrect or new password must have 12–200 characters.": {
     "sq": "Fjalëkalimi aktual është i pasaktë ose i riu duhet të ketë 12–200 karaktere.",
-    "sr": "Trenutna lozinka nije tačna ili nova mora imati 12–200 znakova."
+    "en": "Current password incorrect or new password must have 12–200 characters."
   },
   "Save identity settings first.": {
     "sq": "Ruani fillimisht të dhënat e identitetit.",
-    "sr": "Prvo sačuvajte podatke o identitetu."
+    "en": "Save identity settings first."
   },
   "Save identity first.": {
     "sq": "Ruani fillimisht identitetin.",
-    "sr": "Prvo sačuvajte identitet."
+    "en": "Save identity first."
   },
   "ATK time reference unavailable. Verify Windows time service.": {
     "sq": "Ora referuese e ATK nuk është e disponueshme. Kontrolloni shërbimin e orës së Windows.",
-    "sr": "Referentno vreme ATK nije dostupno. Proverite Windows servis za vreme."
+    "en": "ATK time reference unavailable. Verify Windows time service."
   },
   "Clock exceeds the 120-second product tolerance. Synchronize Windows time.": {
     "sq": "Ora tejkalon tolerancën prej 120 sekondash. Sinkronizoni orën e Windows.",
-    "sr": "Sat prelazi toleranciju od 120 sekundi. Sinhronizujte Windows vreme."
+    "en": "Clock exceeds the 120-second product tolerance. Synchronize Windows time."
   },
   "Enter an incident/intervention note (up to 4000 characters).": {
     "sq": "Shënoni incidentin ose ndërhyrjen (deri 4000 karaktere).",
-    "sr": "Unesite belešku o incidentu ili intervenciji (do 4000 znakova)."
+    "en": "Enter an incident/intervention note (up to 4000 characters)."
   },
   "Record the ATK notification/reference and reason.": {
     "sq": "Shënoni njoftimin/referencën ATK dhe arsyen.",
-    "sr": "Unesite ATK obaveštenje/referencu i razlog."
+    "en": "Record the ATK notification/reference and reason."
   },
   "Certificate protected with Windows DPAPI.": {
     "sq": "Certifikata u mbrojt me Windows DPAPI.",
-    "sr": "Sertifikat je zaštićen pomoću Windows DPAPI."
+    "en": "Certificate protected with Windows DPAPI."
   },
   "printSubmitted": {
     "sq": "Kuponi u printua.",
-    "sr": "Račun je odštampan."
+    "en": "Receipt printed."
   },
   "enrolled": {
     "sq": "Regjistrimi TEST përfundoi. Certifikata u ruajt e mbrojtur.",
-    "sr": "TEST registracija je završena. Sertifikat je zaštićen i sačuvan."
+    "en": "TEST enrollment completed. The certificate is stored securely."
   },
   "Audit chain verification failed. Issuance disabled.": {
     "sq": "Verifikimi i gjurmëve dështoi. Lëshimi është bllokuar.",
-    "sr": "Provera evidencije nije uspela. Izdavanje je blokirano."
+    "en": "Audit chain verification failed. Issuance disabled."
   },
   "Fiscal snapshot/signature integrity failed.": {
     "sq": "Integriteti i të dhënave fiskale ose nënshkrimit dështoi.",
-    "sr": "Integritet fiskalnih podataka ili potpisa nije ispravan."
+    "en": "Fiscal snapshot/signature integrity failed."
   },
   "ATK verification failed: HTTP {0}. Use the official onboarder if already registered.": {
     "sq": "Verifikimi ATK dështoi: HTTP {0}. Përdorni mjetin zyrtar nëse jeni regjistruar.",
-    "sr": "ATK provera nije uspela: HTTP {0}. Koristite zvanični alat ako ste već registrovani."
+    "en": "ATK verification failed: HTTP {0}. Use the official onboarder if already registered."
   },
   "ATK CSR signing failed: HTTP {0}. Pending key retained. Do not repeat enrollment without reconciliation.": {
     "sq": "Nënshkrimi CSR nga ATK dështoi: HTTP {0}. Çelësi u ruajt. Mos përsëritni regjistrimin pa rakordim.",
-    "sr": "ATK potpisivanje CSR nije uspelo: HTTP {0}. Ključ je sačuvan. Ne ponavljajte registraciju bez usaglašavanja."
+    "en": "ATK CSR signing failed: HTTP {0}. Pending key retained. Do not repeat enrollment without reconciliation."
   },
-  "Shporta është bosh / Korpa je prazna.": {
-    "sq": "Shporta është bosh",
-    "sr": "Korpa je prazna."
-  },
-  "Artikulli nuk është aktiv / Artikal nije aktivan.": {
+  "Artikulli nuk është aktiv": {
     "sq": "Artikulli nuk është aktiv",
-    "sr": "Artikal nije aktivan."
+    "en": "The product is inactive"
   },
-  "Pagesa është e pavlefshme / Neispravna uplata.": {
+  "Pagesa është e pavlefshme": {
     "sq": "Pagesa është e pavlefshme",
-    "sr": "Neispravna uplata."
+    "en": "Invalid payment"
   },
-  "Shuma e pagesave nuk përputhet / Zbir uplata se ne poklapa.": {
+  "Shuma e pagesave nuk përputhet": {
     "sq": "Shuma e pagesave nuk përputhet",
-    "sr": "Zbir uplata se ne poklapa."
+    "en": "Payment amounts do not match"
   },
-  "Plotësoni emrin dhe adresat / Unesite naziv i adrese.": {
+  "Plotësoni emrin dhe adresat": {
     "sq": "Plotësoni emrin dhe adresat",
-    "sr": "Unesite naziv i adrese."
+    "en": "Enter the name and addresses"
   },
-  "Mungon numri i TVSH-së / Nedostaje PDV broj.": {
+  "Mungon numri i TVSH-së": {
     "sq": "Mungon numri i TVSH-së",
-    "sr": "Nedostaje PDV broj."
+    "en": "VAT number is missing"
   },
-  "Korrigjimet kërkojnë menaxher / Ispravke zahtevaju menadžera.": {
+  "Korrigjimet kërkojnë menaxher": {
     "sq": "Korrigjimet kërkojnë menaxher",
-    "sr": "Ispravke zahtevaju menadžera."
+    "en": "Corrections require a manager"
   },
-  "Regjistroni certifikatën TEST / Registrujte TEST sertifikat.": {
+  "Regjistroni certifikatën TEST": {
     "sq": "Regjistroni certifikatën TEST",
-    "sr": "Registrujte TEST sertifikat."
+    "en": "Enroll the TEST certificate"
   },
   "Një (njësi)": {
     "sq": "Një (njësi)",
-    "sr": "Jedan (jedinica)"
+    "en": "One (unit)"
   },
   "Copë": {
     "sq": "Copë",
-    "sr": "Komad"
+    "en": "Piece"
   },
   "Litër": {
     "sq": "Litër",
-    "sr": "Litar"
+    "en": "Litre"
   },
   "Sekondë": {
     "sq": "Sekondë",
-    "sr": "Sekunda"
+    "en": "Second"
   },
   "Minutë": {
     "sq": "Minutë",
-    "sr": "Minut"
+    "en": "Minute"
   },
   "Orë": {
     "sq": "Orë",
-    "sr": "Sat"
+    "en": "Hour"
   },
   "Ditë": {
     "sq": "Ditë",
-    "sr": "Dan"
+    "en": "Day"
   },
   "Muaj": {
     "sq": "Muaj",
-    "sr": "Mesec"
+    "en": "Month"
   },
   "Vite": {
     "sq": "Vite",
-    "sr": "Godine"
+    "en": "Years"
   },
   "Kilogram bruto": {
     "sq": "Kilogram bruto",
-    "sr": "Bruto kilogram"
+    "en": "Gross kilogram"
   },
   "Kilogram neto": {
     "sq": "Kilogram neto",
-    "sr": "Neto kilogram"
+    "en": "Net kilogram"
   },
   "ton": {
     "sq": "ton",
-    "sr": "tona"
+    "en": "tonne"
   },
   "Gram": {
     "sq": "Gram",
-    "sr": "Gram"
+    "en": "Gram"
   },
   "Vlerë monetare": {
     "sq": "Vlerë monetare",
-    "sr": "Novčana vrednost"
+    "en": "Monetary value"
   },
   "udhetim": {
     "sq": "udhetim",
-    "sr": "putovanje"
+    "en": "Journey"
   },
   "km": {
     "sq": "km",
-    "sr": "km"
+    "en": "km"
   },
   "metër linear": {
     "sq": "metër linear",
-    "sr": "dužni metar"
+    "en": "Linear metre"
   },
   "m2": {
     "sq": "m2",
-    "sr": "m2"
+    "en": "m2"
   },
   "m3": {
     "sq": "m3",
-    "sr": "m3"
+    "en": "m3"
   },
   "m/s2": {
     "sq": "m/s2",
-    "sr": "m/s2"
+    "en": "m/s2"
   },
   "kWh": {
     "sq": "kWh",
-    "sr": "kWh"
+    "en": "kWh"
   },
   "numri i fjalëve": {
     "sq": "numri i fjalëve",
-    "sr": "broj reči"
+    "en": "Number of words"
   },
   "numri i faqeve": {
     "sq": "numri i faqeve",
-    "sr": "broj stranica"
+    "en": "Number of pages"
   },
   "përqindje për njëqind": {
     "sq": "përqindje për njëqind",
-    "sr": "procenat"
+    "en": "Percent"
   },
   "ditë pune": {
     "sq": "ditë pune",
-    "sr": "radni dan"
+    "en": "Working day"
   },
   "orë pune": {
     "sq": "orë pune",
-    "sr": "radni sat"
+    "en": "Working hour"
   },
   "përdorim": {
     "sq": "përdorim",
-    "sr": "korišćenje"
+    "en": "Use"
   },
   "palë": {
     "sq": "palë",
-    "sr": "par"
+    "en": "Pair"
   },
   "kuti": {
     "sq": "kuti",
-    "sr": "kutija"
+    "en": "Box"
   },
   "pako": {
     "sq": "pako",
-    "sr": "paket"
+    "en": "Pack"
   },
   "set": {
     "sq": "set",
-    "sr": "set"
+    "en": "Set"
   },
   "Te Tjera": {
     "sq": "Te Tjera",
-    "sr": "Ostalo"
+    "en": "Other"
   },
   "Ushqim Restorani": {
     "sq": "Ushqim Restorani",
-    "sr": "Restoranska hrana"
+    "en": "Restaurant food"
   },
   "Artikuj Ushqimore": {
     "sq": "Artikuj Ushqimore",
-    "sr": "Prehrambeni proizvodi"
+    "en": "Food products"
   },
   "Vashmbathje": {
     "sq": "Vashmbathje",
-    "sr": "Odeća"
+    "en": "Clothing"
   },
   "Kozmetike": {
     "sq": "Kozmetike",
-    "sr": "Kozmetika"
+    "en": "Cosmetics"
   },
   "Auto Pjese": {
     "sq": "Auto Pjese",
-    "sr": "Auto delovi"
+    "en": "Auto parts"
   },
   "Barna Mjeksore": {
     "sq": "Barna Mjeksore",
-    "sr": "Lekovi"
+    "en": "Medicines"
   },
   "Paisje Medicionale": {
     "sq": "Paisje Medicionale",
-    "sr": "Medicinska oprema"
+    "en": "Medical equipment"
   },
   "Peme dhe Perime": {
     "sq": "Peme dhe Perime",
-    "sr": "Voće i povrće"
+    "en": "Fruit and vegetables"
   },
   "Paisje Elektronike": {
     "sq": "Paisje Elektronike",
-    "sr": "Elektronska oprema"
+    "en": "Electronic equipment"
   },
   "Paisje Shtepiake": {
     "sq": "Paisje Shtepiake",
-    "sr": "Kućni aparati"
+    "en": "Household appliances"
   },
   "Paisje Bujqesore": {
     "sq": "Paisje Bujqesore",
-    "sr": "Poljoprivredna oprema"
+    "en": "Agricultural equipment"
   },
   "Barna Bujqesore": {
     "sq": "Barna Bujqesore",
-    "sr": "Poljoprivredna hemijska sredstva"
+    "en": "Agricultural chemicals"
   },
   "Karburante": {
     "sq": "Karburante",
-    "sr": "Gorivo"
+    "en": "Fuels"
   },
   "Energji Elektrike": {
     "sq": "Energji Elektrike",
-    "sr": "Električna energija"
+    "en": "Electricity"
   },
   "Paisje Speciale Elektrike": {
     "sq": "Paisje Speciale Elektrike",
-    "sr": "Specijalna električna oprema"
+    "en": "Special electrical equipment"
   },
   "Sherbime Medicionale": {
     "sq": "Sherbime Medicionale",
-    "sr": "Medicinske usluge"
+    "en": "Medical services"
   },
   "Sherbime Juridike": {
     "sq": "Sherbime Juridike",
-    "sr": "Pravne usluge"
+    "en": "Legal services"
   },
   "Sherbime Tjera": {
     "sq": "Sherbime Tjera",
-    "sr": "Ostale usluge"
+    "en": "Other services"
   },
   "Sherbime Kontabiliteti": {
     "sq": "Sherbime Kontabiliteti",
-    "sr": "Računovodstvene usluge"
+    "en": "Accounting services"
   },
   "Sherbime Mekanike": {
     "sq": "Sherbime Mekanike",
-    "sr": "Mehaničarske usluge"
+    "en": "Mechanical services"
   },
   "Sherbime Transporti": {
     "sq": "Sherbime Transporti",
-    "sr": "Usluge prevoza"
+    "en": "Transport services"
   },
   "Paisje Industriale": {
     "sq": "Paisje Industriale",
-    "sr": "Industrijska oprema"
+    "en": "Industrial equipment"
   },
   "Paisje Transporti": {
     "sq": "Paisje Transporti",
-    "sr": "Transportna oprema"
+    "en": "Transport equipment"
   },
   "Shërbimet edukative arsimore": {
     "sq": "Shërbimet edukative arsimore",
-    "sr": "Obrazovne usluge"
+    "en": "Education services"
   },
   "Klubet sportive": {
     "sq": "Klubet sportive",
-    "sr": "Sportski klubovi"
+    "en": "Sports clubs"
   },
   "Material ndërtimor": {
     "sq": "Material ndërtimor",
-    "sr": "Građevinski materijal"
+    "en": "Building materials"
   },
   "Shërbimet ndërtimore": {
     "sq": "Shërbimet ndërtimore",
-    "sr": "Građevinske usluge"
+    "en": "Construction services"
   },
   "Shtypi dhe dizajni grafik": {
     "sq": "Shtypi dhe dizajni grafik",
-    "sr": "Štampa i grafički dizajn"
+    "en": "Printing and graphic design"
   },
   "Hoteleria dhe Turizmi": {
     "sq": "Hoteleria dhe Turizmi",
-    "sr": "Hotelijerstvo i turizam"
+    "en": "Hospitality and tourism"
   },
   "Shërbimet Bankare": {
     "sq": "Shërbimet Bankare",
-    "sr": "Bankarske usluge"
+    "en": "Banking services"
   },
   "Shërbimet e TI": {
     "sq": "Shërbimet e TI",
-    "sr": "IT usluge"
+    "en": "IT services"
   },
   "Shërbime të Telekomunikimit": {
     "sq": "Shërbime të Telekomunikimit",
-    "sr": "Telekomunikacione usluge"
+    "en": "Telecommunications services"
   },
   "Prodhimi Bimor dhe Shtazor": {
     "sq": "Prodhimi Bimor dhe Shtazor",
-    "sr": "Biljna i stočarska proizvodnja"
+    "en": "Crop and animal production"
   },
   "Mishi dhe produkt i mishit": {
     "sq": "Mishi dhe produkt i mishit",
-    "sr": "Meso i mesni proizvodi"
+    "en": "Meat and meat products"
   },
   "Mielli dhe produktet e miellit si Buka, byreku, etj": {
     "sq": "Mielli dhe produktet e miellit si Buka, byreku, etj",
-    "sr": "Brašno i proizvodi od brašna, hleb, burek itd."
+    "en": "Flour and flour products, including bread and pastries"
   },
   "Prodhimi i produkteve të Drurit": {
     "sq": "Prodhimi i produkteve të Drurit",
-    "sr": "Proizvodnja proizvoda od drveta"
+    "en": "Wood product manufacturing"
   },
   "Prodhimi i produkteve të Hekurit": {
     "sq": "Prodhimi i produkteve të Hekurit",
-    "sr": "Proizvodnja proizvoda od gvožđa"
+    "en": "Iron product manufacturing"
   },
   "Prodhimi i produkteve të Plastikës": {
     "sq": "Prodhimi i produkteve të Plastikës",
-    "sr": "Proizvodnja proizvoda od plastike"
+    "en": "Plastic product manufacturing"
   },
   "Prodhimi i produkteve të Aluminit": {
     "sq": "Prodhimi i produkteve të Aluminit",
-    "sr": "Proizvodnja proizvoda od aluminijuma"
+    "en": "Aluminium product manufacturing"
   },
   "Pajisje hidraulike dhe të ngrohjes": {
     "sq": "Pajisje hidraulike dhe të ngrohjes",
-    "sr": "Vodovodna i grejna oprema"
+    "en": "Plumbing and heating equipment"
   },
   "Shërbimet hidraulike": {
     "sq": "Shërbimet hidraulike",
-    "sr": "Vodoinstalaterske usluge"
+    "en": "Plumbing services"
   },
   "Sherbime udhetimi, akomodimi": {
     "sq": "Sherbime udhetimi, akomodimi",
-    "sr": "Putovanja i smeštaj"
+    "en": "Travel and accommodation services"
   },
   "sherbime te zbukurimit": {
     "sq": "sherbime te zbukurimit",
-    "sr": "Usluge ulepšavanja"
+    "en": "Beauty services"
   },
   "Pijet jo alkoolike": {
     "sq": "Pijet jo alkoolike",
-    "sr": "Bezalkoholna pića"
+    "en": "Non-alcoholic drinks"
   },
   "Pijet alkoolike": {
     "sq": "Pijet alkoolike",
-    "sr": "Alkoholna pića"
+    "en": "Alcoholic drinks"
   },
   "Duhani": {
     "sq": "Duhani",
-    "sr": "Duvan"
+    "en": "Tobacco"
   },
   "Sherbime Marketingu": {
     "sq": "Sherbime Marketingu",
-    "sr": "Marketinške usluge"
+    "en": "Marketing services"
   },
   "Prodhimtaria": {
     "sq": "Prodhimtaria",
-    "sr": "Proizvodnja"
+    "en": "Manufacturing"
   },
   "shpërndarja e filmave, videove dhe programeve televizive": {
     "sq": "shpërndarja e filmave, videove dhe programeve televizive",
-    "sr": "Distribucija filmova, videa i televizijskih programa"
+    "en": "Film, video and television distribution"
   },
   "Blegtoria dhe Shpezëtaria": {
     "sq": "Blegtoria dhe Shpezëtaria",
-    "sr": "Stočarstvo i živinarstvo"
+    "en": "Livestock and poultry farming"
   },
   "Riparimi i pajisjeve të komunikimit": {
     "sq": "Riparimi i pajisjeve të komunikimit",
-    "sr": "Popravka komunikacione opreme"
+    "en": "Communication equipment repair"
   },
   "PC, Llaptop,": {
     "sq": "PC, Llaptop,",
-    "sr": "Računari, laptopovi"
+    "en": "PCs and laptops"
   },
   "SIMULIM — JO KUPON FISKAL": {
     "sq": "SIMULIM — JO KUPON FISKAL",
-    "sr": "SIMULACIJA — NIJE FISKALNI RAČUN"
+    "en": "SIMULATION — NOT A FISCAL RECEIPT"
   },
   "TEST — JO PËR SHITJE REALE": {
     "sq": "TEST — JO PËR SHITJE REALE",
-    "sr": "TEST — NIJE ZA STVARNU PRODAJU"
+    "en": "TEST — NOT FOR REAL SALES"
   },
   "KOPJE E KUPONIT": {
     "sq": "KOPJE E KUPONIT",
-    "sr": "KOPIJA RAČUNA"
+    "en": "RECEIPT COPY"
   },
-  "ORIGJINAL / ORIGINAL": {
+  "ORIGJINAL": {
     "sq": "ORIGJINAL",
-    "sr": "ORIGINAL"
+    "en": "ORIGINAL"
   },
-  "SHITJE / PRODAJA": {
+  "SHITJE": {
     "sq": "SHITJE",
-    "sr": "PRODAJA"
+    "en": "SALE"
   },
-  "ANULIM / STORNO": {
+  "ANULIM": {
     "sq": "ANULIM",
-    "sr": "STORNO"
+    "en": "CANCELLATION"
   },
-  "KTHIM MALLI / POVRAĆAJ": {
+  "KTHIM MALLI": {
     "sq": "KTHIM MALLI",
-    "sr": "POVRAĆAJ ROBE"
+    "en": "GOODS RETURN"
   },
   "e – kupon": {
     "sq": "e – kupon",
-    "sr": "e – račun"
+    "en": "e-receipt"
   },
   "Receipt": {
     "sq": "Kuponi",
-    "sr": "Račun"
+    "en": "Receipt"
   },
   "Daily": {
     "sq": "Ditor",
-    "sr": "Dnevni"
+    "en": "Daily"
   },
   "Original receipt": {
     "sq": "Kuponi origjinal",
-    "sr": "Originalni račun"
+    "en": "Original receipt"
   },
   "Original total": {
     "sq": "Gjithsej origjinal",
-    "sr": "Original ukupno"
+    "en": "Original total"
   },
   "Returned items": {
     "sq": "ARTIKUJT E KTHYER",
-    "sr": "VRAĆENI ARTIKLI"
+    "en": "RETURNED ITEMS"
   },
   "Cancelled items": {
     "sq": "ARTIKUJT E ANULUAR",
-    "sr": "STORNIRANI ARTIKLI"
+    "en": "CANCELLED ITEMS"
   },
   "Discount/surcharge": {
     "sq": "Zbritje/shtesë",
-    "sr": "Popust/dodatak"
+    "en": "Discount/surcharge"
   },
   "Subtotal": {
     "sq": "Nëntotali",
-    "sr": "Međuzbir"
+    "en": "Subtotal"
   },
   "Subtotal adjustment": {
     "sq": "Ndryshim nëntotali",
-    "sr": "Izmena međuzbira"
+    "en": "Subtotal adjustment"
   },
   "Remaining total": {
     "sq": "TOTALI I MBETUR",
-    "sr": "PREOSTALO UKUPNO"
+    "en": "REMAINING TOTAL"
   },
   "Without VAT": {
     "sq": "Pa TVSH",
-    "sr": "Bez PDV"
+    "en": "Without VAT"
   },
   "Reference": {
     "sq": "Referenca",
-    "sr": "Referenca"
+    "en": "Reference"
   },
   "Order": {
     "sq": "Porosia",
-    "sr": "Narudžbina"
+    "en": "Order"
   },
   "Paper book": {
     "sq": "Blloku",
-    "sr": "Blok"
+    "en": "Paper book"
   },
   "Fiscal logo pending": {
     "sq": "Logo fiskale: në pritje të autorizimit ATK",
-    "sr": "Fiskalni logo: čeka odobrenje ATK"
+    "en": "Fiscal logo: awaiting ATK authorization"
   },
   "Application": {
     "sq": "Aplikacioni",
-    "sr": "Aplikacija"
+    "en": "Application"
   },
   "Developer": {
     "sq": "Zhvilluesi",
-    "sr": "Razvojni subjekt"
+    "en": "Developer"
   },
   "Nonfiscal report": {
     "sq": "RAPORT JOFISKAL",
-    "sr": "NEFISKALNI IZVEŠTAJ"
+    "en": "NONFISCAL REPORT"
   },
   "Period": {
     "sq": "Periudha",
-    "sr": "Period"
+    "en": "Period"
   },
   "Supply": {
     "sq": "Furnizim",
-    "sr": "Isporuka"
+    "en": "Supply"
   },
   "AdvancePayment": {
     "sq": "Pagesë paradhënie",
-    "sr": "Avansno plaćanje"
+    "en": "Advance payment"
   },
   "AdvanceSettlement": {
     "sq": "Shlyerje e paradhënies",
-    "sr": "Konačni obračun avansa"
+    "en": "Advance settlement"
   },
   "DeferredSupply": {
     "sq": "Furnizim me pagesë të shtyrë",
-    "sr": "Isporuka sa odloženim plaćanjem"
+    "en": "Deferred supply"
   },
   "Immediate": {
     "sq": "Pagesë e menjëhershme",
-    "sr": "Plaćanje odmah"
+    "en": "Immediate payment"
   },
   "PaperBookRecovery": {
     "sq": "Rikthim nga blloku tatimor",
-    "sr": "Oporavak iz poreskog bloka"
+    "en": "Paper receipt book recovery"
   },
   "Missing continuity anchor. Reconciliation is required.": {
     "sq": "Mungon prova e vazhdimësisë. Kërkohet rakordim.",
-    "sr": "Nedostaje dokaz kontinuiteta. Potrebno je usaglašavanje."
+    "en": "Missing continuity anchor. Reconciliation is required."
   },
   "Database / continuity mismatch. Restore or interrupted commit requires independent reconciliation.": {
     "sq": "Databaza nuk përputhet me vazhdimësinë. Rikthimi ose ndërprerja kërkon rakordim të pavarur.",
-    "sr": "Baza podataka ne odgovara kontinuitetu. Oporavak ili prekinuto čuvanje zahteva nezavisno usaglašavanje."
+    "en": "Database / continuity mismatch. Restore or interrupted commit requires independent reconciliation."
   },
   "RESTORED BACKUP: issuance disabled until all later receipts, counters and queue entries are reconciled against independent records. No self-service unlock is available.": {
     "sq": "KOPJE E RIKTHYER: lëshimi bllokohet deri në rakordimin e kuponëve, numëruesve dhe radhës me prova të pavarura. Nuk ka zhbllokim nga përdoruesi.",
-    "sr": "VRAĆENA KOPIJA: izdavanje je blokirano dok se računi, brojači i red ne usaglase sa nezavisnim evidencijama. Korisnik ne može sam otključati izdavanje."
+    "en": "RESTORED BACKUP: issuance disabled until all later receipts, counters and queue entries are reconciled against independent records. No self-service unlock is available."
   },
   "ApplicationStarted": {
     "sq": "Aplikacioni u nis",
-    "sr": "Aplikacija pokrenuta"
+    "en": "Application started"
   },
   "LoginSucceeded": {
     "sq": "Hyrje e suksesshme",
-    "sr": "Uspešna prijava"
+    "en": "Sign-in succeeded"
   },
   "Logout": {
     "sq": "Dalje",
-    "sr": "Odjava"
+    "en": "Signed out"
   },
   "ReceiptViewed": {
     "sq": "Kuponi u hap",
-    "sr": "Račun pregledan"
+    "en": "Receipt viewed"
   },
   "ReceiptEvidenceExported": {
     "sq": "Provat e kuponit u eksportuan",
-    "sr": "Dokazi računa izvezeni"
+    "en": "Receipt evidence exported"
   },
   "PaperOutputConfirmedByOperator": {
     "sq": "Letra u konfirmua nga operatori",
-    "sr": "Operater potvrdio papir"
+    "en": "Paper output confirmed by operator"
   },
   "AuthorizedExport": {
     "sq": "Eksport i autorizuar",
-    "sr": "Odobren izvoz"
+    "en": "Authorized export"
   },
   "OperatorStatusChanged": {
     "sq": "Gjendja e operatorit ndryshoi",
-    "sr": "Status operatera promenjen"
+    "en": "Operator status changed"
   },
   "PasswordChanged": {
     "sq": "Fjalëkalimi u ndryshua",
-    "sr": "Lozinka promenjena"
+    "en": "Password changed"
   },
   "EnrollmentRequested": {
     "sq": "Regjistrimi u kërkua",
-    "sr": "Registracija zatražena"
+    "en": "Enrollment requested"
   },
   "EnrollmentCompleted": {
     "sq": "Regjistrimi përfundoi",
-    "sr": "Registracija završena"
+    "en": "Enrollment completed"
   },
   "CertificateImported": {
     "sq": "Certifikata u importua",
-    "sr": "Sertifikat uvezen"
+    "en": "Certificate imported"
   },
   "ClockReferenceChecked": {
     "sq": "Ora u kontrollua",
-    "sr": "Vreme provereno"
+    "en": "Clock reference checked"
   },
   "AuditExported": {
     "sq": "Gjurmët u eksportuan",
-    "sr": "Evidencija izvezena"
+    "en": "Audit trail exported"
   },
   "MaintenanceOrIncident": {
     "sq": "Mirëmbajtje ose incident",
-    "sr": "Održavanje ili incident"
+    "en": "Maintenance or incident"
   },
   "RegisterDeactivated": {
     "sq": "Regjistri u çaktivizua",
-    "sr": "Kasa deaktivirana"
+    "en": "Register deactivated"
   },
   "PrintRequested": {
     "sq": "Printimi u kërkua",
-    "sr": "Štampanje zatraženo"
+    "en": "Print requested"
   },
   "ElectronicDeliveryRequested": {
     "sq": "Dorëzimi elektronik u kërkua",
-    "sr": "Elektronska isporuka zatražena"
+    "en": "Electronic delivery requested"
   },
   "PrintSpooled": {
     "sq": "Dërguar te printeri",
-    "sr": "Poslato štampaču"
+    "en": "Sent to printer"
   },
   "PrintUncertain": {
     "sq": "Printim i pasigurt",
-    "sr": "Neizvesna štampa"
+    "en": "Printing uncertain"
   },
   "ReceiptIssued": {
     "sq": "Kuponi u lëshua",
-    "sr": "Račun izdat"
+    "en": "Receipt issued"
   },
   "ReceiptCorrected": {
     "sq": "Kuponi u korrigjua",
-    "sr": "Račun ispravljen"
+    "en": "Receipt corrected"
   },
   "MerchantConfigured": {
     "sq": "Biznesi u konfigurua",
-    "sr": "Preduzeće podešeno"
+    "en": "Merchant configured"
   },
   "ProductSaved": {
     "sq": "Artikulli u ruajt",
-    "sr": "Artikal sačuvan"
+    "en": "Product saved"
   },
   "OperatorCreated": {
     "sq": "Operatori u krijua",
-    "sr": "Operater kreiran"
+    "en": "Operator created"
   },
   "BackupCreated": {
     "sq": "Kopja rezervë u krijua",
-    "sr": "Rezervna kopija kreirana"
+    "en": "Backup created"
   },
   "OfflineChanged": {
     "sq": "Gjendja e lidhjes ndryshoi",
-    "sr": "Stanje veze promenjeno"
+    "en": "Connection status changed"
   },
   "OrderCreated": {
     "sq": "Porosia u krijua",
-    "sr": "Narudžbina kreirana"
+    "en": "Order created"
   },
   "DeferredCollected": {
     "sq": "Pagesa me afat u arkëtua",
-    "sr": "Odloženo plaćanje naplaćeno"
+    "en": "Deferred payment collected"
   },
   "QueueResolved": {
     "sq": "Radha u rakordua",
-    "sr": "Red usaglašen"
+    "en": "Queue reconciled"
   },
   "DemoSeeded": {
     "sq": "Demonstrimi u ngarkua",
-    "sr": "Demonstracija učitana"
+    "en": "Demo loaded"
   },
   "ConfigurationChanged": {
     "sq": "Konfigurimi u ndryshua",
-    "sr": "Podešavanja izmenjena"
+    "en": "Configuration changed"
   },
   "ConnectivityModeChanged": {
     "sq": "Gjendja e lidhjes u ndryshua",
-    "sr": "Režim povezivanja izmenjen"
+    "en": "Connection mode changed"
   },
   "InitialAdministratorCreated": {
     "sq": "Administratori fillestar u krijua",
-    "sr": "Početni administrator kreiran"
+    "en": "Initial administrator created"
   },
   "ProductChanged": {
     "sq": "Artikulli u ndryshua",
-    "sr": "Artikal izmenjen"
+    "en": "Product changed"
   },
   "SimulationFixturesCreated": {
     "sq": "Të dhënat e demonstrimit u krijuan",
-    "sr": "Demonstracioni podaci kreirani"
+    "en": "Demo data created"
   },
   "content:Bukë / Hleb": {
     "sq": "Bukë",
-    "sr": "Hleb"
+    "en": "Bread"
   },
   "content:Mollë / Jabuke": {
     "sq": "Mollë",
-    "sr": "Jabuke"
+    "en": "Apples"
   },
   "content:Artikull prove €1.00": {
     "sq": "Artikull prove €1.00",
-    "sr": "Probni artikal €1.00"
+    "en": "Test product €1.00"
   },
   "content:Artikull me normë zero": {
     "sq": "Artikull me normë zero",
-    "sr": "Artikal sa nultom stopom"
+    "en": "Zero-rated product"
   },
   "content:Artikull i përjashtuar": {
     "sq": "Artikull i përjashtuar",
-    "sr": "Artikal oslobođen PDV-a"
+    "en": "VAT-exempt product"
   },
   "content:BIZNES DEMONSTRUES — JO FISKAL": {
     "sq": "BIZNES DEMONSTRUES — JO FISKAL",
-    "sr": "DEMONSTRACIONA FIRMA — NEFISKALNO"
+    "en": "DEMO BUSINESS — NONFISCAL"
   },
   "content:Dyqani demonstrues": {
     "sq": "Dyqani demonstrues",
-    "sr": "Demonstraciona prodavnica"
+    "en": "Demo store"
   },
   "content:Adresë demonstrimi": {
     "sq": "Adresë demonstrimi",
-    "sr": "Demonstraciona adresa"
+    "en": "Demo address"
   },
   "content:Prishtinë — vetëm simulim": {
     "sq": "Prishtinë — vetëm simulim",
-    "sr": "Priština — samo simulacija"
+    "en": "Prishtina — simulation only"
   },
   "content:Identiteti i aplikuesit në pritje": {
     "sq": "Identiteti i aplikuesit në pritje",
-    "sr": "Identitet podnosioca prijave na čekanju"
+    "en": "Applicant identity pending"
   },
   "content:Mirëmbajtësi në pritje": {
     "sq": "Mirëmbajtësi në pritje",
-    "sr": "Održavalac na čekanju"
+    "en": "Maintainer pending"
   },
   "content:Administratori": {
     "sq": "Administratori",
-    "sr": "Administrator"
+    "en": "Administrator"
   },
   "content:SIMULATION": {
     "sq": "SIMULIM",
-    "sr": "SIMULACIJA"
+    "en": "SIMULATION"
   },
   "receiptBranch": {
     "sq": "NJËSIA NR.",
-    "sr": "JEDINICA BR."
+    "en": "BRANCH NO."
   },
   "receiptFiscalNumber": {
     "sq": "Numri Fiskal",
-    "sr": "Fiskalni broj"
+    "en": "Fiscal number"
   },
   "receiptVatNumber": {
     "sq": "Numri TVSH",
-    "sr": "PDV broj"
+    "en": "VAT number"
   },
   "receiptOperator": {
     "sq": "EMRI I OPERAT.",
-    "sr": "IME OPERATERA"
+    "en": "OPERATOR NAME"
   },
   "receiptTotal": {
     "sq": "TOTALI NË EURO",
-    "sr": "UKUPNO U EUR"
+    "en": "TOTAL IN EUR"
   },
   "receiptCash": {
     "sq": "PARA TË GATSHME",
-    "sr": "GOTOVINA"
+    "en": "CASH"
   },
   "receiptNet": {
     "sq": "TOT. PA TVSH",
-    "sr": "UKUPNO BEZ PDV"
+    "en": "TOTAL EXCL. VAT"
   },
   "receiptItems": {
     "sq": "ARTIKUJ",
-    "sr": "STAVKE"
+    "en": "ITEMS"
   },
   "recentSales": {
     "sq": "Shitjet e fundit",
-    "sr": "Poslednje prodaje"
+    "en": "Recent sales"
   },
   "recentSalesHelp": {
     "sq": "Hap kuponin ose printoje me një prekje. Riprintimi shënohet si kopje.",
-    "sr": "Otvorite račun ili ga odštampajte jednim dodirom. Ponovna štampa je označena kao kopija."
+    "en": "Open or print a receipt with one tap. Reprints are marked as copies."
   },
   "reprintLast": {
     "sq": "Riprinto të fundit",
-    "sr": "Ponovo štampaj poslednji"
+    "en": "Reprint last"
   },
   "printLast": {
     "sq": "Printo të fundit",
-    "sr": "Štampaj poslednji"
+    "en": "Print last"
   },
   "reprintCopy": {
     "sq": "Printo kopje",
-    "sr": "Štampaj kopiju"
+    "en": "Print copy"
   },
   "printReceipt": {
     "sq": "Printo kuponin",
-    "sr": "Štampaj račun"
+    "en": "Print receipt"
   },
   "noRecentSales": {
     "sq": "Ende nuk ka shitje. Kuponët e rinj shfaqen këtu.",
-    "sr": "Još nema prodaja. Novi računi se prikazuju ovde."
+    "en": "No sales yet. New receipts will appear here."
   },
   "unitPrice": {
     "sq": "Çmimi/njësi",
-    "sr": "Cena/jedinica"
+    "en": "Price/unit"
   },
   "adjustments": {
     "sq": "Zbritje dhe përshtatje",
-    "sr": "Popusti i korekcije"
+    "en": "Discounts and adjustments"
   },
   "invalidQuantity": {
     "sq": "Shkruani një sasi më të madhe se zero.",
-    "sr": "Unesite količinu veću od nule."
+    "en": "Enter a quantity greater than zero."
   },
   "splitDisabled": {
     "sq": "Pagesa e ndarë nuk është aktivizuar për këtë arkë.",
-    "sr": "Podeljeno plaćanje nije omogućeno na ovoj kasi."
+    "en": "Split payments are not enabled for this register."
   },
   "managerOnlyAction": {
     "sq": "Këtë veprim mund ta kryejë vetëm roli i autorizuar.",
-    "sr": "Ovu radnju može izvršiti samo ovlašćena uloga."
+    "en": "Only an authorized role can perform this action."
   },
   "pinSixDigits": {
     "sq": "PIN-i duhet t’i ketë saktësisht 6 shifra.",
-    "sr": "PIN mora imati tačno 6 cifara."
+    "en": "The PIN must contain exactly 6 digits."
   },
   "pinLabel": {
     "sq": "PIN-i me 6 shifra",
-    "sr": "PIN sa 6 cifara"
+    "en": "6-digit PIN"
   },
   "pinLoginHelp": {
     "sq": "Zgjidhni emrin tuaj. Kyçja bëhet automatikisht pasi të shkruani 6 shifrat e PIN-it.",
-    "sr": "Izaberite svoje ime. Prijava počinje automatski kada unesete svih 6 cifara PIN-a."
+    "en": "Choose your name. You are signed in automatically after entering all 6 PIN digits."
   },
   "chooseOperator": {
     "sq": "Zgjidhni punëtorin",
-    "sr": "Izaberite radnika"
+    "en": "Choose operator"
   },
   "pinLoginInvalid": {
     "sq": "PIN-i ose punëtori nuk është i saktë. Pas 5 provave të pasakta, prisni 15 minuta.",
-    "sr": "PIN ili radnik nisu ispravni. Posle 5 neuspelih pokušaja sačekajte 15 minuta."
+    "en": "Incorrect PIN or operator. After 5 failed attempts, wait 15 minutes."
   },
   "pinSetupTitle": {
     "sq": "Vendos PIN-in për herë të parë",
-    "sr": "Postavite PIN prvi put"
+    "en": "Set up your PIN"
   },
   "pinSetupHelp": {
     "sq": "Përdorni fjalëkalimin ekzistues vetëm këtë herë për të zgjedhur PIN-in tuaj. Më pas hyni vetëm me PIN.",
-    "sr": "Upotrebite postojeću lozinku samo ovaj put da postavite svoj PIN. Zatim se prijavljujete samo PIN-om."
+    "en": "Use your existing password once to choose your PIN. After that, sign in with your PIN."
   },
   "existingPassword": {
     "sq": "Fjalëkalimi ekzistues",
-    "sr": "Postojeća lozinka"
+    "en": "Existing password"
   },
   "newPin": {
     "sq": "PIN-i i ri",
-    "sr": "Novi PIN"
+    "en": "New PIN"
   },
   "currentPin": {
     "sq": "PIN-i aktual",
-    "sr": "Trenutni PIN"
+    "en": "Current PIN"
   },
   "confirmPin": {
     "sq": "Përsëritni PIN-in",
-    "sr": "Ponovite PIN"
+    "en": "Confirm PIN"
   },
   "pinKeypad": {
     "sq": "Tastiera numerike e PIN-it",
-    "sr": "Numerička tastatura za PIN"
+    "en": "PIN keypad"
   },
   "pinClear": {
     "sq": "Pastro",
-    "sr": "Obriši"
+    "en": "Clear"
   },
   "pinBackspace": {
     "sq": "Fshi shifrën e fundit",
-    "sr": "Obriši poslednju cifru"
+    "en": "Delete last digit"
   },
   "pinSetupSubmit": {
     "sq": "Ruaj PIN-in dhe hyr",
-    "sr": "Sačuvaj PIN i prijavi se"
+    "en": "Save PIN and sign in"
   },
   "backToPin": {
     "sq": "Kthehu te kyçja me PIN",
-    "sr": "Nazad na prijavu PIN-om"
+    "en": "Back to PIN sign-in"
   },
   "pinHelpManager": {
     "sq": "Për punëtor të ri ose PIN të harruar, kontaktoni menaxherin.",
-    "sr": "Za novog radnika ili zaboravljeni PIN obratite se menadžeru."
+    "en": "Contact your manager to add an operator or reset a forgotten PIN."
   },
   "pinSetupInvalid": {
     "sq": "Kontrolloni punëtorin, fjalëkalimin dhe dy PIN-et e njëjta me 6 shifra. Nëse llogaria është bllokuar, prisni 15 minuta.",
-    "sr": "Proverite radnika, lozinku i dva ista PIN-a sa 6 cifara. Ako je nalog zaključan, sačekajte 15 minuta."
+    "en": "Check the operator, password and two matching 6-digit PINs. If the account is locked, wait 15 minutes."
   },
   "pinMismatch": {
     "sq": "Dy PIN-et nuk përputhen.",
-    "sr": "Dva PIN-a se ne poklapaju."
+    "en": "The PINs do not match."
   },
   "changePin": {
     "sq": "Ndrysho PIN-in",
-    "sr": "Promeni PIN"
+    "en": "Change PIN"
   },
   "resetPin": {
     "sq": "Vendos PIN të ri",
-    "sr": "Postavi novi PIN"
+    "en": "Reset PIN"
   },
   "pinResetDone": {
     "sq": "PIN-i u ndryshua. Punëtori duhet të kyçet përsëri.",
-    "sr": "PIN je promenjen. Radnik mora ponovo da se prijavi."
+    "en": "PIN changed. The operator must sign in again."
   },
   "staffHelp": {
     "sq": "Shtoni emrin, një kod unik të punëtorit dhe PIN-in me 6 shifra. Për shitës zgjidhni rolin Kasier. Pas ruajtjes, punëtori shfaqet në ekranin e kyçjes.",
-    "sr": "Unesite ime, jedinstvenu šifru radnika i PIN sa 6 cifara. Za prodavca izaberite ulogu Kasir. Posle čuvanja radnik se pojavljuje na ekranu za prijavu."
+    "en": "Enter the name, a unique staff code and a 6-digit PIN. Choose Cashier for sales staff. After saving, the operator appears on the sign-in screen."
   },
   "staffCode": {
     "sq": "Kodi i punëtorit",
-    "sr": "Šifra radnika"
+    "en": "Staff code"
   },
   "createStaff": {
     "sq": "Shto punëtorin",
-    "sr": "Dodaj radnika"
+    "en": "Add operator"
   },
   "staffList": {
     "sq": "Punëtorët e regjistruar",
-    "sr": "Registrovani radnici"
+    "en": "Registered operators"
   },
   "staffCreated": {
     "sq": "Punëtori u shtua. Mund të kyçet me PIN-in e caktuar.",
-    "sr": "Radnik je dodat. Može se prijaviti dodeljenim PIN-om."
+    "en": "Operator added. They can sign in with their assigned PIN."
   },
   "staffActive": {
     "sq": "Aktiv",
-    "sr": "Aktivan"
+    "en": "Active"
   },
   "staffInactive": {
     "sq": "Joaktiv",
-    "sr": "Neaktivan"
+    "en": "Inactive"
   },
   "invalidStaffDetails": {
     "sq": "Plotësoni emrin, kodin unik me 3–50 karaktere dhe rolin e punëtorit.",
-    "sr": "Unesite ime, jedinstvenu šifru sa 3–50 znakova i ulogu radnika."
+    "en": "Enter the name, a unique code of 3–50 characters and the operator's role."
   },
   "PinLoginAttempt": {
     "sq": "Provë kyçjeje me PIN",
-    "sr": "Pokušaj prijave PIN-om"
+    "en": "PIN sign-in attempt"
   },
   "PinEnrollmentAttempt": {
     "sq": "Vendosje fillestare e PIN-it",
-    "sr": "Prvo postavljanje PIN-a"
+    "en": "Initial PIN setup"
   },
   "PinChanged": {
     "sq": "PIN-i u ndryshua",
-    "sr": "PIN je promenjen"
+    "en": "PIN changed"
   },
   "OperatorPinReset": {
     "sq": "Menaxheri ndryshoi PIN-in e punëtorit",
-    "sr": "Menadžer je promenio PIN radnika"
+    "en": "Manager reset operator PIN"
   },
   "salePrintFailed": {
     "sq": "Shitja #{id} u ruajt, por kuponi nuk u printua. Kontrolloni printerin, pastaj hapni kuponin te Shitjet e fundit dhe klikoni «Printo kopje».",
-    "sr": "Prodaja #{id} je sačuvana, ali račun nije odštampan. Proverite štampač, zatim otvorite račun u Poslednjim prodajama i kliknite «Štampaj kopiju»."
+    "en": "Sale #{id} was saved, but the receipt was not printed. Check the printer, then open the receipt in Recent sales and click Print copy."
   },
   "saleSavedRefreshFailed": {
     "sq": "Shitja përfundoi. Rifreskoni faqen për të parë kuponin.",
-    "sr": "Prodaja je završena. Osvežite stranicu da biste videli račun."
+    "en": "Sale completed. Refresh the page to view the receipt."
   },
   "printCopy": {
     "sq": "Printo kopje",
-    "sr": "Štampaj kopiju"
+    "en": "Print copy"
   },
   "reportPrintFailure": {
     "sq": "Nuk u printua",
-    "sr": "Nije odštampano"
+    "en": "Not printed"
   },
   "printFailureRecorded": {
     "sq": "Problemi u regjistrua. Kontrolloni printerin, pastaj klikoni Printo kopje.",
-    "sr": "Problem je zabeležen. Proverite štampač, zatim kliknite Štampaj kopiju."
+    "en": "The problem was recorded. Check the printer, then click Print copy."
   },
   "AssumedPrinted": {
     "sq": "Printuar",
-    "sr": "Odštampano"
+    "en": "Printed"
   },
   "OperatorReportedFailure": {
     "sq": "Nuk u printua",
-    "sr": "Nije odštampano"
+    "en": "Not printed"
   },
   "PaperOutputReportedFailed": {
     "sq": "Operatori raportoi problem me printimin",
-    "sr": "Operater je prijavio problem sa štampanjem"
+    "en": "Operator reported a printing problem"
   },
   "No completed paper-print attempt to report.": {
     "sq": "Nuk ka përfunduar asnjë përpjekje printimi në letër.",
-    "sr": "Nijedan pokušaj štampanja na papiru nije završen."
+    "en": "No completed paper-print attempt to report."
   },
   "register": {
     "sq": "Regjistri",
-    "sr": "Kasa"
+    "en": "Register"
   },
   "dashboard": {
     "sq": "Pasqyra",
-    "sr": "Pregled"
+    "en": "Overview"
   },
   "cashier": {
     "sq": "Arkëtari",
-    "sr": "Kasir"
+    "en": "Cashier"
   },
   "catalogHint": {
     "sq": "Zgjidhni një artikull për ta shtuar në kupon.",
-    "sr": "Izaberite artikal da ga dodate na račun."
+    "en": "Choose a product to add it to the receipt."
   },
   "searchCatalog": {
     "sq": "Kërko emër, barkod / SKU…",
-    "sr": "Pretraži naziv, barkod / SKU…"
+    "en": "Search name, barcode / SKU…"
   },
   "scanReady": {
     "sq": "Skaneri gati · Shtim me një prekje",
-    "sr": "Skener spreman · Dodavanje jednim dodirom"
+    "en": "Scanner ready · Tap to add"
   },
   "currentSale": {
     "sq": "SHITJA AKTUALE",
-    "sr": "TRENUTNA PRODAJA"
+    "en": "CURRENT SALE"
   },
   "ticket": {
     "sq": "Kuponi",
-    "sr": "Račun"
+    "en": "Receipt"
   },
   "walkIn": {
     "sq": "Klient i rastit",
-    "sr": "Kupac bez naloga"
+    "en": "Walk-in customer"
   },
   "customerLookup": {
     "sq": "Kërko klient",
-    "sr": "Pretraga kupaca"
+    "en": "Find customer"
   },
   "discounts": {
     "sq": "Zbritje",
-    "sr": "Popusti"
+    "en": "Discounts"
   },
   "saleOptions": {
     "sq": "Opsione",
-    "sr": "Opcije"
+    "en": "Options"
   },
   "pay": {
     "sq": "Paguaj",
-    "sr": "Naplati"
+    "en": "Pay"
   },
   "paymentHelp": {
     "sq": "Kontrolloni mënyrën dhe shumën e pagesës para lëshimit të kuponit.",
-    "sr": "Proverite način i iznos plaćanja pre izdavanja računa."
+    "en": "Check the payment method and amount before issuing the receipt."
   },
   "splitUnavailable": {
     "sq": "Ndarja e pagesës nuk është aktivizuar në këtë regjistër.",
-    "sr": "Podela plaćanja nije omogućena na ovoj kasi."
+    "en": "Split payments are not enabled on this register."
   },
   "done": {
     "sq": "U krye",
-    "sr": "Gotovo"
+    "en": "Done"
   },
   "modifiers": {
     "sq": "Ndrysho artikullin",
-    "sr": "Izmeni artikal"
+    "en": "Edit item"
   },
   "lineDiscount": {
     "sq": "Zbritja e artikullit (%)",
-    "sr": "Popust na artikal (%)"
+    "en": "Item discount (%)"
   },
   "modifierHelp": {
     "sq": "Sasia dhe zbritja llogariten sipas çmimit dhe TVSH-së së katalogut.",
-    "sr": "Količina i popust se obračunavaju prema ceni i PDV-u iz kataloga."
+    "en": "Quantity and discount use the catalog price and VAT."
   },
   "applyChanges": {
     "sq": "Zbato ndryshimet",
-    "sr": "Primeni izmene"
+    "en": "Apply changes"
   },
   "customerSearch": {
     "sq": "Emër, telefon ose ID klienti",
-    "sr": "Ime, telefon ili ID kupca"
+    "en": "Customer name, phone or ID"
   },
   "customerUnavailable": {
     "sq": "Pa regjistër klientësh",
-    "sr": "Nema imenika kupaca"
+    "en": "No customer directory"
   },
   "customerUnavailableHelp": {
     "sq": "Ky regjistër nuk ka shërbim për klientë. Shitja vazhdon si klient i rastit.",
-    "sr": "Ova kasa nema servis za kupce. Prodaja se nastavlja bez naloga kupca."
+    "en": "This register has no customer service. Continue as a walk-in customer."
   },
   "continueWalkIn": {
     "sq": "Vazhdo pa klient",
-    "sr": "Nastavi bez naloga"
+    "en": "Continue without a customer"
   },
   "switchCashier": {
     "sq": "Ndërro arkëtarin",
-    "sr": "Promeni kasira"
+    "en": "Switch cashier"
   },
   "switchHelp": {
     "sq": "Zgjidhni punonjësin dhe vendosni PIN-in me 6 shifra.",
-    "sr": "Izaberite zaposlenog i unesite šestocifreni PIN."
+    "en": "Choose an operator and enter their 6-digit PIN."
   },
   "finishBeforeSwitch": {
     "sq": "Përfundoni ose pastroni kuponin para ndërrimit të arkëtarit.",
-    "sr": "Završite ili očistite račun pre promene kasira."
+    "en": "Complete or clear the receipt before switching cashier."
   },
   "closeDrawer": {
     "sq": "Mbyll panelin",
-    "sr": "Zatvori panel"
+    "en": "Close panel"
   },
   "allProducts": {
     "sq": "Të gjitha",
-    "sr": "Sve"
+    "en": "All"
   },
   "itemsLabel": {
     "sq": "artikuj",
-    "sr": "artikala"
+    "en": "items"
   },
   "offlineStatus": {
     "sq": "Lidhja dhe dërgimi",
-    "sr": "Veza i slanje"
+    "en": "Connection and delivery"
   },
   "syncOffline": {
     "sq": "Jashtë linje",
-    "sr": "Van mreže"
+    "en": "Offline"
   },
   "syncPending": {
     "sq": "Në pritje",
-    "sr": "Na čekanju"
+    "en": "Pending"
   },
   "syncReady": {
-    "sq": "Në linjë",
-    "sr": "Na mreži"
+    "sq": "Radha është bosh",
+    "en": "Queue is clear"
   },
   "syncUnavailable": {
     "sq": "Pa lidhje me serverin",
-    "sr": "Server nije dostupan"
+    "en": "Server unavailable"
   },
   "helpRegister": {
     "sq": "Prekni artikujt ose skanoni një barkod. Prekni emrin në kupon për sasi dhe zbritje. Totali mbetet gjithmonë i dukshëm.",
-    "sr": "Dodirnite artikle ili skenirajte barkod. Dodirnite naziv na računu za količinu i popust. Ukupan iznos je uvek vidljiv."
+    "en": "Tap products or scan a barcode. Tap an item name on the receipt to change quantity and discount. The total stays visible."
   },
   "helpCashier": {
     "sq": "Butoni i arkëtarit hap zgjedhjen e punonjësit dhe tastierën PIN. Përfundoni kuponin aktual para ndërrimit.",
-    "sr": "Dugme kasira otvara izbor zaposlenog i PIN tastaturu. Završite trenutni račun pre promene."
+    "en": "The cashier button opens operator selection and the PIN keypad. Complete the current receipt before switching."
   },
   "helpDashboard": {
     "sq": "Menaxherët mund të filtrojnë raportet sipas datës dhe operatorit, të shohin TVSH-në dhe pagesat, ose të eksportojnë rezultatet.",
-    "sr": "Menadžeri mogu filtrirati izveštaje po datumu i operateru, pregledati PDV i plaćanja ili izvesti rezultate."
+    "en": "Managers can filter reports by date and operator, review VAT and payments, or export results."
   },
   "helpOffline": {
     "sq": "Distinktivi tregon gjendjen e lidhjes dhe numrin në radhën e dërgimit. Rregullat ekzistuese të punës jashtë linje mbeten në fuqi.",
-    "sr": "Oznaka prikazuje vezu i broj stavki u redu za slanje. Postojeća pravila rada van mreže i dalje važe."
+    "en": "The badge shows connection status and the delivery queue count. Existing offline rules still apply."
   },
   "helpShortcuts": {
     "sq": "F2: kërko artikull · F8: paguaj dhe lësho · F9: riprinto të fundit · Esc: mbyll panelin.",
-    "sr": "F2: pretraga artikla · F8: naplati i izdaj · F9: ponovo štampaj poslednji · Esc: zatvori panel."
+    "en": "F2: product search · F8: pay and issue · F9: reprint last · Esc: close panel."
   },
   "noReportData": {
     "sq": "Nuk ka të dhëna për këtë periudhë.",
-    "sr": "Nema podataka za ovaj period."
+    "en": "No data for this period."
   },
   "noOperators": {
     "sq": "Nuk ka punonjës me PIN aktiv.",
-    "sr": "Nema zaposlenih sa aktivnim PIN-om."
+    "en": "No operators with an active PIN."
+  },
+  "content:Bukë": {
+    "sq": "Bukë",
+    "en": "Bread"
+  },
+  "content:Mollë": {
+    "sq": "Mollë",
+    "en": "Apples"
+  },
+  "Net": {
+    "sq": "Neto",
+    "en": "Net"
+  },
+  "Restore the simulated connection before ending the demonstration.": {
+    "sq": "Zgjidhni «ATK pranon kuponët» për ta rikthyer lidhjen para se ta mbyllni simuluesin.",
+    "en": "Choose “ATK accepts receipts” to restore the connection before turning off the simulator."
+  },
+  "Restore the simulated connection before ending the simulation.": {
+    "sq": "Zgjidhni «ATK pranon kuponët» për ta rikthyer lidhjen para se ta mbyllni simuluesin.",
+    "en": "Choose “ATK accepts receipts” to restore the connection before turning off the simulator."
+  },
+  "Only Simulation receipts can be sent to mock ATK.": {
+    "sq": "Simuluesi pranon vetëm kuponë të krijuar në mënyrën Simulation.",
+    "en": "The simulator only accepts receipts created in Simulation mode."
+  },
+  "demoTitle": {
+    "sq": "Simuluesi i ATK-së",
+    "en": "ATK simulator"
+  },
+  "demoSubtitle": {
+    "sq": "Shihni si ruhen dhe dërgohen kuponët kur lidhja funksionon ose ka probleme.",
+    "en": "See how receipts are saved and sent when the connection works or something goes wrong."
+  },
+  "demoBack": {
+    "sq": "Kthehu te POS",
+    "en": "Back to POS"
+  },
+  "demoNotice": {
+    "sq": "VETËM SIMULIM · Ky simulues zëvendëson ATK-në për demonstrim. Nuk kontakton ATK-në reale. Shitjet ruhen dhe shfaqen në raportet e simulimit.",
+    "en": "SIMULATION ONLY · This simulator stands in for ATK during the demo. It never contacts real ATK. Sales are saved and included in the simulation reports."
+  },
+  "demoControls": {
+    "sq": "Simuluesi i ATK-së",
+    "en": "ATK simulator"
+  },
+  "demoAccept": {
+    "sq": "Simuluesi i pranon kuponët",
+    "en": "Simulator accepts receipts"
+  },
+  "demoReject": {
+    "sq": "Simuluesi i refuzon kuponët",
+    "en": "Simulator rejects receipts"
+  },
+  "demoUnavailable": {
+    "sq": "Lidhja me simuluesin dështon para dërgimit",
+    "en": "Connection to simulator fails before sending"
+  },
+  "demoLostResponse": {
+    "sq": "Simuluesi e pranon kuponin, por POS-i nuk merr konfirmim",
+    "en": "Simulator accepts the receipt, but POS gets no confirmation"
+  },
+  "demoHttp503": {
+    "sq": "Gabim në server (503)",
+    "en": "Server error (503)"
+  },
+  "demoDelay": {
+    "sq": "Koha e pritjes për përgjigje",
+    "en": "Time to wait for a response"
+  },
+  "demoDisable": {
+    "sq": "Mbyll simulimin e ATK-së",
+    "en": "Turn off ATK simulator"
+  },
+  "demoSales": {
+    "sq": "2. Krijoni shitje provuese",
+    "en": "2. Create sample sales"
+  },
+  "demoProduct": {
+    "sq": "Artikulli për shitje",
+    "en": "Product to sell"
+  },
+  "demoAddOne": {
+    "sq": "Shto 1 shitje",
+    "en": "Add 1 sale"
+  },
+  "demoAddFive": {
+    "sq": "Shto 5 shitje",
+    "en": "Add 5 sales"
+  },
+  "demoResume": {
+    "sq": "Vazhdo shitjet e mbetura",
+    "en": "Continue remaining sales"
+  },
+  "demoSalesHelp": {
+    "sq": "Çdo shitje krijon një kupon me një njësi të artikullit dhe pagesë me para të gatshme. Mund të bëni shitje edhe nga POS-i në një skedë tjetër.",
+    "en": "Each sale creates a receipt for one unit of the product, paid in cash. You can also make sales from the POS in another tab."
+  },
+  "demoSaved": {
+    "sq": "kuponë të ruajtur",
+    "en": "receipts saved"
+  },
+  "demoSavedHelp": {
+    "sq": "Të gjithë kuponët e ruajtur në këtë simulim",
+    "en": "All receipts saved in this simulation"
+  },
+  "demoQueue": {
+    "sq": "Radha e dërgimit",
+    "en": "Delivery queue"
+  },
+  "demoWaiting": {
+    "sq": "në pritje ose të bllokuar",
+    "en": "waiting or blocked"
+  },
+  "demoInFlight": {
+    "sq": "duke u dërguar",
+    "en": "being sent"
+  },
+  "demoDelivered": {
+    "sq": "Të përfunduar",
+    "en": "Completed"
+  },
+  "demoCompleted": {
+    "sq": "kuponë të përfunduar",
+    "en": "completed receipts"
+  },
+  "demoMockOnly": {
+    "sq": "Vetëm simulim; nuk janë dërguar në ATK-në reale",
+    "en": "Simulation only; not sent to real ATK"
+  },
+  "demoOrderHelp": {
+    "sq": "Kuponët dërgohen një nga një, sipas radhës së krijimit. Nëse një kupon refuzohet ose mbetet pa konfirmim, kuponët pas tij presin.",
+    "en": "Receipts are sent one at a time, in the order they were created. If one is rejected or has no confirmation, later receipts wait."
+  },
+  "demoRecentCompleted": {
+    "sq": "30 kuponët e fundit të përfunduar",
+    "en": "Last 30 completed receipts"
+  },
+  "demoTimeline": {
+    "sq": "Historiku i dërgimeve",
+    "en": "Delivery history"
+  },
+  "demoTimelineHelp": {
+    "sq": "60 veprimet e fundit, më i riu në krye. Hapni detajet teknike vetëm nëse ju duhen.",
+    "en": "The last 60 actions, newest first. Open the technical details if you need them."
+  },
+  "demoGuide": {
+    "sq": "Si ta provoni",
+    "en": "How to try it"
+  },
+  "demoGuide1": {
+    "sq": "Zgjidhni «POS pa internet», pastaj «Shto 5 shitje». Kuponët ruhen në radhë pa u dërguar.",
+    "en": "Choose “POS offline”, then “Add 5 sales”. Receipts are saved in the queue without being sent."
+  },
+  "demoGuide2": {
+    "sq": "Zgjidhni «ATK pranon kuponët». Kuponët kalojnë nga «Në pritje» në «Duke u dërguar» dhe pastaj «Përfunduar në simulim». Te «Më shumë opsione» mund ta ngadalësoni përgjigjen.",
+    "en": "Choose “ATK accepts receipts”. Receipts move from “Waiting” to “Sending” to “Completed in simulation”. Use “More options” to slow down the response."
+  },
+  "demoGuide3": {
+    "sq": "Zgjidhni «ATK nuk arrihet» dhe shtoni një shitje. POS-i provon përsëri automatikisht. Zgjidhni «ATK pranon kuponët» dhe prisni dërgimin.",
+    "en": "Choose “Cannot reach ATK” and add a sale. The POS retries automatically. Choose “ATK accepts receipts” and wait for delivery."
+  },
+  "demoGuide4": {
+    "sq": "Zgjidhni «Konfirmimi humbet» dhe shtoni një shitje. Pastaj klikoni «Kontrollo kuponin dhe vazhdo». Simuluesi konfirmon se e ka pranuar kuponin, pa e dërguar përsëri.",
+    "en": "Choose “Confirmation lost” and add a sale. Then click “Check receipt and continue”. The simulator confirms it already accepted the receipt, without sending it again."
+  },
+  "demoDisabled": {
+    "sq": "Simuluesi është i çaktivizuar",
+    "en": "Simulator is off"
+  },
+  "demoLive": {
+    "sq": "● Pamja lidhet me POS-in lokal",
+    "en": "● Display connected to local POS"
+  },
+  "demoBrowserOffline": {
+    "sq": "Shfletuesi raporton se është pa lidhje. Radha mund të vazhdojë në POS-in lokal.",
+    "en": "Browser reports offline. The queue may still run in the local POS."
+  },
+  "syncBrowserOffline": {
+    "sq": "Shfletuesi raporton se është pa lidhje",
+    "en": "Browser reports offline"
+  },
+  "demoDisconnected": {
+    "sq": "Nuk ka lidhje me POS-in. Të dhënat nuk po përditësohen.",
+    "en": "Cannot connect to the POS. The display is not updating."
+  },
+  "demoReviewRequired": {
+    "sq": "Kuponi i parë kërkon kontroll",
+    "en": "First receipt needs checking"
+  },
+  "demoPaused": {
+    "sq": "Dërgimi është ndalur",
+    "en": "Sending is paused"
+  },
+  "demoOrdered": {
+    "sq": "Kuponi i parë dërgohet i pari",
+    "en": "First receipt is sent first"
+  },
+  "demoExplainDisabled": {
+    "sq": "Zgjidhni një skenar për të filluar. Kur simuluesi është i çaktivizuar, POS-i i shënon shitjet e simulimit si të përfunduara pa simuluar përgjigje nga ATK.",
+    "en": "Choose a scenario to start. When the simulator is off, the POS marks simulation sales as completed without simulating an ATK response."
+  },
+  "demoExplainOffline": {
+    "sq": "Po simulohet një POS pa internet. Shitjet ruhen, por kuponët nuk dërgohen. Zgjidhni «ATK pranon kuponët» për ta vazhduar dërgimin. Lidhja reale e kompjuterit nuk ndryshon.",
+    "en": "This simulates a POS without internet. Sales are saved, but receipts are not sent. Choose “ATK accepts receipts” to resume sending. Your computer’s actual connection is unchanged."
+  },
+  "demoExplainBlocked": {
+    "sq": "Kuponi i parë duhet kontrolluar para se radha të vazhdojë. Përdorni «Kontrollo kuponin dhe vazhdo» te kuponi më poshtë.",
+    "en": "The first receipt needs checking before the queue can continue. Use “Check receipt and continue” on the receipt below."
+  },
+  "demoExplainSending": {
+    "sq": "POS-i po pret përgjigjen e simuluesit. Kuponi është ruajtur tashmë. Kuponi tjetër do të presë derisa ky të përfundojë.",
+    "en": "The POS is waiting for the simulator’s response. The receipt is already saved. The next receipt waits until this one is completed."
+  },
+  "demoExplainWaiting": {
+    "sq": "POS-i kontrollon radhën çdo 5 sekonda. Kur të mbarojë pritja, provon ta dërgojë kuponin e parë.",
+    "en": "The POS checks the queue every 5 seconds. When the waiting time is over, it tries to send the first receipt."
+  },
+  "demoExplainComplete": {
+    "sq": "Nuk ka kuponë në pritje. Shtoni shitje ose zgjidhni një skenar tjetër.",
+    "en": "No receipts are waiting. Add sales or choose another scenario."
+  },
+  "demoBehind": {
+    "sq": "Pret të përfundojë kuponi",
+    "en": "Waiting for receipt"
+  },
+  "demoOfflineWaiting": {
+    "sq": "Dërgimi është ndalur nga skenari «POS pa internet».",
+    "en": "Sending is paused by the “POS offline” scenario."
+  },
+  "demoRetryAt": {
+    "sq": "Prova e radhës pas:",
+    "en": "Next attempt in:"
+  },
+  "demoStatePending": {
+    "sq": "Në pritje",
+    "en": "Waiting"
+  },
+  "demoStateSending": {
+    "sq": "Duke u dërguar",
+    "en": "Sending"
+  },
+  "demoStateRejected": {
+    "sq": "Refuzuar",
+    "en": "Rejected"
+  },
+  "demoStateAmbiguous": {
+    "sq": "Pa konfirmim",
+    "en": "No confirmation"
+  },
+  "demoStateSimulated": {
+    "sq": "Përfunduar në simulim",
+    "en": "Completed in simulation"
+  },
+  "demoStateAccepted": {
+    "sq": "Pranuar",
+    "en": "Accepted"
+  },
+  "demoAttempts": {
+    "sq": "Prova dërgimi",
+    "en": "Send attempts"
+  },
+  "demoResponseDetails": {
+    "sq": "Detajet teknike",
+    "en": "Technical details"
+  },
+  "demoNoAttempt": {
+    "sq": "Nuk ka ende përgjigje nga serveri.",
+    "en": "No server response yet."
+  },
+  "demoReconcile": {
+    "sq": "Kontrollo kuponin dhe vazhdo",
+    "en": "Check receipt and continue"
+  },
+  "demoCheckResult": {
+    "sq": "Kontrollo kuponin dhe vazhdo",
+    "en": "Check receipt and continue"
+  },
+  "demoTruncated": {
+    "sq": "Shfaqen vetëm 200 kuponët e parë që nuk kanë përfunduar.",
+    "en": "Only the first 200 unfinished receipts are shown."
+  },
+  "demoEmptyQueue": {
+    "sq": "Asnjë kupon në pritje.",
+    "en": "No receipts waiting."
+  },
+  "demoNoCompleted": {
+    "sq": "Ende nuk ka dërgime të përfunduara.",
+    "en": "No completed deliveries yet."
+  },
+  "demoNoEvents": {
+    "sq": "Ende nuk ka veprime për t'u shfaqur.",
+    "en": "No actions to show yet."
+  },
+  "demoReady": {
+    "sq": "Gati për dërgim",
+    "en": "Ready to send"
+  },
+  "demoCreating": {
+    "sq": "Shitje për t'u përfunduar:",
+    "en": "Sales left to complete:"
+  },
+  "demoSalesCreated": {
+    "sq": "Shitjet u ruajtën. Ndiqni radhën më poshtë.",
+    "en": "Sales saved. Follow the queue below."
+  },
+  "demoResumeHelp": {
+    "sq": "Shitjet e mbetura janë ruajtur në këtë skedë. Përdorni «Vazhdo shitjet e mbetura» për t'i përfunduar pa krijuar kuponë të dyfishtë.",
+    "en": "The remaining sales are saved in this tab. Use “Continue remaining sales” to finish them without creating duplicate receipts."
+  },
+  "demoNoProducts": {
+    "sq": "Shtoni artikuj në katalogun e POS-it fillimisht.",
+    "en": "Add products to the POS catalog first."
+  },
+  "demoEventStarted": {
+    "sq": "Dërgimi filloi",
+    "en": "Sending started"
+  },
+  "demoEventCompleted": {
+    "sq": "Kuponi përfundoi në simulim",
+    "en": "Receipt completed in simulation"
+  },
+  "demoEventPending": {
+    "sq": "Kuponi mbeti në pritje për një provë tjetër",
+    "en": "Receipt is waiting for another attempt"
+  },
+  "demoEventRejected": {
+    "sq": "Kuponi u refuzua",
+    "en": "Receipt was rejected"
+  },
+  "demoEventAmbiguous": {
+    "sq": "POS-i nuk mori konfirmim të pranimit",
+    "en": "POS did not get confirmation of acceptance"
+  },
+  "demoEventConfigured": {
+    "sq": "Cilësimet e simuluesit u ndryshuan",
+    "en": "Simulator settings changed"
+  },
+  "demoEventReceived": {
+    "sq": "Simuluesi e pranoi kuponin",
+    "en": "Simulator accepted the receipt"
+  },
+  "demoEventReconciled": {
+    "sq": "U kontrollua nëse simuluesi e kishte pranuar kuponin",
+    "en": "Checked whether the simulator had accepted the receipt"
+  },
+  "demoEventResultChecked": {
+    "sq": "U kontrollua nëse simuluesi e kishte pranuar kuponin",
+    "en": "Checked whether the simulator had accepted the receipt"
+  },
+  "demoEventConnection": {
+    "sq": "Cilësimi i lidhjes u ndryshua",
+    "en": "Connection setting changed"
+  },
+  "demoEventReview": {
+    "sq": "Kuponi u lejua për një provë tjetër",
+    "en": "Receipt was allowed another attempt"
+  },
+  "The ATK demonstration is available only in Simulation.": {
+    "sq": "Simuluesi i ATK-së hapet vetëm në mënyrën Simulation.",
+    "en": "The ATK simulator is only available in Simulation mode."
+  },
+  "The ATK simulation is available only in Simulation.": {
+    "sq": "Simuluesi i ATK-së hapet vetëm në mënyrën Simulation.",
+    "en": "The ATK simulator is only available in Simulation mode."
+  },
+  "Finish the delivery queue before disabling the ATK demonstration.": {
+    "sq": "Prisni të përfundojnë të gjithë kuponët para se ta mbyllni simuluesin.",
+    "en": "Wait until all receipts are completed before turning off the simulator."
+  },
+  "Finish the delivery queue before disabling the ATK simulation.": {
+    "sq": "Prisni të përfundojnë të gjithë kuponët para se ta mbyllni simuluesin.",
+    "en": "Wait until all receipts are completed before turning off the simulator."
+  },
+  "Enable the ATK demonstration first.": {
+    "sq": "Zgjidhni një skenar për ta aktivizuar simuluesin fillimisht.",
+    "en": "Choose a scenario to turn on the simulator first."
+  },
+  "Enable the ATK simulation first.": {
+    "sq": "Zgjidhni një skenar për ta aktivizuar simuluesin fillimisht.",
+    "en": "Choose a scenario to turn on the simulator first."
+  },
+  "Only a blocked mock delivery can be reconciled here.": {
+    "sq": "Këtu mund të kontrolloni vetëm kuponët e simuluesit që janë refuzuar ose kanë mbetur pa konfirmim.",
+    "en": "You can only check simulator receipts that were rejected or have no confirmation."
+  },
+  "Only a blocked mock delivery can be checked here.": {
+    "sq": "Këtu mund të kontrolloni vetëm kuponët e simuluesit që janë refuzuar ose kanë mbetur pa konfirmim.",
+    "en": "You can only check simulator receipts that were rejected or have no confirmation."
+  },
+  "Invalid mock ATK scenario or delay.": {
+    "sq": "Zgjidhni një skenar dhe një kohë pritjeje nga opsionet e simuluesit.",
+    "en": "Choose a scenario and a response time from the simulator options."
+  },
+  "Invalid mock ATK scenario or response delay.": {
+    "sq": "Skenari i simuluar i ATK-së ose vonesa e përgjigjes nuk është e vlefshme.",
+    "en": "Invalid mock ATK scenario or response delay."
+  },
+  "Mock ATK received different content for the same receipt.": {
+    "sq": "Të dhënat e këtij kuponi nuk përputhen me ato që ka ruajtur simuluesi.",
+    "en": "This receipt’s details do not match the copy saved by the simulator."
+  },
+  "demoChoosePreset": {
+    "sq": "1. Zgjidhni çfarë ndodh",
+    "en": "1. Choose what happens"
+  },
+  "demoPresetOffline": {
+    "sq": "POS pa internet",
+    "en": "POS offline"
+  },
+  "demoPresetAccept": {
+    "sq": "ATK pranon kuponët",
+    "en": "ATK accepts receipts"
+  },
+  "demoPresetReject": {
+    "sq": "ATK refuzon kuponët",
+    "en": "ATK rejects receipts"
+  },
+  "demoPresetUnavailable": {
+    "sq": "ATK nuk arrihet",
+    "en": "Cannot reach ATK"
+  },
+  "demoPresetLostResponse": {
+    "sq": "Konfirmimi humbet",
+    "en": "Confirmation lost"
+  },
+  "demoPresetHelp": {
+    "sq": "Çdo buton aktivizon një situatë të simuluar. «POS pa internet» ndalon dërgimin; butonat e tjerë e rikthejnë lidhjen e simuluar. Një dërgim i nisur mund të përfundojë me skenarin e mëparshëm.",
+    "en": "Each button selects a simulated situation. “POS offline” pauses sending; the other buttons restore the simulated connection. A send already in progress may finish under the previous scenario."
+  },
+  "demoAdvanced": {
+    "sq": "Më shumë opsione",
+    "en": "More options"
+  },
+  "queueRecoveryTitle": {
+    "sq": "Kuponët në pritje",
+    "en": "Receipts waiting"
+  },
+  "queueRecoveryClear": {
+    "sq": "Nuk ka kuponë që presin dërgimin.",
+    "en": "No receipts are waiting for delivery."
+  },
+  "queueRecoveryUnknown": {
+    "sq": "Nuk dihet nëse ky kupon është pranuar. Hapeni dhe kontrolloni rezultatin para se ta dërgoni përsëri. Kuponët pas tij presin.",
+    "en": "It is not known whether this receipt was accepted. Open it and check the result before sending it again. Later receipts are waiting."
+  },
+  "queueRecoveryRejected": {
+    "sq": "Ky kupon është refuzuar. Hapeni për të parë arsyen. Dërgimi automatik i tij dhe i kuponëve pas tij është ndalur.",
+    "en": "This receipt was rejected. Open it to see why. Automatic sending is paused for this receipt and those behind it."
+  },
+  "queueRecoverySending": {
+    "sq": "Kuponi po dërgohet. Prisni përgjigjen.",
+    "en": "The receipt is being sent. Wait for the response."
+  },
+  "queueRecoveryPaused": {
+    "sq": "Dërgimi është ndalur manualisht. Klikoni «Vazhdo dërgimin». Nëse kuponi i parë është refuzuar ose pa konfirmim, duhet kontrolluar veçmas.",
+    "en": "Sending was paused manually. Click “Resume sending”. If the first receipt was rejected or has no confirmation, it needs a separate check."
+  },
+  "queueRecoveryPending": {
+    "sq": "Kuponi është ruajtur. POS-i do të provojë ta dërgojë kur të mbarojë pritja.",
+    "en": "The receipt is saved. The POS will try to send it when the waiting time is over."
+  },
+  "queueOldestAge": {
+    "sq": "Koha nga lëshimi",
+    "en": "Time since issue"
+  },
+  "queueNextRetry": {
+    "sq": "Prova e radhës pas",
+    "en": "Next attempt in"
+  },
+  "queueReviewReceipt": {
+    "sq": "Hap kuponin",
+    "en": "Open receipt"
+  },
+  "queueMockRecovery": {
+    "sq": "Hapni «Simuluesi i ATK-së» si menaxher dhe klikoni «Kontrollo kuponin dhe vazhdo». Nëse simuluesi e ka pranuar, kuponi përfundon pa u dërguar përsëri. Përndryshe, kthehet në pritje për dërgim.",
+    "en": "Open “ATK simulator” as a manager and click “Check receipt and continue”. If the simulator already accepted it, the receipt completes without being sent again. Otherwise, it returns to the queue for another attempt."
+  },
+  "queueOfficialRecovery": {
+    "sq": "Përgjigjja e munguar nuk dëshmon refuzim. Lejoni riprovimin vetëm kur provat ose udhëzimi zyrtar i ATK-së konfirmojnë se është i sigurt. Shënoni referencën dhe arsyen. Ky veprim nuk e verifikon automatikisht pranimin në ATK.",
+    "en": "A missing response does not prove rejection. Authorize a retry only when official ATK evidence or instructions establish that it is safe. Record the reference and reason. This action does not automatically verify ATK acceptance."
+  },
+  "queueRetryCheck": {
+    "sq": "Radha u kontrollua. Shihni gjendjen te «Kuponët në pritje».",
+    "en": "Queue checked. See “Receipts waiting” for the current status."
+  },
+  "demoEventInterrupted": {
+    "sq": "Dërgimi u ndërpre; rezultati duhet kontrolluar",
+    "en": "Sending was interrupted; the result needs checking"
+  },
+  "Use the demonstration controls to check the mock ledger before retrying.": {
+    "sq": "Hapni «Simuluesi i ATK-së» dhe përdorni «Kontrollo kuponin dhe vazhdo» para një dërgimi tjetër.",
+    "en": "Open “ATK simulator” and use “Check receipt and continue” before another send."
+  },
+  "Use the simulation controls to check the mock results before retrying.": {
+    "sq": "Hapni «Simuluesi i ATK-së» dhe përdorni «Kontrollo kuponin dhe vazhdo» para një dërgimi tjetër.",
+    "en": "Open “ATK simulator” and use “Check receipt and continue” before another send."
+  },
+  "demoSimulator": {
+    "sq": "Simuluesi",
+    "en": "Simulator"
+  },
+  "demoFlowLabel": {
+    "sq": "Rruga e kuponit nga POS-i te simuluesi i ATK-së",
+    "en": "Receipt flow from POS to the ATK simulator"
+  },
+  "demoCountsHelp": {
+    "sq": "Numrat përfshijnë të gjithë kuponët e këtij simulimi, edhe ata nga përdorimet e mëparshme.",
+    "en": "Counts include all receipts in this simulation, including earlier sessions."
+  },
+  "demoReconcileHelp": {
+    "sq": "Ky veprim kontrollon nëse simuluesi e ka pranuar kuponin. Nëse po, kuponi përfundon pa ridërgim. Nëse jo, POS-i do të provojë ta dërgojë përsëri.",
+    "en": "This checks whether the simulator already accepted the receipt. If yes, it completes without another send. If not, the POS will try sending it again."
+  },
+  "demoExplainRejected": {
+    "sq": "Simuluesi e refuzoi kuponin e parë, ndaj radha është ndalur. Zgjidhni «ATK pranon kuponët», pastaj klikoni «Kontrollo kuponin dhe vazhdo» te ai kupon.",
+    "en": "The simulator rejected the first receipt, so the queue has stopped. Choose “ATK accepts receipts”, then click “Check receipt and continue” on that receipt."
+  },
+  "demoExplainUnknown": {
+    "sq": "POS-i nuk ka konfirmim nëse kuponi i parë është pranuar. Dërgimi është ndalur që të mos dërgohet përsëri pa kontroll. Klikoni «Kontrollo kuponin dhe vazhdo».",
+    "en": "The POS has no confirmation that the first receipt was accepted. Sending is paused so it is not sent again without checking. Click “Check receipt and continue”."
+  },
+  "demoRejectedHelp": {
+    "sq": "Ky kupon u refuzua. Zgjidhni «ATK pranon kuponët», pastaj kontrollojeni për ta provuar përsëri.",
+    "en": "This receipt was rejected. Choose “ATK accepts receipts”, then check the receipt to try again."
+  },
+  "demoUnknownHelp": {
+    "sq": "Pranimi nuk është konfirmuar. Kontrolloni nëse simuluesi e ka ruajtur para një dërgimi tjetër.",
+    "en": "Acceptance is not confirmed. Check whether the simulator saved it before another send."
+  },
+  "demoSendingHelp": {
+    "sq": "Po pritet përgjigjja e simuluesit.",
+    "en": "Waiting for the simulator’s response."
+  },
+  "demoCompletedHelp": {
+    "sq": "Ky kupon ka përfunduar dhe nuk pret dërgim tjetër.",
+    "en": "This receipt is completed and is not waiting for another send."
+  },
+  "demoGuideReject": {
+    "sq": "Zgjidhni «ATK refuzon kuponët» dhe shtoni një shitje. Radha ndalet te ky kupon. Zgjidhni «ATK pranon kuponët», pastaj «Kontrollo kuponin dhe vazhdo» për ta provuar përsëri.",
+    "en": "Choose “ATK rejects receipts” and add a sale. The queue stops at that receipt. Choose “ATK accepts receipts”, then “Check receipt and continue” to try again."
+  },
+  "demoServerErrorHelp": {
+    "sq": "Gabimi 503 nuk konfirmon nëse kuponi është pranuar. POS-i ndalon dërgimin dhe kërkon kontroll, ashtu si kur mungon konfirmimi.",
+    "en": "A 503 error does not confirm whether the receipt was accepted. The POS pauses sending and requires a check, just as it does when confirmation is missing."
+  },
+  "syncPaused": {
+    "sq": "Dërgimi është ndalur",
+    "en": "Sending paused"
+  },
+  "syncNeedsCheck": {
+    "sq": "Kuponi kërkon kontroll",
+    "en": "Receipt needs checking"
+  },
+  "syncSending": {
+    "sq": "Duke dërguar kuponët",
+    "en": "Sending receipts"
+  },
+  "syncWaiting": {
+    "sq": "Kuponë në pritje",
+    "en": "Receipts waiting"
+  },
+  "demoEndHelp": {
+    "sq": "Për ta mbyllur simuluesin, zgjidhni «ATK pranon kuponët» dhe prisni të përfundojë radha. Për kuponët e refuzuar ose pa konfirmim, përdorni «Kontrollo kuponin dhe vazhdo». Kuponët e ruajtur nuk fshihen.",
+    "en": "To turn off the simulator, choose “ATK accepts receipts” and let the queue finish. For rejected receipts or missing confirmations, use “Check receipt and continue”. Saved receipts are kept."
   }
 }

@@ -41,7 +41,7 @@ public sealed class WindowsPrinter : IReceiptPrinter
         const int width = 576;
         using var bitmap = RenderBitmap(r, copy, offline);
         using var output = new MemoryStream(); output.Write([0x1b, 0x40]);
-        // Raster chunks avoid firmware limits on tall receipts. Text is rasterized for Albanian/Serbian accents.
+        // Raster chunks avoid firmware limits on tall receipts. Text is rasterized for Albanian/English accents.
         for (var top = 0; top < bitmap.Height; top += 256)
         {
             var height = Math.Min(256, bitmap.Height - top); var rowBytes = width / 8;

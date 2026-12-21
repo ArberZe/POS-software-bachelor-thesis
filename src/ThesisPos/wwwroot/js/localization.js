@@ -12,7 +12,7 @@ window.PosI18n = (() => {
         document.documentElement.lang = language;
     }
     document.getElementById('language')?.addEventListener('change', event => {
-        language = settings.showLanguageSelector && event.target.value === 'sr' ? 'sr' : 'sq';
+        language = settings.showLanguageSelector && event.target.value === 'en' ? 'en' : 'sq';
         document.cookie = 'LevaSef.Language=' + language + '; Path=/; Max-Age=31536000; SameSite=Strict';
         apply();
         document.dispatchEvent(new CustomEvent('pos-language-changed', { detail: language }));

@@ -20,7 +20,7 @@ public sealed class CertificateStore(SecretStore secrets, RuntimeOptions runtime
             if (!secrets.Exists("simulation-signing")) { using var created = ECDsa.Create(ECCurve.NamedCurves.nistP256); secrets.Write("simulation-signing", created.ExportPkcs8PrivateKey()); }
             var local = ECDsa.Create(); local.ImportPkcs8PrivateKey(secrets.Read("simulation-signing"), out _); return local;
         }
-        var identity = Identity ?? throw new RuleException("Regjistroni certifikatën TEST / Registrujte TEST sertifikat.");
+        var identity = Identity ?? throw new RuleException("Regjistroni certifikatën TEST");
         if (identity.Environment != runtime.Mode || identity.Nui != config.Nui || identity.Branch != config.BranchId || identity.Pos != config.PosId || identity.Application != config.ApplicationId) throw new RuleException("Certificate identity/environment mismatch.");
         var key = ECDsa.Create();
         try { key.ImportPkcs8PrivateKey(secrets.Read(identity.KeyName), out _); using var cert = X509Certificate2.CreateFromPem(identity.CertificatePem); Validate(cert, key, config, clock.UtcNow); return key; }

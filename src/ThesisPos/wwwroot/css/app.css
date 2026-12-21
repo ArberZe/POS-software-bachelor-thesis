@@ -1,4 +1,5 @@
 @charset "UTF-8";
+.demo-launch{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;font-size:12px;font-weight:600;background:#edf5d9}
   
 :root{
   color-scheme:light;
@@ -253,7 +254,8 @@ kbd{
   align-items:center;
   gap:16px}
 .top-actions select{
-  width:78px;
+  width:96px;
+  flex-shrink:0;
   font-size:12px}
 .top-actions label{
   margin:0}
@@ -1220,7 +1222,7 @@ to{
 .catalog-count{
   display:none}
 .top-actions select{
-  width:72px}
+  width:96px}
 .app-footer{
   padding:7px 20px}
 .basket-column-head,.basket-row{

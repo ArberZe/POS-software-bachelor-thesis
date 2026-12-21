@@ -33,8 +33,8 @@ public sealed class ReceiptRenderer
         if (s.Merchant.VatRegistered) Add(T("receiptVatNumber"), Content(s.Merchant.VatNumber));
         Gap();
         Add(T(s.Environment == "Simulation" ? "SIMULIM — JO KUPON FISKAL" : "TEST — JO PËR SHITJE REALE"), style: "notice");
-        Add(T(copy ? "KOPJE E KUPONIT" : "ORIGJINAL / ORIGINAL"), style: "notice");
-        Add(T(s.Type == 1 ? "SHITJE / PRODAJA" : s.Type == 2 ? "ANULIM / STORNO" : "KTHIM MALLI / POVRAĆAJ"), style: "center");
+        Add(T(copy ? "KOPJE E KUPONIT" : "ORIGJINAL"), style: "notice");
+        Add(T(s.Type == 1 ? "SHITJE" : s.Type == 2 ? "ANULIM" : "KTHIM MALLI"), style: "center");
         if (offline) Add(T("OFFLINE"), style: "notice");
         Gap();
         Add(s.OperatorId.ToString("D4", CultureInfo.InvariantCulture), T("receiptOperator"));

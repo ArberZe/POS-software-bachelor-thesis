@@ -8,12 +8,12 @@ namespace ThesisPos.Fiscal;
 
 public sealed record TransportResult(string State, string Response, string TransactionNo = "");
 public interface IAtkTransport { Task<TransportResult> Send(Receipt receipt, CancellationToken token); }
-public sealed class AtkTransport(IHttpClientFactory clients, RuntimeOptions runtime) : IAtkTransport
+public sealed class AtkTransport(IHttpClientFactory clients, RuntimeOptions runtime, MockAtkService mock) : IAtkTransport
 {
     public const string TestUrl = "https://fiskalizimi-test.atk-ks.org/";
     public async Task<TransportResult> Send(Receipt receipt, CancellationToken token)
     {
-        if (runtime.Simulation) return new("Simulated", "LOCAL SIMULATION: no request sent to ATK; no ATK acknowledgement.");
+        if (runtime.Simulation) return await mock.Send(receipt, token);
         if (Json.Read<ReceiptSnapshot>(receipt.Snapshot).Environment != "Test") throw new RuleException("Simulation data cannot be sent to ATK.");
         try
         {

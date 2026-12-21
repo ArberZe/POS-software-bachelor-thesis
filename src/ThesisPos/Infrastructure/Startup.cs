@@ -21,7 +21,7 @@ public static class Startup
         await connection.CloseAsync();
         // Only hardcoded SQL identifiers are interpolated below.
 #pragma warning disable EF1002
-        foreach (var table in new[] { "Receipts", "Audit", "Collections", "Orders" })
+        foreach (var table in new[] { "Receipts", "Audit", "Collections", "Orders", "StockMovements", "SupplierPayments", "CashEntries" })
             foreach (var op in new[] { "UPDATE", "DELETE" }) await db.Database.ExecuteSqlRawAsync($"CREATE TRIGGER IF NOT EXISTS immutable_{table}_{op} BEFORE {op} ON {table} BEGIN SELECT RAISE(ABORT, 'append-only fiscal record'); END;");
 #pragma warning restore EF1002
         await continuity.Check(db);
@@ -35,7 +35,7 @@ public static class Startup
             AtomicFile.Write(Path.Combine(runtime.DataPath, "initial-login.txt"), System.Text.Encoding.UTF8.GetBytes("ThesisPOS " + runtime.Mode + "\nUsername: admin\nPassword: " + password + "\nChange this password in Operators, then delete this file.\n"));
             await audit.Add(db, "system", "InitialAdministratorCreated", "Initial credential stored in the ACL-restricted data folder.");
         }
-        foreach (var row in await db.Deliveries.Where(x => x.State == "Sending").ToListAsync()) { row.State = "Ambiguous"; row.Response = "Restart during transmission. Reconcile official receipt status before retry."; }
+        await services.GetRequiredService<DeliveryQueue>().RecoverInterrupted(db);
         foreach (var row in await db.Deliveries.Where(x => x.PrintState == "Printing").ToListAsync()) row.PrintState = "Uncertain";
         await audit.Add(db, "system", "ApplicationStarted", Json.Write(new { runtime.Version, runtime.Mode, os = Environment.OSVersion.ToString(), continuity.BlockReason }));
         await db.SaveChangesAsync();

@@ -3,6 +3,7 @@ using System.Security.Cryptography;
 using System.Text;
 using ThesisPos.Domain;
 using ThesisPos.Infrastructure;
+using ThesisPos.Inventory;
 using Microsoft.EntityFrameworkCore;
 
 namespace ThesisPos.Fiscal;
@@ -59,7 +60,7 @@ public sealed class Issuance(IDbContextFactory<FiscalDb> factory, WriteGate gate
             await using var db = await factory.CreateDbContextAsync(); await using var tx = await db.Database.BeginTransactionAsync();
             var hash = Hash(command, operatorId); var existing = await Existing(db, command.CommandId, hash); if (existing != null) return existing;
             var (_, user) = await Ready(db, operatorId);
-            if (user.Role != "Manager") throw new RuleException("Korrigjimet kërkojnë menaxher / Ispravke zahtevaju menadžera.");
+            if (user.Role != "Manager") throw new RuleException("Korrigjimet kërkojnë menaxher");
             if (command.Type is not (2 or 3) || string.IsNullOrWhiteSpace(command.Reason) || command.Reason.Length > 500) throw new RuleException("Choose cancellation/return and enter a reason.");
             var original = await db.Receipts.FindAsync(command.OriginalId) ?? throw new RuleException("Original receipt not found.");
             if (original.Type != 1 || original.OrderId != null) throw new RuleException("Only ordinary sales can be corrected here. Order correction requires a reviewed fiscal treatment.");
@@ -82,7 +83,7 @@ public sealed class Issuance(IDbContextFactory<FiscalDb> factory, WriteGate gate
             var gross = result.Sum(x => x.GrossCents); var payments = new List<Tender> { new(command.RefundMethod, gross / 100m, gross / 100m) };
             Calculations.ValidatePayments(payments, gross);
             var originalInfo = new OriginalReceiptInfo(original.Id, original.VerificationNo, snapshot.LocalTime, snapshot.Lines, original.GrossCents, original.GrossCents - corrections.Sum(x => x.GrossCents) - gross);
-            var r = await Commit(db, command.CommandId, hash, snapshot.Merchant, user, result, payments, command.Type, original.Id, command.Reason.Trim(), snapshot.SubtotalDiscountPercent, command.Offline, null, null, null, "Correction", originalInfo);
+            var r = await Commit(db, command.CommandId, hash, snapshot.Merchant, user, result, payments, command.Type, original.Id, command.Reason.Trim(), snapshot.SubtotalDiscountPercent, command.Offline, null, null, null, "Correction", originalInfo, command.Restock);
             await tx.CommitAsync(); Advance(r); return r;
         }
         finally { gate.Mutex.Release(); }
@@ -103,7 +104,14 @@ public sealed class Issuance(IDbContextFactory<FiscalDb> factory, WriteGate gate
         if (!runtime.Simulation && await db.Value("clockChecked") is not { Length: > 0 }) throw new RuleException("Verify time against the ATK server from Settings before TEST issuance.");
         return (config, user);
     }
-    private static string Hash<T>(T command, int actor) => Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(Json.Write(new { command, actor }))));
+    private static string Hash<T>(T command, int actor)
+    {
+        // Preserve identifiers for correction requests saved before stock tracking was added.
+        object? payload = command is CorrectionCommand { Restock: false } c
+            ? new { c.CommandId, c.OriginalId, c.Type, c.Reason, c.Quantities, c.RefundMethod, c.Offline }
+            : command;
+        return Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(Json.Write(new { command = payload, actor }))));
+    }
     private static async Task<Receipt?> Existing(FiscalDb db, string command, string hash)
     {
         if (!Guid.TryParse(command, out _)) throw new RuleException("A stable command UUID is required.");
@@ -111,7 +119,7 @@ public sealed class Issuance(IDbContextFactory<FiscalDb> factory, WriteGate gate
         if (old != null && old.CommandHash != hash) throw new RuleException("Command ID was already used with different contents.");
         return old;
     }
-    private async Task<Receipt> Commit(FiscalDb db, string command, string commandHash, MerchantConfig config, Operator user, List<FiscalLine> lines, List<Tender> payments, int type, long? reference, string reason, decimal discount, bool offline, string? paper, long? paperTime, string? order, string timing, OriginalReceiptInfo? original = null)
+    private async Task<Receipt> Commit(FiscalDb db, string command, string commandHash, MerchantConfig config, Operator user, List<FiscalLine> lines, List<Tender> payments, int type, long? reference, string reason, decimal discount, bool offline, string? paper, long? paperTime, string? order, string timing, OriginalReceiptInfo? original = null, bool restock = false)
     {
         var now = clock.UtcNow; var local = KosovoTime.Local(now); var day = local.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
         var id = checked((await db.Receipts.MaxAsync(x => (long?)x.Id) ?? 0) + 1);
@@ -124,6 +132,8 @@ public sealed class Issuance(IDbContextFactory<FiscalDb> factory, WriteGate gate
         var r = new Receipt { Id = id, CommandId = command, CommandHash = commandHash, VerificationNo = verification, IssuedUnix = s.IssuedUnix, LocalDate = day, DailyNumber = daily, OperatorId = user.Id, Type = type, ReferenceId = reference, GrossCents = total, TaxCents = tax, Snapshot = Json.Write(s), PosPayload = signed.PosPayload, PosSignature = signed.PosSignature, CitizenPayload = signed.CitizenPayload, CitizenSignature = signed.CitizenSignature, PublicKey = signed.PublicKey, PaperSerial = paper, OrderId = order };
         r.SnapshotMac = secrets.Mac(r.Snapshot + "|" + r.PosPayload + "|" + r.PosSignature + "|" + r.CitizenPayload + "|" + r.CitizenSignature);
         db.Receipts.Add(r); db.Deliveries.Add(new Delivery { ReceiptId = id, OriginalOffline = offline ? true : null });
+        await InventoryService.ApplyReceipt(db, r, lines, restock, user.Username);
+        await ShiftService.RecordReceipt(db, r, payments);
         if (offline && await db.Value("outageStart") == null) await db.Put("outageStart", now.ToUnixTimeSeconds().ToString());
         await audit.Add(db, user.Username, type == 1 ? "IssueSale" : type == 2 ? "Cancel" : "Return", Json.Write(new { id, reference, reason, total, timing, verification }));
         await db.SaveChangesAsync(); return r;

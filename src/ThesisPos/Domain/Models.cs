@@ -31,10 +31,10 @@ public sealed record MerchantConfig
     public string RegisterIdentifier => $"{BranchId}-{Nui}-{PosId}";
     public void Validate()
     {
-        if (string.IsNullOrWhiteSpace(LegalName) || string.IsNullOrWhiteSpace(Address) || string.IsNullOrWhiteSpace(BranchAddress)) throw new RuleException("Plotësoni emrin dhe adresat / Unesite naziv i adrese.");
+        if (string.IsNullOrWhiteSpace(LegalName) || string.IsNullOrWhiteSpace(Address) || string.IsNullOrWhiteSpace(BranchAddress)) throw new RuleException("Plotësoni emrin dhe adresat");
         foreach (var value in new[] { Nui, BranchId, PosId, ApplicationId })
             if (!ulong.TryParse(value, out var id) || id == 0 || value.Any(c => c < '0' || c > '9')) throw new RuleException("NUI, njësia, POS dhe aplikacioni duhet të jenë numra pozitivë.");
-        if (VatRegistered && string.IsNullOrWhiteSpace(VatNumber)) throw new RuleException("Mungon numri i TVSH-së / Nedostaje PDV broj.");
+        if (VatRegistered && string.IsNullOrWhiteSpace(VatNumber)) throw new RuleException("Mungon numri i TVSH-së");
         if (SignatureFormat is not ("P1363" or "DER")) throw new RuleException("Invalid signature format.");
         if (new[] { LegalName, TradeName, Address, BranchAddress, DeveloperName, MaintainerName, SupportContact }.Any(x => x.Length > 300)) throw new RuleException("Text is too long.");
     }
@@ -141,7 +141,7 @@ public sealed record CheckoutCommand(string CommandId, List<DraftLine> Lines, Li
     decimal SubtotalDiscountPercent = 0, bool Offline = false, string? PaperSerial = null,
     long? PaperIssuedUnix = null, string? OrderId = null, decimal? OrderAmount = null);
 public sealed record CorrectionCommand(string CommandId, long OriginalId, int Type, string Reason,
-    Dictionary<int, decimal> Quantities, string RefundMethod = "Cash", bool Offline = false);
+    Dictionary<int, decimal> Quantities, string RefundMethod = "Cash", bool Offline = false, bool Restock = false);
 public sealed record FiscalLine(int LineId, int ProductId, string Name, string Unit, string Category, string TaxCode,
     decimal Rate, decimal UnitPrice, decimal Quantity, decimal DiscountPercent, long BeforeCents, long GrossCents, long TaxCents);
 public sealed record TaxTotal(string Code, decimal Rate, long GrossCents, long NetCents, long TaxCents);

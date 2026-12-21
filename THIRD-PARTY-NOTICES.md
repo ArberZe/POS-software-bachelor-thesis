@@ -1,5 +1,14 @@
 # Third-party notices — ThesisPOS
 
+## Local invoice reading
+
+- Tesseract .NET wrapper 5.2.0: Apache-2.0, https://github.com/charlesw/tesseract. Includes native Tesseract/Leptonica components and their upstream notices in the NuGet distribution.
+- PDFtoImage 6.1.0: MIT, https://github.com/sungaila/PDFtoImage. Uses PDFium (BSD-style) and SkiaSharp (MIT with native Skia notices); dependency versions are recorded in `packages.lock.json` and their notices in the NuGet distributions.
+- PdfPig 0.1.16: Apache-2.0, https://github.com/UglyToad/PdfPig. Reads embedded PDF text and word positions before using OCR.
+- Albanian and English OCR data: Apache-2.0, https://github.com/tesseract-ocr/tessdata_best/tree/e12c65a915945e4c28e237a9b52bc4a8f39a0cec. The models and upstream license are retained in `src/ThesisPos/Inventory/tessdata`.
+
+## Existing dependencies
+
 Dependencies are pinned in NuGet lock files. This inventory includes build-time dependencies as well as deployed runtime components. Package authors retain their respective rights. Package and .NET runtime license texts and notices are retained under docs/licenses. Supplemental upstream license provenance is recorded in docs/licenses/upstream-manifest.json.
 
 | Package | Version | Declared license | Project / license reference |
@@ -22,7 +31,6 @@ Dependencies are pinned in NuGet lock files. This inventory includes build-time 
 | Microsoft.EntityFrameworkCore.Sqlite.Core | 10.0.15 | MIT | https://docs.microsoft.com/ef/core/ |
 | Microsoft.EntityFrameworkCore | 10.0.15 | MIT | https://docs.microsoft.com/ef/core/ |
 | Microsoft.Extensions.DependencyModel | 10.0.15 | MIT | https://dot.net/ |
-| Microsoft.Extensions.Hosting.WindowsServices | 10.0.15 | MIT | https://dot.net/ |
 | Microsoft.VisualStudio.SolutionPersistence | 1.0.52 | MIT | https://github.com/microsoft/vs-solutionpersistence |
 | Microsoft.Win32.SystemEvents | 10.0.15 | MIT | https://dot.net/ |
 | Mono.TextTemplating | 3.0.0 | MIT | https://github.com/mono/t4 |
@@ -43,7 +51,6 @@ Dependencies are pinned in NuGet lock files. This inventory includes build-time 
 | System.Drawing.Common | 10.0.15 | MIT | https://github.com/dotnet/winforms |
 | System.Security.Cryptography.Pkcs | 10.0.15 | MIT | https://dot.net/ |
 | System.Security.Cryptography.ProtectedData | 10.0.15 | MIT | https://dot.net/ |
-| System.ServiceProcess.ServiceController | 10.0.15 | MIT | https://dot.net/ |
 
 ## ATK reference
 The pinned schema/reference is MIT licensed. Copyright and full terms: docs/licenses/ATK-reference-LICENSE.txt. Commit: 97366ef31ab1c6b4ebd9326647250d0230ed2cef.

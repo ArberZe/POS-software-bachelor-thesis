@@ -1,0 +1,2594 @@
+{
+  "title": "150 everyday Kosovo market products — thesis demonstration snapshot",
+  "source": "Viva Fresh public Kosovo online shop, organization/store 9",
+  "retrievedAt": "2026-12-13T12:25:25.853204+00:00",
+  "currency": "EUR",
+  "notes": [
+    "Retailer final prices at retrieval, including promotions; demonstration snapshot, not a promise of current retail prices.",
+    "VAT percentages are copied from retailer product data, not independently certified tax classifications. D=8%, E=18%; existing application fiscal code tables are unchanged.",
+    "Barcode values come from retailer data. Short codes are retailer PLUs/internal identifiers, not manufacturer EANs.",
+    "CP sells one listed package; KGN sells per kilogram. No stock quantities or product images are imported.",
+    "Existing products and signed receipts must not be overwritten. Simulation-only import."
+  ],
+  "sourceUrls": [
+    "https://online.vivafresh.shop/bestSoldProducts",
+    "https://online.vivafresh.shop/categories?lvl2=1",
+    "https://online.vivafresh.shop/categories?lvl2=2",
+    "https://online.vivafresh.shop/categories?lvl2=14",
+    "https://online.vivafresh.shop/categories?lvl2=21",
+    "https://online.vivafresh.shop/categories?lvl2=25",
+    "https://online.vivafresh.shop/categories?lvl2=37",
+    "https://online.vivafresh.shop/categories?lvl2=38",
+    "https://online.vivafresh.shop/categories?lvl2=39",
+    "https://online.vivafresh.shop/categories?lvl2=40",
+    "https://online.vivafresh.shop/categories?lvl2=54",
+    "https://online.vivafresh.shop/categories?lvl2=56",
+    "https://online.vivafresh.shop/categories?lvl2=66",
+    "https://online.vivafresh.shop/categories?lvl2=69",
+    "https://online.vivafresh.shop/categories?lvl2=71",
+    "https://online.vivafresh.shop/categories?lvl2=85",
+    "https://online.vivafresh.shop/categories?lvl2=86",
+    "https://online.vivafresh.shop/categories?lvl2=105",
+    "https://online.vivafresh.shop/categories?lvl2=106",
+    "https://online.vivafresh.shop/categories?lvl2=113",
+    "https://online.vivafresh.shop/categories?lvl2=117",
+    "https://online.vivafresh.shop/categories?lvl2=118",
+    "https://online.vivafresh.shop/categories?lvl2=119",
+    "https://online.vivafresh.shop/categories?lvl2=123",
+    "https://online.vivafresh.shop/categories?lvl2=124",
+    "https://online.vivafresh.shop/categories?lvl2=125",
+    "https://online.vivafresh.shop/categories?lvl2=127"
+  ],
+  "products": [
+    {
+      "barcode": "3830055970013",
+      "name": "Birre Peja kanaqe 0.5L",
+      "price": 0.69,
+      "unit": "CP",
+      "category": "PAL",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=107",
+        "retailerProductId": 107,
+        "retailerCategory": "Birre",
+        "regularPrice": 0.95,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3838975567108",
+      "name": "Pashtete pule Argeta 95gr",
+      "price": 1.05,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=331463",
+        "retailerProductId": 331463,
+        "retailerCategory": "Pashtet",
+        "regularPrice": 1.05,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "5319990569073",
+      "name": "Qumesht Alpi 3.2% 1L",
+      "price": 0.89,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=51802896",
+        "retailerProductId": 51802896,
+        "retailerCategory": null,
+        "regularPrice": 1.15,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3838800040578",
+      "name": "Qumësht Alpsko 3.5% 1L",
+      "price": 1.42,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=395",
+        "retailerProductId": 395,
+        "retailerCategory": "Qumesht",
+        "regularPrice": 1.42,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3906703950956",
+      "name": "Krem Banane Italianno 32 copë / 17gr",
+      "price": 0.1,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=41945032",
+        "retailerProductId": 41945032,
+        "retailerCategory": null,
+        "regularPrice": 0.1,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3899001000020",
+      "name": "Birre Nikshiq kanaqe 0.5L",
+      "price": 0.65,
+      "unit": "CP",
+      "category": "PAL",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=105",
+        "retailerProductId": 105,
+        "retailerCategory": "Birre",
+        "regularPrice": 0.99,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3856028503743",
+      "name": "Uje natyral Jana 1.5L",
+      "price": 0.55,
+      "unit": "CP",
+      "category": "PJA",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1162211",
+        "retailerProductId": 1162211,
+        "retailerCategory": "Uje",
+        "regularPrice": 0.55,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3900386780008",
+      "name": "Uje natyral Dea 2L",
+      "price": 0.39,
+      "unit": "CP",
+      "category": "PJA",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1171601",
+        "retailerProductId": 1171601,
+        "retailerCategory": "Uje",
+        "regularPrice": 0.39,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "5449000214928",
+      "name": "Coca Cola 0.33L",
+      "price": 0.69,
+      "unit": "CP",
+      "category": "PJA",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=139",
+        "retailerProductId": 139,
+        "retailerCategory": "Pije te gazuara",
+        "regularPrice": 0.69,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "000205",
+      "name": "Banane me Kg",
+      "price": 1.59,
+      "unit": "KGN",
+      "category": "PP",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1156826",
+        "retailerProductId": 1156826,
+        "retailerCategory": "Fruta të freskëta",
+        "regularPrice": 1.59,
+        "vatPercent": 18.0,
+        "unit": "KG"
+      }
+    },
+    {
+      "barcode": "000212",
+      "name": "Mandarine kg/ (PLU: 212)",
+      "price": 0.99,
+      "unit": "KGN",
+      "category": "PP",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1156833",
+        "retailerProductId": 1156833,
+        "retailerCategory": "Fruta të freskëta",
+        "regularPrice": 0.99,
+        "vatPercent": 18.0,
+        "unit": "KG"
+      }
+    },
+    {
+      "barcode": "5301000171376",
+      "name": "Uje natyral Spring 1.5L",
+      "price": 0.45,
+      "unit": "CP",
+      "category": "PJA",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1166073",
+        "retailerProductId": 1166073,
+        "retailerCategory": "Uje",
+        "regularPrice": 0.45,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "5000112582109",
+      "name": "Coca Cola 1.25L",
+      "price": 1.35,
+      "unit": "CP",
+      "category": "PJA",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=140",
+        "retailerProductId": 140,
+        "retailerCategory": "Pije te gazuara",
+        "regularPrice": 1.35,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3900518300012",
+      "name": "Pije energjike Golden Eagle 0.25L",
+      "price": 0.5,
+      "unit": "CP",
+      "category": "PJA",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=546",
+        "retailerProductId": 546,
+        "retailerCategory": "Pije energjike",
+        "regularPrice": 0.5,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3850104003189",
+      "name": "Supe gjeli Podravka 62gr",
+      "price": 0.47,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=450",
+        "retailerProductId": 450,
+        "retailerCategory": "Supe",
+        "regularPrice": 0.47,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "40338576",
+      "name": "Jogurt i pemeve fruit Zottis 115gr",
+      "price": 0.35,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1179200",
+        "retailerProductId": 1179200,
+        "retailerCategory": "Jogurt me Fruta & Puding",
+        "regularPrice": 0.35,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3830084190918",
+      "name": "Ice Tea Sola 1.5L",
+      "price": 1.09,
+      "unit": "CP",
+      "category": "PJA",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=662974",
+        "retailerProductId": 662974,
+        "retailerCategory": "Caj I ftohte",
+        "regularPrice": 1.09,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "4014500040219",
+      "name": "Schmand Zott 18% 180gr",
+      "price": 0.75,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=410",
+        "retailerProductId": 410,
+        "retailerCategory": "Ajkë",
+        "regularPrice": 0.75,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3838800024967",
+      "name": "Qumësht Alpsko 1.5% 1L",
+      "price": 1.45,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=394",
+        "retailerProductId": 394,
+        "retailerCategory": "Qumesht",
+        "regularPrice": 1.45,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3838800040615",
+      "name": "Qumështt Alpsko 3.5% 200ml",
+      "price": 0.59,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=705121",
+        "retailerProductId": 705121,
+        "retailerCategory": "Qumesht",
+        "regularPrice": 0.59,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3902064450029",
+      "name": "Uje mineral Kllokoti 1.5L",
+      "price": 0.4,
+      "unit": "CP",
+      "category": "PJA",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1162213",
+        "retailerProductId": 1162213,
+        "retailerCategory": "Uje",
+        "regularPrice": 0.4,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3909095820043",
+      "name": "Uje natyral Mokne 1.5L",
+      "price": 0.35,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=52331099",
+        "retailerProductId": 52331099,
+        "retailerCategory": null,
+        "regularPrice": 0.35,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3902076611524",
+      "name": "Vaj luledielli Floil 1l",
+      "price": 1.85,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1219078",
+        "retailerProductId": 1219078,
+        "retailerCategory": "Vaj",
+        "regularPrice": 1.85,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "322894",
+      "name": "Patate thes",
+      "price": 1.49,
+      "unit": "CP",
+      "category": "PP",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=33697352",
+        "retailerProductId": 33697352,
+        "retailerCategory": "Perime të freskëta",
+        "regularPrice": 1.85,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3814870090026",
+      "name": "Leter e Lagur Happy Premiu. Rose 102cope",
+      "price": 0.99,
+      "unit": "CP",
+      "category": "TT",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1186505",
+        "retailerProductId": 1186505,
+        "retailerCategory": "Pelena dhe produkte higjenike",
+        "regularPrice": 0.99,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "000255",
+      "name": "Domate me Kg",
+      "price": 1.99,
+      "unit": "KGN",
+      "category": "PP",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1156874",
+        "retailerProductId": 1156874,
+        "retailerCategory": "Perime të freskëta",
+        "regularPrice": 1.99,
+        "vatPercent": 18.0,
+        "unit": "KG"
+      }
+    },
+    {
+      "barcode": "40145389",
+      "name": "Monte Maxi 100gr",
+      "price": 0.75,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1160580",
+        "retailerProductId": 1160580,
+        "retailerCategory": "Jogurt me Fruta & Puding",
+        "regularPrice": 0.75,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3900386780022",
+      "name": "Uje natyral Dea 1.5L",
+      "price": 0.38,
+      "unit": "CP",
+      "category": "PJA",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1162200",
+        "retailerProductId": 1162200,
+        "retailerCategory": "Uje",
+        "regularPrice": 0.38,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "8590325943448",
+      "name": "Brotche Natyrale 60gr",
+      "price": 0.09,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=541228",
+        "retailerProductId": 541228,
+        "retailerCategory": "Ushqime brumi tradicionale",
+        "regularPrice": 0.13,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "000245",
+      "name": "Qepe me kg",
+      "price": 0.69,
+      "unit": "KGN",
+      "category": "PP",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1156865",
+        "retailerProductId": 1156865,
+        "retailerCategory": "Perime të freskëta",
+        "regularPrice": 0.69,
+        "vatPercent": 18.0,
+        "unit": "KG"
+      }
+    },
+    {
+      "barcode": "3906703920058",
+      "name": "Oriz Italianno 700gr",
+      "price": 1.29,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=929",
+        "retailerProductId": 929,
+        "retailerCategory": "Oriz",
+        "regularPrice": 1.29,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3814870090002",
+      "name": "Leter e Lagur Happy Premi.AloeVera 102co",
+      "price": 0.99,
+      "unit": "CP",
+      "category": "TT",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1186506",
+        "retailerProductId": 1186506,
+        "retailerCategory": "Pelena dhe produkte higjenike",
+        "regularPrice": 0.99,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671521157",
+      "name": "Makaron penne rigate 27 Italianno 500gr",
+      "price": 0.79,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=971",
+        "retailerProductId": 971,
+        "retailerCategory": "Makarona & Shpageta",
+        "regularPrice": 0.79,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671531262",
+      "name": "Smoki me kikirik Italianno 85gr",
+      "price": 0.39,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=346137",
+        "retailerProductId": 346137,
+        "retailerCategory": "Cips & Flips",
+        "regularPrice": 0.39,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "020756",
+      "name": "Veze pule te kuqe 30cope",
+      "price": 4.35,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=489",
+        "retailerProductId": 489,
+        "retailerCategory": "Veze",
+        "regularPrice": 4.35,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3838800055893",
+      "name": "Qumësht Vitamin& Mineral Alpsko 1L",
+      "price": 1.55,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1174458",
+        "retailerProductId": 1174458,
+        "retailerCategory": "Qumesht",
+        "regularPrice": 1.55,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671521164",
+      "name": "Shpageta 8 Italianno 500gr",
+      "price": 0.79,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=970",
+        "retailerProductId": 970,
+        "retailerCategory": "Makarona & Shpageta",
+        "regularPrice": 0.79,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "000641",
+      "name": "Speca gjelbert me kg",
+      "price": 1.99,
+      "unit": "KGN",
+      "category": "PP",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1157071",
+        "retailerProductId": 1157071,
+        "retailerCategory": "Perime të freskëta",
+        "regularPrice": 1.99,
+        "vatPercent": 18.0,
+        "unit": "KG"
+      }
+    },
+    {
+      "barcode": "9000101832969",
+      "name": "Detergjent rroba Persil (T) 3kg",
+      "price": 3.49,
+      "unit": "CP",
+      "category": "TT",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=46037246",
+        "retailerProductId": 46037246,
+        "retailerCategory": "Te tjera",
+        "regularPrice": 3.49,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3838800039251",
+      "name": "Jogurt Mu 1.3% 1L",
+      "price": 1.49,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1160014",
+        "retailerProductId": 1160014,
+        "retailerCategory": "Jogurt & Ajran",
+        "regularPrice": 1.49,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3900864510769",
+      "name": "Pershute rriska vakum Koral 100gr",
+      "price": 1.45,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1230311",
+        "retailerProductId": 1230311,
+        "retailerCategory": "Proshutë",
+        "regularPrice": 1.45,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3838471007481",
+      "name": "Pashtete pule pikant Argeta 95gr",
+      "price": 1.25,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1158182",
+        "retailerProductId": 1158182,
+        "retailerCategory": "Pashtet",
+        "regularPrice": 1.25,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3877000214204",
+      "name": "Qumesht natura Mi99 2.8% 1l",
+      "price": 1.15,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1179493",
+        "retailerProductId": 1179493,
+        "retailerCategory": "Qumesht",
+        "regularPrice": 1.15,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671521140",
+      "name": "Makaron fusilli 40 Italianno 500gr",
+      "price": 0.79,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=968",
+        "retailerProductId": 968,
+        "retailerCategory": "Makarona & Shpageta",
+        "regularPrice": 0.79,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3904750980070",
+      "name": "Kafe turke Prince 200gr",
+      "price": 3.79,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=146",
+        "retailerProductId": 146,
+        "retailerCategory": "Kafe",
+        "regularPrice": 3.79,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671521584",
+      "name": "Fasule Italianno 700gr",
+      "price": 2.95,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1019",
+        "retailerProductId": 1019,
+        "retailerCategory": "Fasule",
+        "regularPrice": 2.95,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3838800050157",
+      "name": "Jogurt Mu 3.2% 1L",
+      "price": 1.55,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=262",
+        "retailerProductId": 262,
+        "retailerCategory": "Jogurt & Ajran",
+        "regularPrice": 1.55,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "4000177172650",
+      "name": "Lenge Mango&Maracuja Capri Sonne 0.33L",
+      "price": 1.05,
+      "unit": "CP",
+      "category": "PJA",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1184227",
+        "retailerProductId": 1184227,
+        "retailerCategory": "Leng frutash",
+        "regularPrice": 1.05,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3838800070117",
+      "name": "Qumësht  me qokollade Alpsko 0.2 L",
+      "price": 0.49,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=668",
+        "retailerProductId": 668,
+        "retailerCategory": "Qumesht",
+        "regularPrice": 0.49,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3900386780190",
+      "name": "Uje mineral Dea 2L",
+      "price": 0.39,
+      "unit": "CP",
+      "category": "PJA",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1162199",
+        "retailerProductId": 1162199,
+        "retailerCategory": "Uje",
+        "regularPrice": 0.39,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3909095820036",
+      "name": "Uje natyral Mokne 1L",
+      "price": 0.32,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=52331100",
+        "retailerProductId": 52331100,
+        "retailerCategory": null,
+        "regularPrice": 0.32,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3871657002986",
+      "name": "File pule e fresket Perutnina 500gr",
+      "price": 4.89,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=741",
+        "retailerProductId": 741,
+        "retailerCategory": "Mish i freskët i bardhë",
+        "regularPrice": 4.89,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "8000005046623",
+      "name": "Hopla pa sheqer 500ml",
+      "price": 1.99,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=251",
+        "retailerProductId": 251,
+        "retailerCategory": "Krem per zirje",
+        "regularPrice": 1.99,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "5304000161309",
+      "name": "Virshlle Zogu italiane 100gr 3+1 Falas",
+      "price": 1.67,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=950565",
+        "retailerProductId": 950565,
+        "retailerCategory": "Virshlle",
+        "regularPrice": 1.67,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "8720181377303",
+      "name": "DOMESTOS PINE FRESH 750ml",
+      "price": 1.55,
+      "unit": "CP",
+      "category": "TT",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=174",
+        "retailerProductId": 174,
+        "retailerCategory": "Detergjent dhe pastrues shtepiak",
+        "regularPrice": 1.55,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "40084701",
+      "name": "Çokollate me qumesht Kinder 100gr",
+      "price": 1.55,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1160156",
+        "retailerProductId": 1160156,
+        "retailerCategory": "Cokollata",
+        "regularPrice": 1.55,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3902379930094",
+      "name": "Uje natyral Rugove 10L bidon",
+      "price": 1.29,
+      "unit": "CP",
+      "category": "PJA",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1177437",
+        "retailerProductId": 1177437,
+        "retailerCategory": "Uje",
+        "regularPrice": 1.29,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "8681042332407",
+      "name": "Biskota integrale me kakao Granada 150gr",
+      "price": 1.15,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1234861",
+        "retailerProductId": 1234861,
+        "retailerCategory": "Produkte dietale te embla",
+        "regularPrice": 1.15,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3850104274589",
+      "name": "Supe krem me brokoli Podravka 57gr",
+      "price": 1.09,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=641",
+        "retailerProductId": 641,
+        "retailerCategory": "Supe",
+        "regularPrice": 1.09,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "8005121000405",
+      "name": "Makaron fusilli 40 Divella 500gr",
+      "price": 1.05,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=160",
+        "retailerProductId": 160,
+        "retailerCategory": "Makarona & Shpageta",
+        "regularPrice": 1.05,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3814870150010",
+      "name": "Red Rain 1.5L",
+      "price": 0.89,
+      "unit": "CP",
+      "category": "PJA",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1140946",
+        "retailerProductId": 1140946,
+        "retailerCategory": "Pije energjike",
+        "regularPrice": 0.89,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "5449000214775",
+      "name": "Sprite 0.33L",
+      "price": 0.69,
+      "unit": "CP",
+      "category": "PJA",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=445",
+        "retailerProductId": 445,
+        "retailerCategory": "Pije te gazuara",
+        "regularPrice": 0.69,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "295174",
+      "name": "Donut me Çokollate 60gr",
+      "price": 0.59,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=218144",
+        "retailerProductId": 218144,
+        "retailerCategory": "Kifle, Donuts & Mufins",
+        "regularPrice": 0.59,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "5907777483102",
+      "name": "Donut me qoko line 55g",
+      "price": 0.59,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=542221",
+        "retailerProductId": 542221,
+        "retailerCategory": "Kifle, Donuts & Mufins",
+        "regularPrice": 0.59,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3906703920164",
+      "name": "Popkorn me kripë Italianno 90gr",
+      "price": 0.59,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=34849079",
+        "retailerProductId": 34849079,
+        "retailerCategory": "Kokoshka",
+        "regularPrice": 0.59,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "8585004500456",
+      "name": "Muesli bar me jog.&f. mali Tekmar 30gr",
+      "price": 0.49,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1191623",
+        "retailerProductId": 1191623,
+        "retailerCategory": "Protein bars",
+        "regularPrice": 0.49,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "8711000533086",
+      "name": "Kafe instant 3in1 Jacobs 15.2gr",
+      "price": 0.19,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1189474",
+        "retailerProductId": 1189474,
+        "retailerCategory": "Kafe",
+        "regularPrice": 0.19,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3902634650460",
+      "name": "Smoki me shije mishi Vipa 16gr",
+      "price": 0.1,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1167158",
+        "retailerProductId": 1167158,
+        "retailerCategory": "Cips & Flips",
+        "regularPrice": 0.1,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "002063",
+      "name": "Molle Delishes me Kg",
+      "price": 0.99,
+      "unit": "KGN",
+      "category": "PP",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=33689352",
+        "retailerProductId": 33689352,
+        "retailerCategory": "Fruta të freskëta",
+        "regularPrice": 1.29,
+        "vatPercent": 18.0,
+        "unit": "KG"
+      }
+    },
+    {
+      "barcode": "001150",
+      "name": "Kofshe pule Apetit kg 1150",
+      "price": 3.49,
+      "unit": "KGN",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=57",
+        "retailerProductId": 57,
+        "retailerCategory": "Mishera te ngrira",
+        "regularPrice": 3.49,
+        "vatPercent": 18.0,
+        "unit": "KG"
+      }
+    },
+    {
+      "barcode": "000225",
+      "name": "Ananas me Kg",
+      "price": 1.49,
+      "unit": "KGN",
+      "category": "PP",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1156846",
+        "retailerProductId": 1156846,
+        "retailerCategory": "Fruta të freskëta",
+        "regularPrice": 1.99,
+        "vatPercent": 18.0,
+        "unit": "KG"
+      }
+    },
+    {
+      "barcode": "3908072890048",
+      "name": "Veze te kuqe pule KoKo 30 cope.",
+      "price": 5.75,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1044",
+        "retailerProductId": 1044,
+        "retailerCategory": "Veze",
+        "regularPrice": 5.75,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3850104020803",
+      "name": "Rriske gjedhi Podravka 200gr",
+      "price": 2.99,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1161584",
+        "retailerProductId": 1161584,
+        "retailerCategory": "Rriske mishi",
+        "regularPrice": 2.99,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671521850",
+      "name": "Leter toaleti Soft Pjeshke 3sh 10cope",
+      "price": 2.39,
+      "unit": "CP",
+      "category": "TT",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=934",
+        "retailerProductId": 934,
+        "retailerCategory": "Produktet higjenike te letres",
+        "regularPrice": 2.39,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3906703950680",
+      "name": "Tuna sallat mediterane Italianno 160gr",
+      "price": 1.85,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=39942856",
+        "retailerProductId": 39942856,
+        "retailerCategory": "Tuna & Sardina",
+        "regularPrice": 1.85,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3906703940124",
+      "name": "Salce passata Italianno 700gr",
+      "price": 1.69,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=41251779",
+        "retailerProductId": 41251779,
+        "retailerCategory": "Salca",
+        "regularPrice": 1.69,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3083681156195",
+      "name": "Miser Bonduelle 170gr",
+      "price": 1.55,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1160551",
+        "retailerProductId": 1160551,
+        "retailerCategory": "Perime te konservuara, turshi",
+        "regularPrice": 1.55,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3897900080891",
+      "name": "File pule rriske Franca 100gr",
+      "price": 1.55,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1173360",
+        "retailerProductId": 1173360,
+        "retailerCategory": "Mish i terur/tymosur",
+        "regularPrice": 1.55,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3900357170012",
+      "name": "Oriz Ducato di Mantova 700gr",
+      "price": 1.43,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=347",
+        "retailerProductId": 347,
+        "retailerCategory": "Oriz",
+        "regularPrice": 1.43,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3838999151222",
+      "name": "Leng multivitamin Sola 1.5L",
+      "price": 1.39,
+      "unit": "CP",
+      "category": "PJA",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=662973",
+        "retailerProductId": 662973,
+        "retailerCategory": "Leng frutash",
+        "regularPrice": 1.39,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3900372010034",
+      "name": "Qumësht Vita 3.2% 1L",
+      "price": 1.25,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=399",
+        "retailerProductId": 399,
+        "retailerCategory": "Qumesht",
+        "regularPrice": 1.25,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3870311002546",
+      "name": "Qumesht Multivitamina Dukat 1L",
+      "price": 1.25,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=324234",
+        "retailerProductId": 324234,
+        "retailerCategory": "Qumesht",
+        "regularPrice": 1.25,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3838977034950",
+      "name": "Sallame rriska Extra Perutnina 200gr",
+      "price": 1.05,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1213676",
+        "retailerProductId": 1213676,
+        "retailerCategory": "Sallame",
+        "regularPrice": 1.05,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671510342",
+      "name": "Leter e lagur Club Aloe&Olive Oil 100cop",
+      "price": 0.99,
+      "unit": "CP",
+      "category": "TT",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=73571",
+        "retailerProductId": 73571,
+        "retailerCategory": "Pelena dhe produkte higjenike",
+        "regularPrice": 0.99,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3901573180106",
+      "name": "Avokado Cope",
+      "price": 0.99,
+      "unit": "CP",
+      "category": "PP",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=35720034",
+        "retailerProductId": 35720034,
+        "retailerCategory": "Fruta të freskëta",
+        "regularPrice": 0.99,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "8005121000085",
+      "name": "Shpageta 8 Divella 500gr",
+      "price": 0.89,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=164",
+        "retailerProductId": 164,
+        "retailerCategory": "Makarona & Shpageta",
+        "regularPrice": 0.89,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3901598060117",
+      "name": "Sallam pule Dinamika 350gr",
+      "price": 0.85,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1175090",
+        "retailerProductId": 1175090,
+        "retailerCategory": "Sallame",
+        "regularPrice": 0.85,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3902634650514",
+      "name": "Çips me kripë Vipa 80gr",
+      "price": 0.79,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1231772",
+        "retailerProductId": 1231772,
+        "retailerCategory": "Cips & Flips",
+        "regularPrice": 0.79,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "5449000220950",
+      "name": "Schweppes Bitter Lemon 0.33L",
+      "price": 0.69,
+      "unit": "CP",
+      "category": "PJA",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=412",
+        "retailerProductId": 412,
+        "retailerCategory": "Pije te gazuara",
+        "regularPrice": 0.69,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3850104003134",
+      "name": "Supe lope Podravka 65gr",
+      "price": 0.59,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=451",
+        "retailerProductId": 451,
+        "retailerCategory": "Supe",
+        "regularPrice": 0.59,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3906703920959",
+      "name": "Djath Feta Italianno 1.5kg",
+      "price": 6.15,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=40111046",
+        "retailerProductId": 40111046,
+        "retailerCategory": "Djathi",
+        "regularPrice": 6.15,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671521867",
+      "name": "Margarine Italianno 250 gr",
+      "price": 0.79,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1069",
+        "retailerProductId": 1069,
+        "retailerCategory": "Gjalpe/Margarine",
+        "regularPrice": 0.79,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3901725030051",
+      "name": "Buke e bardhe Sheki 400gr",
+      "price": 0.2,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1193405",
+        "retailerProductId": 1193405,
+        "retailerCategory": "Buka",
+        "regularPrice": 0.35,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671521638",
+      "name": "Miell Farina tip-400 5kg",
+      "price": 2.39,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=74567",
+        "retailerProductId": 74567,
+        "retailerCategory": "Miell",
+        "regularPrice": 2.39,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "8018440046184",
+      "name": "Vaj ulliri perzier Primo Chef Luglio 1l",
+      "price": 4.39,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=961",
+        "retailerProductId": 961,
+        "retailerCategory": "Vaj",
+        "regularPrice": 4.39,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671510212",
+      "name": "Sheqer i kafte Italianno 900g",
+      "price": 2.75,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=878",
+        "retailerProductId": 878,
+        "retailerCategory": "Sheqer",
+        "regularPrice": 2.75,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3870009000014",
+      "name": "Kripe kuzhine Tuzlla 1kg",
+      "price": 0.59,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=300",
+        "retailerProductId": 300,
+        "retailerCategory": "Kripe",
+        "regularPrice": 0.59,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671541827",
+      "name": "Salce sallate French Italianno 700ml",
+      "price": 2.15,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1153",
+        "retailerProductId": 1153,
+        "retailerCategory": "Keqap & Majonez",
+        "regularPrice": 2.15,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "903671521201",
+      "name": "Ajvar i djeges Industrial Deluxe 720gr",
+      "price": 2.85,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=975",
+        "retailerProductId": 975,
+        "retailerCategory": "Ajvar",
+        "regularPrice": 2.85,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "8000500299890",
+      "name": "NUTELLA 750gr",
+      "price": 7.45,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=343",
+        "retailerProductId": 343,
+        "retailerCategory": "Aerokrem",
+        "regularPrice": 7.45,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "90311665",
+      "name": "Mjalte e luleve Vitaminka 20gr",
+      "price": 0.22,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=330",
+        "retailerProductId": 330,
+        "retailerCategory": "Mjalte",
+        "regularPrice": 0.22,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "5900020013668",
+      "name": "Kornfleks me çokollate Nesquik 375gr",
+      "price": 3.49,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=616",
+        "retailerProductId": 616,
+        "retailerCategory": "Kornfleksa",
+        "regularPrice": 3.49,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3906703900883",
+      "name": "Çokollatë me Oriz Economic 200gr",
+      "price": 0.99,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=347139",
+        "retailerProductId": 347139,
+        "retailerCategory": "Cokollata",
+        "regularPrice": 0.99,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671541414",
+      "name": "Italianno Caffe 3in1 Classic 18gr",
+      "price": 0.15,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=74637",
+        "retailerProductId": 74637,
+        "retailerCategory": "Kafe",
+        "regularPrice": 0.15,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671521041",
+      "name": "Caj Qershi e eger Italianno 50gr",
+      "price": 0.99,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=967",
+        "retailerProductId": 967,
+        "retailerCategory": "Caj",
+        "regularPrice": 0.99,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "8718951313576",
+      "name": "Past dh.Colgate Max Fresh Cool Mint 100m",
+      "price": 1.59,
+      "unit": "CP",
+      "category": "KO",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1225461",
+        "retailerProductId": 1225461,
+        "retailerCategory": "Brusha per dhembe dhe kujdesi dental",
+        "regularPrice": 1.59,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "8714789733289",
+      "name": "Shower gel wom milk&honey Palmolive750ml",
+      "price": 2.99,
+      "unit": "CP",
+      "category": "KO",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=357",
+        "retailerProductId": 357,
+        "retailerCategory": "Produkte per larje te trupit",
+        "regularPrice": 2.99,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671510731",
+      "name": "Sapun i Lenget Club Ocean Minerals 2L",
+      "price": 2.09,
+      "unit": "CP",
+      "category": "KO",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=74562",
+        "retailerProductId": 74562,
+        "retailerCategory": "Sapun",
+        "regularPrice": 2.09,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "9000101284690",
+      "name": "Shampo flokesh charcoal Schauma 400ml",
+      "price": 3.79,
+      "unit": "CP",
+      "category": "KO",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1230158",
+        "retailerProductId": 1230158,
+        "retailerCategory": "Shampona dhe zbutes per floke",
+        "regularPrice": 3.79,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671531774",
+      "name": "Spray per xhama DET 750ml",
+      "price": 1.19,
+      "unit": "CP",
+      "category": "TT",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1102",
+        "retailerProductId": 1102,
+        "retailerCategory": "Detergjent dhe pastrues shtepiak",
+        "regularPrice": 1.19,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671541889",
+      "name": "Zbardhues per rroba Det 1L",
+      "price": 1.19,
+      "unit": "CP",
+      "category": "TT",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=74629",
+        "retailerProductId": 74629,
+        "retailerCategory": "Detergjent per larje rrobash",
+        "regularPrice": 1.19,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671531453",
+      "name": "Detergjent per ene Det Shege 900 ml",
+      "price": 1.59,
+      "unit": "CP",
+      "category": "TT",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=74581",
+        "retailerProductId": 74581,
+        "retailerCategory": "Detergjent per larjen e eneve",
+        "regularPrice": 1.59,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3906703900180",
+      "name": "Leter Kuzhine Economic 2sh 2-XL",
+      "price": 1.59,
+      "unit": "CP",
+      "category": "TT",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=74658",
+        "retailerProductId": 74658,
+        "retailerCategory": "Produktet higjenike te letres",
+        "regularPrice": 1.59,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "5310041005007",
+      "name": "Margarine Diet Kristal 480 gr",
+      "price": 1.45,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1226461",
+        "retailerProductId": 1226461,
+        "retailerCategory": "Gjalpe/Margarine",
+        "regularPrice": 1.45,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671521621",
+      "name": "Miell Farina tip-400 1kg",
+      "price": 0.75,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=74568",
+        "retailerProductId": 74568,
+        "retailerCategory": "Miell",
+        "regularPrice": 0.79,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3905826510122",
+      "name": "Vaj luledielli Santeoil  850ml",
+      "price": 1.45,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1238613",
+        "retailerProductId": 1238613,
+        "retailerCategory": "Vaj",
+        "regularPrice": 1.45,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3906703950857",
+      "name": "Sheqer Kristal 5kg",
+      "price": 4.29,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=40201071",
+        "retailerProductId": 40201071,
+        "retailerCategory": "Sheqer",
+        "regularPrice": 4.29,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3870009000038",
+      "name": "Kripe kuzhine Tuzlla 500gr",
+      "price": 0.42,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1190317",
+        "retailerProductId": 1190317,
+        "retailerCategory": "Kripe",
+        "regularPrice": 0.42,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671541803",
+      "name": "Salce sallate Krauter Italianno 700ml",
+      "price": 2.15,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1151",
+        "retailerProductId": 1151,
+        "retailerCategory": "Keqap & Majonez",
+        "regularPrice": 2.15,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671521218",
+      "name": "Ajvar i embel Industrial Deluxe 720gr",
+      "price": 2.85,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=974",
+        "retailerProductId": 974,
+        "retailerCategory": "Ajvar",
+        "regularPrice": 2.85,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "80135876",
+      "name": "NUTELLA 400gr",
+      "price": 4.25,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=875023",
+        "retailerProductId": 875023,
+        "retailerCategory": "Aerokrem",
+        "regularPrice": 4.25,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3859888851078",
+      "name": "Mjaltë e luleve Apimel 450 gr",
+      "price": 3.99,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1228510",
+        "retailerProductId": 1228510,
+        "retailerCategory": "Mjalte",
+        "regularPrice": 3.99,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "5900020025432",
+      "name": "Corn FLakes Gluten Free Nestle 250gr",
+      "price": 1.85,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=336",
+        "retailerProductId": 336,
+        "retailerCategory": "Kornfleksa",
+        "regularPrice": 1.85,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "7622210702326",
+      "name": "Çokollate me rrush&lajthi Milka 270gr",
+      "price": 5.39,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1221386",
+        "retailerProductId": 1221386,
+        "retailerCategory": "Cokollata",
+        "regularPrice": 5.39,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671531545",
+      "name": "Biskota jaffa Italianno 336gr",
+      "price": 2.29,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=340023",
+        "retailerProductId": 340023,
+        "retailerCategory": "Biskota",
+        "regularPrice": 2.29,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671521089",
+      "name": "Caj Fruta mali Italianno 50g",
+      "price": 1.29,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=74565",
+        "retailerProductId": 74565,
+        "retailerCategory": "Caj",
+        "regularPrice": 1.29,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "7891024128831",
+      "name": "Paste dhembe.Colgate Triple Action 125ml",
+      "price": 1.59,
+      "unit": "CP",
+      "category": "KO",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=31170955",
+        "retailerProductId": 31170955,
+        "retailerCategory": "Brusha per dhembe dhe kujdesi dental",
+        "regularPrice": 1.59,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3814870141490",
+      "name": "Shampon per trupe FreshCo Coconut 600ml",
+      "price": 1.85,
+      "unit": "CP",
+      "category": "KO",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=927",
+        "retailerProductId": 927,
+        "retailerCategory": "Produkte per larje te trupit",
+        "regularPrice": 1.85,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671510748",
+      "name": "Sapun i Lenget Club Red Flower 2L",
+      "price": 2.09,
+      "unit": "CP",
+      "category": "KO",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=74563",
+        "retailerProductId": 74563,
+        "retailerCategory": "Sapun",
+        "regularPrice": 2.09,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3838824193106",
+      "name": "Shampo flokesh Q10 Schauma 400ml",
+      "price": 3.79,
+      "unit": "CP",
+      "category": "KO",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1161755",
+        "retailerProductId": 1161755,
+        "retailerCategory": "Shampona dhe zbutes per floke",
+        "regularPrice": 3.79,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671531743",
+      "name": "Detergjent per Pllaka DET Lilac 1L",
+      "price": 1.09,
+      "unit": "CP",
+      "category": "TT",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1101",
+        "retailerProductId": 1101,
+        "retailerCategory": "Detergjent dhe pastrues shtepiak",
+        "regularPrice": 1.09,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671531217",
+      "name": "Detergjent rroba Det Universal 2L",
+      "price": 3.99,
+      "unit": "CP",
+      "category": "TT",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=74584",
+        "retailerProductId": 74584,
+        "retailerCategory": "Detergjent per larje rrobash",
+        "regularPrice": 3.99,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671531439",
+      "name": "Detergjent per ene Det Lemon 900 ml",
+      "price": 1.59,
+      "unit": "CP",
+      "category": "TT",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1085",
+        "retailerProductId": 1085,
+        "retailerCategory": "Detergjent per larjen e eneve",
+        "regularPrice": 1.59,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3906703900173",
+      "name": "Leter Toaleti Economic 2sh 8+2cope",
+      "price": 1.59,
+      "unit": "CP",
+      "category": "TT",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=74657",
+        "retailerProductId": 74657,
+        "retailerCategory": "Produktet higjenike te letres",
+        "regularPrice": 1.59,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "000237",
+      "name": "Limon me Kg",
+      "price": 1.49,
+      "unit": "KGN",
+      "category": "PP",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1156858",
+        "retailerProductId": 1156858,
+        "retailerCategory": "Fruta të freskëta",
+        "regularPrice": 1.49,
+        "vatPercent": 18.0,
+        "unit": "KG"
+      }
+    },
+    {
+      "barcode": "3904170730347",
+      "name": "Djath I bardhe Vita 800gr",
+      "price": 6.89,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=40111067",
+        "retailerProductId": 40111067,
+        "retailerCategory": "Djathi",
+        "regularPrice": 6.89,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "5310041004949",
+      "name": "Margarine Soft Kristal 480 gr",
+      "price": 1.65,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1226460",
+        "retailerProductId": 1226460,
+        "retailerCategory": "Gjalpe/Margarine",
+        "regularPrice": 1.65,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "8076809582452",
+      "name": "Buke per tosta e prere Barilla 285g",
+      "price": 1.29,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1161086",
+        "retailerProductId": 1161086,
+        "retailerCategory": "Buka",
+        "regularPrice": 1.29,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3902208390433",
+      "name": "Miell tip-400 Finnesa  5kg",
+      "price": 4.25,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=321",
+        "retailerProductId": 321,
+        "retailerCategory": "Miell",
+        "regularPrice": 4.25,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3906703950864",
+      "name": "Sheqer Kristal 4 Kg",
+      "price": 3.89,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=40202071",
+        "retailerProductId": 40202071,
+        "retailerCategory": "Sheqer",
+        "regularPrice": 3.89,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3900013030018",
+      "name": "Kripe kuzhine Euroni 900gr",
+      "price": 0.59,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "D",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=298",
+        "retailerProductId": 298,
+        "retailerCategory": "Kripe",
+        "regularPrice": 0.59,
+        "vatPercent": 8.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671531019",
+      "name": "Keqap i embel Deluxe 500ml",
+      "price": 1.05,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1082",
+        "retailerProductId": 1082,
+        "retailerCategory": "Keqap & Majonez",
+        "regularPrice": 1.05,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671510328",
+      "name": "Ajvar i embel shtepiak Deluxe 580gr",
+      "price": 4.99,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=892",
+        "retailerProductId": 892,
+        "retailerCategory": "Ajvar",
+        "regularPrice": 4.99,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "80135463",
+      "name": "NUTELLA 200 gr",
+      "price": 2.85,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1125231",
+        "retailerProductId": 1125231,
+        "retailerCategory": "Aerokrem",
+        "regularPrice": 2.85,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "8692388030131",
+      "name": "Mjaltë pishe Lokman 385gr",
+      "price": 4.99,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=31178985",
+        "retailerProductId": 31178985,
+        "retailerCategory": "Mjalte",
+        "regularPrice": 4.99,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "8683478020019",
+      "name": "Kornfleks me çokollatë Viva 450gr",
+      "price": 1.99,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=960120",
+        "retailerProductId": 960120,
+        "retailerCategory": "Kornfleksa",
+        "regularPrice": 1.99,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "7622210384362",
+      "name": "Çokollate me oreo Milka 300gr",
+      "price": 5.39,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=1192049",
+        "retailerProductId": 1192049,
+        "retailerCategory": "Cokollata",
+        "regularPrice": 5.39,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3906703950611",
+      "name": "Biskota Classic Italianno 240gr",
+      "price": 1.69,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=39543861",
+        "retailerProductId": 39543861,
+        "retailerCategory": "Biskota",
+        "regularPrice": 1.69,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3904750980469",
+      "name": "Kafe turke Prince 100gr",
+      "price": 1.89,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=875015",
+        "retailerProductId": 875015,
+        "retailerCategory": "Kafe",
+        "regularPrice": 1.89,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    },
+    {
+      "barcode": "3903671521065",
+      "name": "Caj Kamomil Italianno 20gr",
+      "price": 0.99,
+      "unit": "CP",
+      "category": "AU",
+      "taxCode": "E",
+      "active": true,
+      "source": {
+        "url": "https://online.vivafresh.shop/product?id=74564",
+        "retailerProductId": 74564,
+        "retailerCategory": "Caj",
+        "regularPrice": 0.99,
+        "vatPercent": 18.0,
+        "unit": "COPE"
+      }
+    }
+  ]
+}

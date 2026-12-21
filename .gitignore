@@ -12,3 +12,5 @@ tmp/
 *.db*
 *.sefbak
 node_modules/
+__pycache__/
+*.pyc
